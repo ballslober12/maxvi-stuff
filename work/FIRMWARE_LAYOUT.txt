@@ -1,0 +1,24 @@
+MAXVI C27i (RDA8809) - 4 MB SPI flash dump analysis
+==================================================
+Image: DF930_TXDZ_C27i_MAXVI_V01_2IN1_M_EZFM_128X160_EN_RU
+Build: 20260318 / 18.03.2026 11:15:12
+Flash: flsh_spi32m, 0x08000000 .. 0x08400000 (4 MB)
+
+Layout (physical offsets from 0x08000000)
+  0x000000 - 0x0B0000  boot/RTOS/driver code (MIPS), readable strings
+  0x0B0000 - 0x140000  embedded RESOURCE PACK (icons, wallpapers, clock font, MIDI)
+  0x140000 - 0x2C0000  main firmware/MMI  (entropy ~8.0 -> compressed/encrypted)
+  0x2C0000 - 0x300000  data / tables
+  0x300000 - 0x380000  erased (0xFF/0x00)
+  0x380000 - 0x3FA000  USER DATA / NVRAM  (VDS volumes: VDS0/VDS1/WAP_MMS, FAT12 headers)
+  0x3FA000 - 0x3FE000  CALIBRATION
+  0x3FE000 - 0x400000  FACTORY SETTINGS
+
+Notes
+  * There is no traditional OS filesystem (no ext/FAT root with OS folders).
+    The OS is a monolithic MIPS image; the app region is compressed/encrypted.
+  * The phone's "file manager" folders are a UI over the small NVRAM/VDS
+    volumes plus built-in resources, not a real directory tree.
+  * 422 media files were carved from the resource pack into ./resources
+    (12 menu icons 100x120 BMP, 128x160 wallpaper, clock digits 0-9 PNG,
+     hundreds of small GIF UI icons, 1 MIDI ringtone).

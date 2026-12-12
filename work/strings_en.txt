@@ -1,0 +1,2949 @@
+OK
+Back
+Options
+Yes
+No
+On
+Off
+Delete
+Done
+Saved
+Save
+Saving
+Failed
+Unfinished
+Cancel
+Empty
+Edit
+Activate
+Activated
+Deactivate
+Delete?
+Delete all?
+Save?
+Earphone plugged in!
+Earphone plugged out!
+Input method
+Insert templates
+Send
+Reply
+<Empty>
+Abort
+Add
+Delete all
+Call
+Error
+Normal
+None
+Select
+View
+Unsupported format
+Not available
+Invalid
+Locked
+Filename
+Open
+Close
+Quit
+Search
+Searching
+Aborting
+Please wait
+Flash card plug in
+The memory card is removed
+Start write trace to t-card.
+Stop write trace to t-card.
+Start update software,please wait!
+Not Support at PC Simulator
+Power On Processing
+Press right softkey + # to Unlock Keypad
+Long press '*' to Lock Keypad
+Open Usb Download
+Close Usb Download
+STK
+IMEI1
+IMEI2
+IMEI change
+Menu
+Main menu
+Contacts
+Message
+Fun&Games
+Tools
+Profiles
+Settings
+Shortcuts
+Internet
+Call logs
+My files
+Multimedia
+Shutdown
+ABC
+abc
+Abc
+123
+RU
+ru
+Ru
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+AM
+PM
+day
+Sun
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+Hello
+Unlock
+Invalid Location
+No entry
+No speed dial number
+Add to blacklist
+Remove from blacklist
+Delete multiple
+Unmark
+Send Business Card
+Delete marked
+Mark
+Mark all
+Unmark all
+Send Message to Marked
+Send text message
+From file
+Delete reference
+No file selected
+To new contact
+To selected contact
+To caller group
+Format not support
+Free space is not enough
+File selected
+Search contact
+Add number
+Copy
+Move
+Copy to
+Move to
+No contact
+No Record
+Input either name or number
+Please enter number
+Invalid number
+Duplicate
+Delete all SIM
+Delete all phone
+No Entries Found!
+Phonebook full
+SIM storage full
+Phone storage full
+No contact available
+Edit contact
+View contact
+Name
+Phonebook not ready
+Choose storage
+To SIM
+To phone
+New contact
+Emergency number
+No number to dial
+Choose number
+ office
+View picture
+Number
+My number
+Edit my number
+Send my number
+Send contact
+Audio file does not exist
+Quick search
+Image
+Video
+ add fail
+ edit fail
+ duplicate fail
+", "
+Not Enough Space
+Invalid name and number
+Invalid either name or number
+To SIM1
+To SIM2
+SIM1 IP dial
+SIM2 IP dial
+SIM1 dial
+SIM2 dial
+Copy from SIM1 to SIM2
+Copy from SIM1 to phone
+Copy from SIM2 to SIM1
+Copy from SIM2 to phone
+Copy from phone to SIM1
+Copy from phone to SIM2
+Move from SIM1 to SIM2
+Move from SIM1 to phone
+Move from SIM2 to SIM1
+Move from SIM2 to phone
+Move from phone to SIM1
+Move from phone to SIM2
+Delete SIM1
+Delete SIM2
+From SIM1
+From SIM2
+From SIM3
+SIM1 storage full
+SIM2 storage full
+Copied to SIM1
+Copied to SIM2
+Moved to SIM1
+Moved to SIM2
+SIM1 owner number
+SIM2 owner number
+SIM1 service dialing number
+SIM2 service dialing number
+SIM1 SOS number
+SIM2 SOS number
+Name or number is empty
+Caller ringtone
+Caller picture
+Caller groups
+Caller group details
+Group name
+Name already exists
+Friends
+Family
+VIP
+Business
+Others
+Group members
+Picture 1
+Copying
+Duplicating
+Deleting
+Removing
+Moving
+Sorting Email
+Number too long. Maximum = 40
+"Not saved, number too long"
+"Not moved, number too long"
+"Not copied, number too long"
+"Not duplicated, number too long"
+"Copied, name modified"
+Copied to phone
+Copied to SIM
+"Moved, name modified"
+Moved to phone
+Moved to SIM
+contacts copied
+contacts deleted
+Copy All
+From SIM
+From Phone
+Delete Phone
+One By One
+Copy all
+Aborting..
+Extra numbers
+Owner number
+Owner number list empty
+Remove?
+Service Dial Number
+Service dialing number
+Not support
+SOS number
+In phone
+in Card
+Memory Status
+Preferred Storage
+Fields
+SIM
+Phone
+Home number
+Company name
+Email address
+Office number
+Fax number
+Caller group
+Lock screen by end-key
+Dedicated key
+Up
+Down
+Left
+Right
+Call settings
+Phone settings
+Time and date
+Invalid input
+Set home city
+Set time/date
+Modifying the date/time will deactivate the auto update of time?
+Set format
+Daylight saving
+HH:MM
+DD.MM.YYYY
+Time format:
+Date format:
+AM/PM:
+Set Format
+Greeting text
+MM.DD.YYYY
+YYYY.MM.DD
+24
+Status
+Restore factory settings
+FDN not ready
+Please try later
+About phone
+Code accepted
+Password is minimum 4 digits!
+Restore settings and restart the phone?
+Restore processing
+Wrong password
+Password blocked
+Input password
+List full
+On-site calibration
+Flight mode
+Normal mode
+Query when power on
+Are you sure to switch mode?
+Mode
+Mode switching
+LCD backlight
+Keypad light setting
+Network settings
+Network selection
+Manual
+Automatic
+Preferences
+Band selection
+Band Selection
+SIM1 Fixed Dial
+SIM2 Fixed Dial
+SIM1 Barred Dial
+SIM2 Barred Dial
+Network list
+900
+1800
+900/1800
+850
+1900
+850/1900
+Auto
+850/1800
+Registering
+Failed to register
+Failed to search network
+Failed to set band
+Preferred networks
+New
+Add from list
+Change priority
+Failed to add network
+PLMN list
+Priority
+MCC/MNC
+Auto call recorder
+Reply SMS after reject
+Dual SIM settings
+Call waiting
+Call barring
+Closed user group
+Call time reminder
+Single
+Periodic
+30 - 60 (sec)
+1 - 3000 (sec)
+Call time display
+Auto redial
+for all teleservices 
+for telephony 
+for all data teleservices 
+for facsimile services 
+for SMS 
+for all teleservices except SMS 
+for voice group call services 
+for voice broadcast services 
+for all bearer services 
+for all async services 
+for all sync services 
+for all data circuit sync 
+for all data circuit async 
+for all GPRS bearer services 
+Unknown cause
+Set reminder time
+Query status
+Success
+Call waiting activated
+Call waiting deactivated
+Call waiting activated for telephony
+Call waiting deactivated for telephony
+Call divert
+Waiting time
+Divert all voice calls
+Divert all data calls
+Voice call
+Divert if unreachable
+Divert if no answer
+Divert if no answer options
+Divert if busy
+Unconditional
+Cancel all diverts
+ 5 seconds
+ 10 seconds
+ 15 seconds
+ 20 seconds
+ 25 seconds
+ 30 seconds
+User busy
+Call divert options
+Divert number
+#
+Call divert unconditional
+Call divert when busy
+Call divert when no answer
+Call divert when not reachable
+All call diverts
+All conditional call diverts
+Unknown service type
+second(s)
+Cancel all
+Change barring password
+Outgoing calls
+All calls
+International calls
+International calls except to home PLMN
+Incoming calls
+When roaming
+Call barring options
+Call barring password
+Old password
+New password
+Confirm new password
+Barring password changed successfully
+Barring all outgoing calls
+Barring outgoing international calls
+Barring outgoing international calls except to home PLMN
+Barring all incoming calls
+Barring all incoming calls when roaming
+Barring all calls
+Barring outgoing calls
+Barring incoming calls
+Unknown barring service type
+ activated 
+ deactivated 
+ not provided 
+Barring all outgoing calls deactivated
+Barring outgoing international aclls except to home PLMN deactivated
+Barring all incoming calls deactivated 
+Caller ID
+Set by network
+Hide ID
+Send ID
+Caller ID presentation provided
+Caller ID presentation not provided
+Call ID Restriction Provided
+Caller ID restriction activated permanently
+Caller ID restriction activated by default
+Caller ID restriction not activated by default
+Caller ID restriction not provided
+Connected line ID presentation provided
+Connected line ID restriction provided
+Connected line ID presentation not provided
+Connected line ID restriction not provided
+Calling name presentation provided
+Calling name presentation not provided
+CCBS provided
+CCBS not provided
+Line switching
+Line 1
+Line 2
+Unknown error
+Switch
+Index already exists
+Closed user group options
+Group list
+Edit index
+Add index
+Blacklist
+Blacklist numbers
+Speed dial
+Call Time Display
+Call Accepted Virbate
+Power saving
+Contrast
+Auto update of date and time
+Screen saver
+Wallpaper
+Power on display
+Power off display
+Show date and time
+Show owner number
+Display
+Schedule power on/off
+Set 1
+Set 2
+Power on
+Power off
+Main LCD
+Sub LCD
+Set Number
+No number
+Sound Warning
+1 min
+5 min
+10 min.
+Call Group Black Red List
+Call Group Black List
+Call Group White List
+System
+User defined
+Wallpaper Select
+Type not support
+Image error
+Size too large
+Image too large
+"File error, restore default"
+Setting
+5 sec
+15 sec
+30 sec
+1 minute
+Waiting
+Display time
+Image 1
+Image 2
+Image 3
+Image 4
+Image 5
+Screen Saver 1
+Screen Saver 2
+Screen Saver 3
+Screen Saver 4
+Screen Saver 5
+Animation 1 
+Security
+Security settings
+Phone lock
+Privacy protection
+Messages
+Call history
+Image viewer
+Video player
+File manager
+Keypad lock
+Ebook reader
+Auto keypad lock
+Fixed dial
+Barred dial
+Change password
+Phone password
+SIM1 PIN
+SIM1 PIN2
+SIM Lock
+PIN not supported
+PUK2 blocked
+SIM lock must be enabled
+Input PUK
+Fixed dial list
+SIM card not supported
+Barred dial list
+SOS
+SIM locked
+SIM unlocked
+Phone locked
+Phone unlocked
+Input old PIN
+New PIN
+Input old PIN2
+New PIN2
+Different PIN codes
+Different PIN2 codes
+Different passwords
+Wrong PIN
+PIN changed
+Wrong PIN2
+PIN2 changed
+Password changed
+Input PUK2
+Input new PIN2
+Input PIN2
+Input PIN
+Input old password
+Input new PIN
+Input again
+Wrong PUK2
+Wrong PUK
+PIN2 blocked
+Please contact service provider
+Trials remain: 
+FDN enabled
+FDN disabled
+BDN enabled
+BDN disabled
+PIN blocked
+Invalid length
+Storage full
+Edit entry
+FDN list
+BDN list
+Language
+Pref. input methods
+Smart ABC
+Smart abc
+Smart Arabic
+Numeric
+BoPoMo
+Smart BoPoMo
+Traditional Chinese stroke
+PinYin
+Smart PinYin
+Simplified Chinese stroke
+Games
+Themes
+Start game
+Game level
+Best grades
+Help
+Continue
+Reset
+Score
+Game Setting
+Audio
+Game Vibration
+Snake
+Easy
+Hard
+"Control the direction of snake to eat food, and the snake will grow longer if eat the food. Please avoid hit the wall and the snake, else the game will be over. 
+Use key 2,4,6,8 to make the snake move to the corresponding direction."
+Invalid SIM
+Failed to register SIM card
+Not Available for invalid SIM.
+Insert SIM
+SIM access error
+SIM blocked
+Enter SIM1 PIN:
+Enter SIM2 PIN:
+Enter SIM1 PUK:
+Enter SIM2 PUK:
+SIM1 PIN Blocked!
+SIM2 PIN Blocked!
+Input new PIN code
+Confirm new PIN code
+Codes do not match
+Input phone lock code
+Service Not Available!
+Emergency call only
+Dial SOS number?
+Not allowed
+Emergency
+No service
+Menu options
+CMCC
+CUCC
+FarEasTone
+KG Telecom
+VIBO
+ChungHwa
+MobiTai
+Taiwan Mobile
+TransAsia
+CSL
+3 HK
+SmarToneVodafone
+New World
+PCCW
+CTM
+3 Macau
+SISTEMA SHYAM
+Vodafone IN
+Airtel
+IDEA
+Reliance GSM
+Aircel
+BPL Mobile
+Cellone
+DOLPHIN
+BSNL
+Vodafone
+Tata Docomo
+INDIAN RAILWAYS GSM
+AIRTEL
+Etisalat DB
+UniNor
+Uninor
+IN UNITECH
+VIDEOCON-DATACOM
+LOOP
+S TEL
+SPICE
+ETISALAT
+VIDEOCON
+AWCC
+Roshan
+Areeba
+Etisalat Af
+Grameenphone
+Robi
+Banglalink
+Teletalk
+BATELCO
+zain BH
+B-Mobile
+TashiCell
+B-mobile
+DSTCom
+Mobitel KH
+Hello qb
+CADCOMMS
+STARCELL
+Smart
+Metfone
+Beeline KH
+Mfone
+TLS-TT
+Indosat
+Natrindo
+TELKOMSEL
+Excelcomindo
+INDIM3
+HUTCHISONS
+MCI
+KISH
+MTCE
+Taliya
+IranCell
+ASIACELL
+zain IQ
+Orange
+Cellcom
+Pelephone
+eMobile
+NTT DoCoMo
+Softbank
+zain JO
+Umniah
+Orange JO
+KTF
+SK Telecom
+zain KW
+Wataniya
+BITEL
+MEGACOM
+LAO GSM
+ETL
+LAO-ASIA
+TANGO LAO
+Alfa
+MY MAXIS
+MY CELCOM 3G
+DiGi
+U MOBILE
+MY CELCOM
+Dhiraagu
+WMOBILE
+Unitel
+MobiCom
+MPT
+NTC
+Mero Mobile
+OMAN MOBILE
+nawras
+Mobilink
+PK-UFONE
+ZONG
+Telenor PK
+WaridTel
+ISLACOM
+Globe Telecom
+Sun Cellular
+Qat-Qtel
+STC
+mobily
+SingTel
+M1
+SSTARHUB
+Mobitel
+SRI DIALOG
+SRI - Tigo
+SIR AIRTEL
+Hutch
+SyriaTel
+Somoncom
+INDIGO-T
+MLT
+Babilon
+BEELINE
+AIS GSM
+TRUE
+TOT
+DTAC
+AIS GSM 1800
+True Move
+Turkcell
+VODAFONE TR
+AVEA
+du
+Mobifone
+VINAPHONE
+Viettel
+Vietnamobile VN
+Beeline VN
+SabaFon
+MTN
+AMC - AL
+vodafone AL
+EAGLE AL
+MOBILAND
+Beeline AM
+ARM MTS
+A1
+T-Mobile A
+Orange AT
+telering
+3 AT
+AZE ACELL
+AZE BKCELL
+Nar
+Velcom
+MTS
+Diallog
+Best
+Proximus
+Mobistar
+BASE
+Eronet
+m:tel
+BH Mobile
+M-Tel BG
+vivatel
+BG GLOBUL
+T-Mobile
+Tele2
+VIPnet
+CYTAVODA
+T-Mobile CZ
+O2 CZ
+Vodafone CZ
+TDC MOBIL
+Sonofon
+3 DK
+TELIA DK
+EE EMT
+EE elisa
+TELE2
+Føroya Tele
+KALL
+DNA
+FI Elisa
+FI AMT
+FI SONERA
+Orange F
+SFR FR
+Bouygues FR
+GCELL
+MAGTI
+T-Mobile D
+Vodafone.de
+E-Plus
+O2-de
+GIBTEL
+COSMOTE GR
+vodafone GR
+WIND GR
+TELE GRL
+H pannon
+T-Mobile H
+vodafone HU
+Siminn
+Viking
+IceCell
+On-waves
+NOVA
+vodafone IRL
+O2 IRL
+METEOR IRL
+3 IRL
+TIM IT
+vodafone IT
+WIND IT
+3 IT
+Beeline KZ
+KCELL KZ
+NEO KZ
+LMT LV
+TELE2 LV
+BITE LV
+SwisscomFL
+Orange FL
+FL1
+LI TANGO
+OMNITEL LT
+LT BITE GSM
+L LUXGSM
+L TANGO
+L VOX
+T-Mobile MK
+COSMOFON MKD
+Vip MKD
+vodafone MT
+go mobile
+3GT MT
+Orange MD
+MOLDCELL MD
+EVENTIS MD
+Vodafone NL
+KPN NL
+Telfort NL
+T-Mobile NL
+Orange NL
+N Telenor
+N NetCom
+MTU
+Mobile Norway
+Plus
+Era
+Orange PL
+Play
+vodafone P
+Optimus P
+TMN P
+RO Vodafone
+RO COSMOTE
+RO DigiMobil
+RO ORANGE
+MTS RUS
+MegaFon RUS
+ROSTELEKOM
+SCN RUS
+STC RUS
+SMARTS
+DTC RUS
+YOTA
+AKOS RUS
+Kuban RUS
+SMARTS RUS
+NTC RUS
+Utel RUS
+INDIGO RUS
+TELE2 RUS
+Beeline RUS
+MOTIV RUS
+Telenor
+ProMonte
+mt:s
+T-Mobile CG
+VIP Mobile
+Orange SK
+T-Mobile SK
+O2 SK
+Si.mobil
+T-2
+Tušmobil
+vodafone ES
+Yoigo
+movistar
+TELIA SE
+3 SE
+Sweden
+Sweden 3G
+COMVIQ SE
+Telenor SE
+SpringMobil SE
+Swisscom
+Sunrise
+ORANGE
+In&Phone
+UMC
+Beeline
+Kyivstar
+Uni
+life:)
+Utel
+UK01
+O2 UK
+Vodafone UK
+3 UK
+T-Mobile UK
+Orange UK
+Buztel
+Uzmacom
+Beeline UZ
+UZB Ucell
+Perfectum
+UZB MTS
+MTS TM
+APUA
+bMobile
+Digicel
+Movistar
+Personal
+CLARO
+SETAR GSM
+BTL
+M3
+VIVA
+EMOVIL
+Telecel
+TIM BRASIL
+Claro
+VIVO
+Sercomtel
+Brasil Telecom
+AMAZONIA
+Oi
+CTBC
+FIRST
+Fido
+DMTS
+ROGERS
+ENTEL
+CLARO CHL
+TIGO
+Comcel
+I.C.E.
+Cubacel
+orange
+CLARO DOM
+PORTA GSM
+CLARO SLV
+TELEMOVIL
+CLARO HND
+CELTELHND
+bmobile
+F-Orange
+ONLY
+DIGICEL
+TELCEL
+ClaroGTM
+Tigo
+COMCEL
+TELCELL GSM
+CT GSM
+ANT
+ClaroNIC
+Móvil
+VOX
+Tigo PY
+CLARO PER
+AMERIS
+Telesur
+AT&T
+Centennial
+Cell One
+UNICEL
+Ancel
+CLARO UY
+Digitel
+movilnet
+Telstra Mobile
+Optus
+vodafone AU
+Telecom
+VODAFONE FJ
+VINI
+TSKL
+FSM Telecom
+MOBILIS
+vodafone NZ
+Telecom NZ
+Palau Mobile
+BMobile
+SamoaTel
+BREEZE
+U-CALL
+VUT SMILE
+Mobilis
+Djezzy
+Ooredoo
+TLCL-BEN
+BBCOM
+GloBenin
+MASCOM
+Zain
+Spacetel
+Safaris
+ONATEL
+MTN CAM
+Orange CAM
+Nexttel
+CPV MOVEL
+NationLink
+HURI
+Warid Telecom
+Libertis
+Vodacom CD
+SCELL CD
+EVATIS
+Vodafone EG
+Etisalat
+ETHMTN
+Orange GQ
+LIBERTIS
+TELECEL
+ZAIN
+Gamcel
+Africell
+GloGhana
+Sotelgui Guinea
+Moov
+MTN CI
+Safaricom
+Airtel Ke
+yu
+Orange Kenya
+yuMoible
+Vodacom-LS
+Econet
+Al Madar
+TELMA
+bip
+TNM
+MALITEL ML
+ORANGE ML
+MATTEL
+Mauritel
+Cellplus
+EMTEL
+Lonestar
+Comium
+MEDITEL
+IAM
+INWI
+mCel
+VodaCom
+MTC
+Sonitel
+MTN NG
+Mtel
+GLO
+OUTREMER
+SFR
+CSTmovel
+Orange_Senegal
+SN-SENTEL SG
+SEN expresso
+C&W SEY
+MILLICOM
+Telesom
+SOMAFONE
+Nationlink
+Golis
+Telsom
+8.ta
+Cell C
+Vivacell
+Sudani One
+ZANTEL
+Hits TZ
+TOGO CELL
+Telecel Togo
+TUNTEL
+TUNISIANA
+UTL
+Zamtel
+NetOne
+ECONET
+Input NP code
+Input NSP code
+Input CP code
+Input SIMP code
+Input SP code
+Wrong SP code
+Wrong CP code
+Wrong NSP code
+Wrong NP code
+Wrong SIMP code
+Battery full
+Over battery voltage
+Over battery temperature
+Battery low
+Invalid battery
+Over charge current
+Charger connected
+Charger removed
+USB charger connected
+USB removed
+Charging fail
+Invalid charger
+Low battery temperature
+Low battery shutdown
+Bad contact of charger
+Bad contact of battery
+Battery low. Not able to dial
+Traditional Chinese Stroke
+Insert symbol
+Select symbol
+Online etem handling updated
+Memory Full!
+Writing language
+Deflect
+Answer
+End active
+Hold active
+Mute
+H-Free/H-Held
+End all held
+Retrieve
+End
+Retrieve all
+End all
+Swap
+Conference
+Transfer
+End held
+End single
+Hold all
+Split
+End all active
+Incoming call
+CCBS Invoke
+CCBS available.
+Want to activate?
+Redialing:
+"time(s),
+"
+next attempt in
+sec
+min
+Reject
+Invalid command
+Fixed dial number only
+Aborted
+Unable to connect
+Unrecognized number
+Network fail
+Network Not Available!!
+Network busy
+Barred call
+Not responding
+No answer
+ACM exceeded
+Unavailable
+Unexpected error
+IMSI unknown
+Call aborted
+Call ended
+Send DTMF?
+
+IMEI error
+GPRS not allowed
+Connect terminal first
+Check operator services
+Command not supported
+Data error
+Message type error
+Access fail
+Timer expired
+Rejected Calls
+Unknown caller
+Information
+USSR editor
+Call forwarding on conditional
+Call forwarding on unconditional
+Call forwarded
+Call forwarded unconditional
+Call forwarded conditional
+Call busy forwarded
+Call forwarded on not reply
+Call forwarded on not reachable
+All calls barred
+Outgoing call barred
+Incoming call barred
+Waiting call
+Call hold
+Call retrieved
+Call swapped
+Conference call
+Call split
+Call transfer active
+SIM1 voice call
+SIM2 voice call
+SIM1 voice active
+SIM1 voice held
+SIM1 calling
+SIM2 calling
+SIM1 incoming
+SIM2 incoming
+SIM1
+SIM2
+Not allowed to dial
+SIM2 call settings
+SIM1 call settings
+SIM1 call history
+SIM2 call history
+Missed calls
+SIM1 missed calls
+SIM2 missed calls
+Release & answer
+Setup call conference & answer
+SIM selection
+Reply sms?
+No SIM card
+Record
+Stop record
+Sending request
+Calling
+H-Free
+H-Held
+Call list
+Call menu
+Hold
+"End active,then retrieve"
+New call
+Phonebook
+Sound recorder
+Loud SP/Handset
+End held/End all held
+DTMF
+Drop
+Loud speaker is turned on
+Loud speaker is turned off
+Keypad unlocked
+Press * to unlock
+Press Unlock and then *
+Smart Hindi
+Multitap Hindi
+ES
+es
+Smart ES
+Smart es
+DA
+da
+Smart DA
+Smart da
+FR
+fr
+Smart FR
+Smart fr
+DE
+de
+Smart DE
+Smart de
+IT
+it
+Smart IT
+Smart it
+Smart RU
+Smart ru
+TR
+tr
+Smart TR
+Smart tr
+PT
+pt
+Smart PT
+Smart pt
+ID
+id
+Smart ID
+Smart id
+MS
+ms
+Smart MS
+Smart ms
+VI
+vi
+Smart VI
+Smart vi
+Thai
+Smart Thai
+Volume
+Keytone volume
+Cannot change silent mode setting
+Light only
+Connect
+Camp on
+Extra tone
+Customize
+Profile options
+General mode activated
+Meeting mode activated
+Outdoor mode activated
+Indoor mode activated
+Silent mode activated
+Melody
+Key tone
+Alert type
+Ring type
+Repeat
+Ascending
+Ring Tone
+Alarm Tone
+Tone settings
+Answer mode
+Vib. only
+Vib. and ring
+Vib. then ring
+Ring only
+Any key
+Alarm
+<File not exist>
+Set as ringtone
+Forward to Phonebook
+De-associate
+Replace
+Set as alarm tone
+Keypad
+Warning
+From phone
+From card
+File already exists
+File path/name too long
+File too large
+Silent
+Click
+Tone
+General
+Meeting
+Outdoor
+Indoor
+Headset
+Bluetooth
+Bluetooth Activated
+Bluetooth Deactivated
+Ring
+MIDI
+Ring 1
+Ring 2
+Ring 3
+Ring 4
+Ring 5
+Ring 6
+Ring 7
+Ring 8
+Ring 9
+Ring 10
+MIDI 1
+MIDI 2
+MIDI 3
+MIDI 4
+MIDI 5
+MIDI 6
+MIDI 7
+MIDI 8
+MIDI 9
+MIDI 10
+MIDI 11
+MIDI 12
+MIDI 13
+MIDI 14
+SIM1 incoming call
+SIM2 incoming call
+SIM1 message
+SIM2 message
+SIM1 Message Tone
+SIM2 Message Tone
+Language set English
+Language set Trad. Chinese
+Engineer mode is not set
+IMEI
+Factory mode is not set
+Unknown number
+entries
+times
+Received calls
+Dialed number
+missed call
+ In progress
+Call menu for multiple active and single held calls
+Call Info
+missed calls
+Read
+Delete call logs
+Text message counter
+Sent
+Received
+Reset Counter
+No message
+message(s)
+Call timers
+Auto quick end
+Set
+Time (1~9999s)
+Last call
+Total Sent
+Total Received
+Reset all
+Reset all?
+Torchlight
+Calendar
+All Tasks
+TorchLight On
+TorchLight Off
+Unit converter
+Weight
+Length
+Input
+Kg<->pound
+Kg
+Pound
+Km<->mile
+M<->yard
+M<->foot
+Cm<->inch
+Km
+Mile
+Cm
+Inch
+Meter
+Yard
+Foot
+Kg<->ounce
+Ounce
+Currency converter
+Rate
+Input currency
+Local
+Foreign
+Wrong input
+Input Rate
+Calculator
+Bookshelf
+Clean up bookshelf
+Open ebook
+Book info
+Apply global settings
+Global settings
+Not Enough Memory
+Empty bookmark
+Save settings?
+Bookmark list is empty
+Invalid Format
+Not found
+Error while opening the book
+Open in Ebook folder?
+Font style
+Font size
+Scroll by
+Auto scroll
+Scroll speed
+Full screen
+Encoding
+Bold
+Italic
+Large
+Small
+Medium
+Page
+Line
+Select storage
+Ebook: Please wait
+Settings applied
+Error while restore
+Phone memory
+External card
+Bookmark deleted
+Maximum number of bookmarks added
+How to use shortcuts:
+
+Use key 0 to go to book settings screen.
+
+Use key 1 for help.
+
+Use key 2 to add a bookmark.
+
+Use key 3 to go to find screen.
+
+Use key 4 to go to jump to screen.
+
+Use key 5 to go to bookmark.
+
+Use key 6 to find next.
+
+Use key 7 to toggle the auto scroll.
+
+Use key 8 to delete bookmark.
+
+Use key 9 to toggle full screen mode.
+Search string is incomplete
+Find
+Find next
+Jump to
+Go to bookmark
+Add bookmark
+Delete bookmark
+Full screen off
+Full screen on
+Auto scroll on
+Auto scroll off
+Case sensitive
+Case insensitive
+Beginning
+Middle
+Input percentage
+Title:
+Size:
+File format:
+Apply global settings?
+Delete All Files?
+Overwrite bookmark?
+Jump not allowed
+Percentage:
+1 ~ 100
+Delete the bookmark?
+Bookmark added
+Bookshelf cleaned
+Incorrect encoding
+Ebook rearder
+Bookmark 
+Delete ebook: 
+?
+Confirm jump?
+Ebook: Moving file
+Alignment
+Failed to add bookmark
+"The ebook is initializing, please wait"
+UCS-2 (Unicode)
+UTF-8
+ASCII (Western Windows)
+Up key settings
+Down key settings
+Left key settings
+Right key settings
+Center key settings
+Memo
+Memo List
+Delete this item?
+Delete all items in this folder?
+Empty Note
+Option
+Stop
+Snooze
+Once
+Everyday
+Custom
+Edit Alarm
+Power on?
+Alarm tone
+FM radio
+Channel list
+Manual input
+Preview
+Frequency: 87.5 ~ 108.0
+Earphone is needed for FM radio
+Please set alarm tone
+Please plug in earphone
+Please select FM Channel/Frequency
+Snooze (min)
+Default
+Edit power on/off
+Disable
+Enable
+Conflict
+Power off?
+Lunar calendar
+20
+30
+SC
+GC
+BS
+R
+WI
+SE
+PB
+GR
+GF
+GE
+SS
+SH
+GH
+BA
+LH
+WD
+AE
+CD
+FD
+BW
+GS
+WS
+M
+C
+T
+D
+S
+H
+E
+O
+I
+G
+P
+J
+Y
+B
+W
+X
+Z
+N
+F
+L
+Jump to date
+Date
+Date error
+Empty subject
+Enter Correct Time
+End time should not be earlier than start time
+Task List
+Subject
+Reminder
+Time
+Delete Task
+Templates
+Have a date with somebody
+Meeting on Tue
+Make a phone call to somebody
+Go shopping with somebody
+Send mail to somebody
+Remember to bring something
+Buy something
+Take child at 12:00
+Somebody's birthday
+Wedding anniversary
+View Tasks
+Daily
+Weekly
+Monthly
+Mark Several
+Delete marked message?
+Copy marked message to phone?
+Move marked message to phone?
+Copy marked message to SIM?
+Move marked message to SIM?
+Delete marked messages?
+Copy marked messages to phone?
+Move marked messages to phone?
+Copy marked messages to SIM?
+Move marked messages to SIM?
+message can not be deleted
+message can not be copied
+message can not be moved
+messages can not be deleted
+messages can not be copied
+messages can not be moved
+Press Star to OnOff
+Touch Box to OnOff
+Call me now.
+Where are you now?
+Be right back.
+I am busy now.
+Sorry!
+Thank you!
+How was the day?
+Long time no see.
+Lots of luv!
+How are you?
+To: 
+From:
+msg
+Voice mail server
+SMS settings
+SIM:
+Phone:
+Show style
+Show mixed
+Show divided
+SIM1 message settings
+SIM2 message settings
+SIM1 Inbox
+SIM2 Inbox
+SIM1 Outbox
+SIM2 Outbox
+Send from SIM1
+Send from SIM2
+SIM1 send options
+SIM2 send options
+SIM1: Sending SMS
+SIM2: Sending SMS
+New SIM1 voicemail
+New SIM2 voicemail
+New SIM1 Fax
+New SIM2 Fax
+New SIM1 Email
+New SIM2 Email
+New SIM1 text message
+New SIM2 text message
+SIM1 delivery report
+SIM2 delivery report
+SIM2 message from
+SIM1 message from
+Save to SIM1
+Save to SIM2
+Delete all messages from SIM1 Inbox?
+Delete all messages from SIM1 Outbox?
+Delete all messages from SIM2 Inbox?
+Delete all messages from SIM2 Outbox?
+Unsentbox
+Delete all messages from Unsentbox
+Deleted
+Erased!
+Delivery report
+Pending
+Report
+Write message
+Inbox
+Sentbox
+Delete all messages from Sentbox
+Outbox
+Drafts
+SMS Status
+Send options
+Enter number
+Save as draft
+Save and send
+Use number
+Message body
+Forward
+Number list
+Message Option
+Delete all messages from Inbox?
+Delete all messages from Outbox?
+Delete all messages from Drafts?
+New voicemail
+New Fax!
+New E-Mail!
+Failure
+Profile Setting
+Profile 1
+Profile 2
+Profile 3
+Profile 4
+Common settings
+1 hour
+12 hours
+1 day
+1 week
+Maximum
+Text
+Fax
+Email
+Notification
+Memory full for new incoming message
+Message sent but save failed
+Not sent. Saved in Outbox
+Message send failed
+Not Sent, Stored in Outbox
+Sent and saved
+Send and save failed
+SMSC address
+Profile Name
+SC Address
+Valid Period
+Message type
+Stop Sending SMS!
+SMS is in initializing!
+Reading SMS
+Sending SMS
+New message
+Message from
+Not Supported!
+Read failed
+Object exist
+Object exceed
+Not enough space
+Message length exceeded
+Number empty
+Maximum number length exceeded
+Template Option
+Erase
+Edit Template
+Delivery Report
+Reply path
+Text message not ready
+Incoming text message
+Broadcast message
+SIM1 Broadcast Message
+SIM2 Broadcast Message
+SIM3 Broadcast Message
+SIM4 Broadcast Message
+Receive mode
+Read message
+Channel settings
+Languages
+Select channel
+Channel editor
+Channel title
+Channel ID
+CB not ready yet
+SC empty! Stored in Outbox
+SC empty! Store in Outbox fail
+Duplicate number not allowed
+Number exceeded
+All channels
+All languages
+Channel 1
+Channel 2
+Channel 3
+Channel 4
+Channel 5
+Channel 6
+Channel 7
+Channel 8
+Channel 9
+Channel 10
+Channel 11
+Channel 12
+Channel 13
+Channel 14
+Channel 15
+Channel 16
+Channel 17
+Channel 18
+Channel 19
+Channel 20
+Channel 21
+Channel 22
+Channel 23
+Channel 24
+Channel 25
+Channel 26
+Channel 27
+Channel 28
+Channel 29
+Channel 30
+Channel 31
+Channel 32
+Channel 33
+Channel 34
+Channel 35
+Channel 36
+Channel 37
+Channel 38
+Channel 39
+Channel 40
+Channels
+Channel options
+Unspecified
+Channel full
+Afar
+Abkhazian
+Afrikaans
+Amharic
+Arabic
+Assamese
+Aymar
+Azerbaijani
+Bashkir
+Byelorussian
+Bulgarian
+Bihari
+Bislama
+Bengal
+Tibetan
+Breton
+Catalan
+Corsican
+Czech
+Welsh
+Danish
+German
+Bhutani
+Greek
+English
+Esperanto
+Spanish
+Estonian
+Basque
+Persian
+Finnish
+Fiji
+Faroese
+French
+Frisian
+Irish
+Scots Gaelic
+Galician
+Guarani
+Gujarati
+Hausa
+Hebrew
+Hindi
+Croatian
+Hungarian
+Armenian
+Interlingua
+Interlingue
+Inupiak
+Icelandic
+Italian
+Inuktitut
+Japanese
+Javanese
+Georgian
+Kazakh
+Greenlandi
+Cambodian
+Kannada
+Korean
+Kashmiri
+Kurdish
+Kirghiz
+Latin
+Lingala
+Laothian
+Lithuanian
+Latvian
+Malagasy
+Maori
+Macedonia
+Malayalam
+Mongolian
+Moldavian
+Marathi
+Malay
+Maltese
+Burmese
+Nauru
+Nepali
+Dutch
+Norwegia
+Occitan
+Oromo
+Oriya
+Punjabi
+Polish
+Pashto
+Portuguese
+Quechua
+Rhaeto Romance
+Kirundi
+Romanian
+Russian
+Kinyarwanda
+Sanskrit
+Sindhi
+Sangho
+Serbo Croati
+Sinhalese
+Slovak
+Slovenian
+Samoan
+Shona
+Somali
+Albanian
+Serbian
+Siswati
+Sesotho
+Sundanes
+Swedish
+Swahili
+Tamil*
+Telugu
+Tajik
+Tigrinya
+Turkmen
+Tagalog
+Setswana
+Tonga
+Turkish
+Tsonga
+Tatar
+Twi
+Uighur
+Ukrainian
+Urdu
+Uzbek
+Vietna
+Volapu
+Wolof
+Xhosa
+Yiddis
+Yoruba
+Zhuang
+Chinese
+Zulu
+Voice Mail Not Ready Yet!
+Voice Mail Option
+Connect to Voice
+Insert PHB number
+Insert PHB name
+Services
+Information num
+Dial
+Do you want to dial out with a premium rate?
+Sorry.
+This number is not accessible when roaming
+Proceed with call?
+Send SMS
+Error sending text message
+Text message sent
+Sending SS
+Error sending SS
+SS sent
+Sending USSD
+Error sending USSD
+USSD sent
+Send DTMF
+Sending DTMF
+Error sending DTMF
+DTMF sent
+Make GPRS connection for browser?
+Setup call
+Send SS
+Send USSD
+Play tone
+Display text
+Get in key
+Get input
+Select item
+Setup menu
+Setup idle mode text
+Perform card APDU
+Power on card
+Power off card
+Get reader status
+Open channel
+Close channel
+Receive data
+Send data
+Get channel status
+Reserved for TIA/EIA-136
+End of Proactive Session
+Playing SIM tone
+Number changed to
+SIM not support
+Please input at least: 
+Engineer Mode
+Cell Environment
+BtMenuTxTest
+Network Info
+RR Cell Sel
+RR Ch Dscr
+RR Ctrl Chan
+RR RACH Ctrl
+RR LAI Info
+RR Radio Link
+RR Meas Rep
+CC Chan Info
+CC Call Info
+CB Info
+Device
+LCD
+Set Contrast
+Set Bias Ratio
+Set Line Rate
+Set temperature
+Set Param 1
+GPIO
+List GPO/GPIO
+GPIO Editor
+GPO Editor
+Mode:
+Direction:
+Curr. Level:
+PWM
+"PWM Start, LSK to Stop"
+Set Freq
+Set Duty Cycle
+PWM Editor
+Frequency:
+Duty:
+Level:
+PDN_con0
+PDN_con1
+PDN_con2
+PDN_con3
+EINT
+ADC
+Set Default Level
+MainLCD Contrast
+Battery
+PWM 1
+PWM 2
+PWM 3
+Set UART
+TST Config
+PS Config
+UART 1
+UART 2
+UART 3
+IRComm
+AUTO
+75
+150
+300
+600
+1200
+2400
+4800
+7200
+9600
+14400
+19200
+28800
+33900
+38400
+57600
+115200
+230400
+460800
+921600
+Sleep Mode
+SWDBG
+OFF
+DSP L1
+DSP PS
+L1 PS
+MCU
+DSP L1 PS
+FIR
+Set Volume
+Speech
+Side Tone
+Key Tone
+Call Tone
+Sound
+Media
+Microphone
+Profile mode
+LoudSp Mode
+Headset Mode
+Echo Suppression
+Energy Thresh 1
+Delay 1
+Energy Thresh 2
+Delay 2
+Max Swing
+Volume 0
+Volume 1
+Volume 2
+Volume 3
+Volume 4
+Volume 5
+Volume 6
+FIR 0
+FIR 1
+FIR 2
+FIR 3
+FIR 4
+FIR 5
+Direct Apply
+GPRS Act
+Attach
+Activate PDP
+Deactivate PDP
+Send Norm Data
+Send RLC Data
+Send Data
+PING
+IP Addr:
+Count:
+Timeout:
+PDP Context 1
+PDP Context 2
+PDP Context 3
+PDP Context 4
+PDP Context 5
+PDP Context 6
+PDP Context 7
+PDP Context 8
+PDP Context 9
+PDP Context 10
+PDP Context 11
+PDP Context 12
+PDP Context 13
+PDP Context 14
+PDP Context 15
+Band Sel.
+900 Band
+1800 Band
+Dual Band
+1900 Band
+850 Band
+Misc.
+Auto Answer
+High Speed SIM
+Backlight Mode
+Detection Mode
+Assert Testing
+MMI Debug
+Memoey Dump
+RAM Test
+AMR
+WAP
+WAP Assert for Debug
+Offline Page
+User Agent
+MAUI E800
+SONY P800
+NOKIA 7250i
+SHARP GX21
+SONY T610
+SAMSUNG
+NOKIA 6230
+MOTO V303
+Accept Header
+WAP 1.2.1
+WAP 2.0
+WML
+XHTML
+HTML
+MMS Version
+MMS Default
+MMS 1.0
+MMS 1.1
+MMS 1.2
+J2ME TCK
+PWR Duration
+Auto Test List
+Add From List
+Change Priority
+Enter Priority
+Remove
+PWR Down Control
+Debug Info
+FS trace
+Last Exception
+Success.
+Poweroff in 3 sec
+Please restart
+Update
+Update Parameter?
+Can't Update!!
+Parameter Updated!!
+Successfully Set!!
+Set Error!!
+Bluetooth RF Test
+TX Test
+RX Test
+BD Address
+Enter Test Mode
+VCO Test
+Singlehop Test
+CMU200 Test
+TC3000 Inquiry
+N4010 Test
+Channel
+DH 1
+DH 3
+DH 5
+Turn off BT first!
+"After test, MS will power off!!"
+Genernal Test
+Get Chip version
+Exit Test Mode
+Start Testing
+Factory mode
+Version
+Resource BIN
+LANGPACK
+CUSTPACK
+LED
+LCD contrast
+Loud spk
+Echo loop
+Vibrator
+Receiver
+Charger
+Ringtone
+RTC
+Auto display
+Red
+Green
+Blue
+White
+Black
+Version Info Summary
+SW Version
+HW Module
+Build no.
+RTC set. Auto power-on later
+Auto Test
+Item Test
+Test Info
+Restore Settings
+Dev Info
+Phase Check
+Calib Info
+Auto test
+Test result
+Start
+Pass
+Fail
+Retest
+Exit
+All passed
+All tests done
+DeepSleep
+Not finished
+Red LED flashing
+Green LED flashing
+Blue LED flashing
+Please open/close CLAM
+LCM/Keypad backlight
+Please test receiver
+Please test MIC
+Please test speaker
+Please test headset
+Melody playing
+Vibrating
+Nand Testing
+UART Testing
+Test left Speaker
+Test right Speaker
+MTBF
+UART
+Nand Flash
+Camera
+Sensor Setting
+ISP Setting
+Save To NVRAM
+Restore Default
+Restore?
+Parallel line test
+NxM point test
+Please insert earphone
+Camp
+FM Radio
+Calibrated
+CalibInfo
+restore factory settings
+Failed to open file
+No Card
+Failed to play
+Device busy
+Bad format
+Exceed file limit
+Audio content error
+Unsupported channel
+Unsupported frequency
+Unsupported type
+List
+Playlist
+Detail
+Add to ringtones
+Remove all
+Refresh list
+One
+All
+List auto gen.
+Pre. playlist
+Shuffle
+Background play
+BT stereo output
+BT stereo headset
+Must select a headset
+Cannot use Bluetooth in flight mode
+Size
+Title
+Artist
+Album
+Genre
+Year
+Quality
+Mono
+Stereo
+Can't Update List: Disk Full
+Cannot update list: Access file fail
+Processing
+File in different storage
+Cannot pause
+Recorder
+Append
+Rename
+Card
+Pref. Storage
+File format
+WAV
+Pause
+Cont.
+List Full
+Cannot open
+List Error
+Drive not found
+Command error
+Warning!!
+Success!!
+No Record!!
+Recording
+Paused...
+Playing
+Can record more than
+Write protection
+WAV only on card!!
+Empty Filename!
+Error reserved
+Param error
+Invalid filename
+Too many files
+No more files
+Wrong media
+Invalid file system
+File not found
+Invalid file handle
+Unsupported device
+Unsupported driver function
+Corrupted partition table
+Too many drives
+Invalid file pos
+Access denied
+String buffer too small
+General failure
+Path not found
+Fat alloc error
+Root dir full
+Disk full
+Timeout
+Bad sector
+Media changed
+Sector not found
+Address mark not found
+Drive not ready
+Dma overrun
+Crc error
+Device resource error
+Invalid sector size
+Out of buffers
+File(Folder) already exists
+Long file pos
+Bad dir entry
+Read only
+System crash
+Memory capacity exceeded
+Cancelled
+Disk mount error
+Path too deep
+Not enough resource
+MSDC mount error
+MSDC read sector error
+MSDC write sector error
+MSDC discard sector error
+MSDC not ready
+MSDC not present
+Flash erase busy
+Lock mutex fail
+Storage Sel.
+From Card
+Card plugged in
+Card plugged out
+DRM Rights
+DRM Content                   DRM內容
+Folder Option
+File Option
+New folder
+Format
+Scan disk
+Formatting
+Format?
+Install
+Sort
+Delete all files
+To Wallpaper
+To Sub Wallpaper
+To Screen Saver
+To Power On Display
+To Power Off Display
+To PhoneBook
+User profiles
+To SMS
+Tasks
+To Bluetooth
+Type
+Rename Option
+EMS file only
+"BMP, GIF, JPEG file only"
+"BMP, GIF file only"
+Please input the filename
+Free:
+Total:
+Date:
+No files
+[Invalid Format]
+Unsupported resolution
+"Video size too large,
+limit "
+Video too long 
+File too large 
+Image too large
+Unable to display
+File too large
+Unable to display
+Storage
+Resume
+No Memory Card
+Invalid file
+"Memory card is locked, can't create Video folder"
+Failed to snapshot
+DV
+To player
+Camcorder settings
+Video settings
+To Camera
+Effect settings
+Restore default
+White balance
+Level 1
+Level 2
+Level 3
+Level 4
+Level 5
+LED highlight
+EV
+Size limit reached
+Record audio
+Sepia
+Sepia Red
+Sepia green
+Sepia blue
+Grayscale
+Color invert
+Daylight
+Tungsten
+Fluorescent
+Cloudy
+EV -1
+EV -0.5
+EV 0
+EV +0.5
+EV +1
+Memory card is locked.
+Can't write in
+Camcoder module not ready
+Failed to record
+Restore default settings?
+Adding
+Add video?
+Save File Failed
+Reach time limit
+Reach size limit
+Time update
+New time zone has been detected. Do you want to change the time?
+Stopwatch
+nWay stopwatch
+Split timing
+Lap timing
+View records
+Lap
+Memory full. Replace old record?
+Not saved
+Replace record
+Save Stopwatch
+Total
+Stop previous stopwatch?
+Photos
+Camera settings
+To VideoRecorder
+Image settings
+Set frame
+Self capture
+Flash
+Shutter sound
+Night mode
+Anti-flicker
+AE meter
+ISO
+Delay timer
+Cont. shot
+Image size
+Image quality
+Brightness
+Level-2
+Level-1
+Level 0
+Level+1
+Level+2
+Edit effect
+Saturation
+Hue
+Sound 1
+640x480
+480x640
+320x240
+240x320
+176x220
+128x160
+Undefined
+Good
+Storage not ready
+GPRS is active.
+Can't enter
+Camera module not ready
+Camera error
+Switch preview to SubLCD
+Switch preview to MainLCD
+Press * switch to MainLCD
+Capturing
+Burst capturing
+Save images?
+Only main LCD size support add frame
+Capture failed
+Snapshot
+Browse style
+List style
+Matrix style
+"Memory card is locked, can't create Photos folder"
+Auto search
+Auto search and save channels?
+Channel name
+Frequency
+One decimal digit only
+New channel
+Please power on first
+Loudspeaker
+File list
+Record format
+Record storage
+Invalid format
+Can't open
+MHz
+Abort?
+Schedule FM record
+Record settings
+Record file
+New file
+Append file
+Filename too long
+Please select append file
+End time must be greater than start time
+Start time must be greater than current time
+Record time overlapped
+System interrupted
+User stop
+User pause
+Use default file to record
+Record time expired
+Invalid FM frequency
+Cannot create folder
+Cannot record in USB mode
+Schedule record <1> finish:
+Schedule record <2> finish:
+Schedule record <3> finish:
+Schedule record <4> finish:
+USB config
+Reboot for mass storage?
+Mass storage
+COM port
+Shutdown for mass storage
+Power on for Mass Storage
+COM port configuring
+USB: Function not allowed
+Disc.
+Swap Bluetooth voice path
+Connect default Bluetooth headset
+No default Bluetooth headset
+Conn.
+Power
+Switching
+Bluetooth switched on
+Bluetooth switched off
+Release all connections
+Release device connections
+Releasing
+Connection released
+Inquiry audio device
+Inquiry Opp Device
+Inquiry new device
+Discovered devices
+Stop Searching
+Stop searching
+"have been a conect device, can't  Searching!"
+Bond
+Bonding
+Bonding Failed
+Passcode
+Pair
+Pairing failed
+Paired
+Pairing
+Connect and set as authorized audio device?
+Accept connection from
+accept paring came from
+Connecting
+Disconnect
+Disconnecting
+Refresh
+Refresh Service List
+Refreshing
+"Can't switch,please close current application"
+My device
+Connected services
+Set as default audio device
+Authorisation
+Unauthorisation
+Delete All
+Service list
+Inquiry New Device
+Active devices
+Visibility
+Change device name
+Authentication
+Audio path
+Leave in phone
+Forward to Bluetooth headset
+FTP
+Remote SIM mode
+About
+Device name:
+Supported services:
+Device address:
+ connected
+ disconnected
+Established
+Released
+Transfer voice to Bluetooth headset
+Transfer voice back to phone
+SPP profile
+LAP profile
+DUN profile
+Sync profile
+OPP profile
+FTP profile
+Fax profile
+CTP profile
+AUDIO_SOURCE Profile
+AUDIO_SINK Profile
+AVRCP profile
+A2DP profile
+ICP profile
+PAN_PANU profile
+PAN_NAP profile
+PAN_GN profile
+DIRECT_PRINTING Profile
+BIP profile
+Handsfree profile
+Headset profile
+BPP profile
+HID profile
+SAP profile
+PBAP profile
+BPPS Profile
+Unknown profile
+"Initializing Bluetooth now, wait a moment"
+Hardware error
+ failed
+Service list empty
+Power on Bluetooth first?
+Release all connections first?
+Release device connections first?
+Try to connect with HFP first
+Currently unavailable
+"Paired device full, delete some devices first"
+This service is prohibited by A2DP
+Prohibited by A2DP
+Switch Speech To
+Waiting for pairing result
+"Cancelling inquiry, please wait"
+Set visibility to be off
+Set visibility to be on
+"Operation prohibited, please disconnect HFP or HSP first."
+Bluetooth now in use. Not Allowed.
+Cannot be NULL!
+Prohibited by max links reached
+"Prohibited by remote SIM mode, shall deactivate remote SIM mode first."
+Activating
+Deactivating
+Remote control
+Last Device
+Connect by remote HID host device first
+Paired Device
+Desktop
+Presenter
+Exit Remote Control?
+FTP settings
+Shared folder
+Access right
+Receive Folder
+Full control
+Accept FTP request from 
+File stored at shared folder
+"FTP server is busy, please try again later"
+Disconnect FTP connection first
+FTP connection disconnected
+Write file failed
+File stored in
+Browse
+file
+Receive data via Bluetooth?
+Bluetooth Device Busy
+Sending
+OPP connection disconnected
+Unknown file type
+folder
+files
+Connection is busy
+Receiving
+Details
+Cancelling
+Dualmode Engineer Mode
+Switch to the same mode
+MTPNP Help Information
+Dual SIM open
+Only SIM1 open
+Only SIM2 open
+Dual mode switching
+Phonebook extra
+Show SIM2 owner number
+Disable switch mode
+SIM1 closed
+SIM2 closed
+NO SIM card
+SIM1 blocked
+SIM2 blocked
+Input SIM1 PIN
+Input SIM2 PIN
+Input SIM1 PIN2
+Input SIM2 PIN2
+Cancel SIM1 verify
+Cancel SIM2 verify
+SIM1 security settings
+SIM2 security settings
+SIM1 lock
+SIM2 lock
+SIM2 PIN
+SIM2 PIN2
+SIM1 network settings
+SIM2 network settings
+Network Setup
+GPRS connection
+SIM2 invalid
+Sort by alphabet
+Sort by default
+SIM1 broadcast message
+SIM2 broadcast message
+SIM1 voicemail server
+SIM2 voicemail server
+Voice mail options
+Call voicemail
+Profile settings
+Preferred storage
+Profile name
+Validity period
+From SIM2 To Phone
+From Phone To SIM2
+From SIM1 To SIM2
+From SIM2 To SIM1
+Copy From SIM2 To Phone
+Copy From SIM2 To SIM1
+SIM2 only
+Copy From Phone To SIM2
+Copy From SIM1 To SIM2
+Copy From SIM1 To Phone
+Copy From Phone To SIM1
+SIM1: Phone storage full for new incoming message
+SIM2: Phone storage full for new incoming message
+Select source
+Select destination
+SMS not usable
+End All Held Card2
+End All Held Card1
+Swap Card2
+Swap Card1
+SIM1 not available
+SIM2 not available
+Swap to Card1
+SIM1 call
+SIM2 call
+Accept
+SIM1 Open
+SIM2 Open

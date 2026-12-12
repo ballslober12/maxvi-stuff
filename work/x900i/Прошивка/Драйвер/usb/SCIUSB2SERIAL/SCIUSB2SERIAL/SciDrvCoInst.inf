@@ -1,0 +1,20 @@
+[version]
+signature = "$Windows NT$"
+ 
+[DestinationDirs]
+DefaultDestDir = 11    ; DIRID_SYSTEM
+ 
+[DefaultInstall]
+CopyFiles = CoInstaller_CopyFile
+AddReg = CoInstaller_AddReg
+ 
+[CoInstaller_CopyFile]
+SciDrvCoInst.dll
+
+[CoInstaller_AddReg]
+HKLM,System\CurrentControlSet\Control\CoDeviceInstallers, {4D36E96D-E325-11CE-BFC1-08002BE10318},0x00010008, "SciDrvCoInst.dll,SciDrvCoInst"    ; Modem class
+HKLM,System\CurrentControlSet\Control\CoDeviceInstallers, {4D36E978-E325-11CE-BFC1-08002BE10318},0x00010008, "SciDrvCoInst.dll,SciDrvCoInst"	; Port class
+HKLM,System\CurrentControlSet\Control\CoDeviceInstallers, {36FC9E60-C465-11CF-8056-444553540000},0x00010008, "SciDrvCoInst.dll,SciDrvCoInst"	; USB class
+HKLM,System\CurrentControlSet\Control\CrashControl, CrashDumpEnabled, 0x00010001, 0x00000002
+HKLM,System\CurrentControlSet\Control\CrashControl, DumpFile, 0x00020000, "d:\MEMORY.DMP"
+;HKLM,System\CurrentControlSet\Control\CrashControl, MinidumpDir, 0x00020000, "d:\dump\minidump"

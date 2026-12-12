@@ -1,0 +1,26 @@
+# Build and run artifacts — do not commit.
+build/
+*.o
+*.a
+*.elf
+*.map
+*.bin
+__pycache__/
+*.pyc
+
+# Kernel build output
+kernel/blackroolinux/blackroo/linux
+kernel/blackroolinux/blackroo/linux.bin
+kernel/blackroolinux/blackroo/System.map
+kernel/blackroolinux/build/
+kernel/blackroolinux/output/
+
+# Userspace build output
+kernel/blackroolinux/userland/brsh
+kernel/blackroolinux/userland/minic/crt0.o
+kernel/blackroolinux/userland/minic/minic.o
+kernel/blackroolinux/userland/minic/hello
+
+# Vendored SDK / captures: large, third-party, and not needed to build Linux.
+# Keep locally, or publish separately / as a submodule.
+sdkwork/
