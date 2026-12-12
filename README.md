@@ -19,3 +19,4 @@ how to go to open usb mode
 3 .4 hold 0 button for abt 10 seconds then it will say OPEN USB MODE or smth idk
 
 done
+## i only made work with Maxvi C27i so if there  amy other frimwares x800I #ignoredat
