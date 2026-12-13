@@ -1,13 +1,15 @@
 # MAXVI C27i (RDA8809) — Linux / uClinux bring-up
 
 Status: **real no-MMU Linux boots from RAM and is driven from the PC.**
+`/bin/sh` is BusyBox 0.60.5, running from an ext2 initrd in RAM.
 
 ## Real Linux over the PC link
 
 `kernel/blackroolinux/blackroo` is a small no-MMU Linux 2.4 tree (Blackroo,
-MIPS-I, `arch/mipsnommu`) that boots entirely from PSRAM and runs `brsh` on the
-phone's LCD and keypad.  It is genuine Linux: scheduler, VFS, ext2 initrd,
-processes, syscalls, timer interrupts.
+MIPS-I, `arch/mipsnommu`) that boots entirely from PSRAM and runs BusyBox
+0.60.5 (`hush`) on the phone's LCD and keypad.  It is genuine Linux:
+scheduler, VFS, ext2 initrd, processes, syscalls, timer interrupts and procfs.
+The kernel mounts `/proc` itself and then `execve()`s `/bin/sh`.
 
 Linux has no USB driver, and the ROM monitor owns USB while a payload runs.
 The two therefore take turns:
@@ -20,6 +22,11 @@ The two therefore take turns:
 
 So every command is the *same* running Linux shell, one USB round trip apart.
 Nothing is written to flash.
+
+The kernel also carries a dead-man switch: if userspace runs for about nine
+seconds without any console I/O, it hands the machine back to the ROM monitor
+instead of leaving USB dead.  Every read and write kicks the deadline forward,
+so an idle shell and a long output never trip it.
 
 Start the phone in the ROM monitor (hold `0` while powering on; USB
 `1e04:0900`), then:
@@ -35,19 +42,47 @@ python3 tools/pclink.py --cmd fastfetch # run one command and exit
 Example session:
 
 ```
-pc> uname
-Linux playstation 2.4.0.0pre0 #54 ... mipsnommu
+pc> uname -a
+Linux c27i 2.4.0.0pre0 #97 ... mipsnommu unknown
 pc> fastfetch
+
       /\       /\        Blackroo Linux
-     |  \_____/  |       kernel  Linux 2.4.0.0pre0
-      \    ^    /        arch    mipsnommu (MIPS-I, no MMU)
-       \  '-'  /         memory  39708 KB used of 40764 KB
-        )     (          root    ramdisk (ext2, RAM only)
+     |  \_____/  |       --------------
+     |   o   o   |       host    c27i
+      \    ^    /        kernel  Linux 2.4.0.0pre0
+       \  '-'  /         arch    mipsnommu (MIPS-I, no MMU)
+        )     (          uptime  9s
+       /       \         memory  39.0 MB used of 39.7 MB
+      |  .---.  |        free    672 KB
+      |  | o |  |        procs   5
+      |  '---'  |        shell   BusyBox 0.60.5 hush
+       \       / \       display 128x160 LCD + keypad
+        |     |   '--.   root    ramdisk (ext2, RAM only)
+       _|     |_     '.  link    PC link (ROM monitor)
+      (___) (___)______)  Blackroo 2022-2026
 ```
 
-Builtins include `uname`, `ls`, `cat`, `ps`, `top`, `df`, `fetch`/`fastfetch`,
-`echo`, `peek`/`poke`.  If the USB endpoint goes away, power-cycle the phone
-and hold `0` to get the monitor back; a power cycle always restores it.
+The applets in the current image are `basename cat chmod chown clear cp date
+df dirname echo fastfetch free grep id kill killall ln ls mkdir mknod more
+mount mv ps pwd reset rm rmdir sleep sync test touch tty umount uname uptime
+whoami`.  There is no `fork()` under `NO_MM`, so applets run **inside** the
+shell: pipelines, redirection and starting a separate ELF do not work yet.
+
+If the USB endpoint goes away, power-cycle the phone and hold `0` to get the
+monitor back; a power cycle always restores it.
+
+### Building userspace
+
+The only compiler that produces working binaries is the EGCS 2.91.66 toolchain
+in the tree:
+
+```
+export PATH=$PWD/kernel/blackroolinux/sdk/toolchain/bin:$PATH
+mipsel-linux-gcc ...    # EGCS 2.91.66, static, -mips1 -mno-abicalls
+```
+
+`docs/TOOLCHAIN.md` has the exact uClibc flags, the fixed-address link script
+and the rules an in-process applet must follow.
 
 ## What the phone actually is
 

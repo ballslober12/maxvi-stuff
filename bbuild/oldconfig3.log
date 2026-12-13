@@ -1,0 +1,51 @@
+rm -rf include/bits
+mkdir -p include/bits
+#
+# using defaults found in .config
+#
+*
+* uClibc Configuration
+*
+*
+* Target Architecture Features and Options
+*
+Target CPU has a memory management unit (MMU) (UCLIBC_HAS_MMU) [N/y/?] n
+Enable floating point number support (UCLIBC_HAS_FLOATS) [N/y/?] n
+Compiler Warnings (WARNINGS) [-Wall] -Wall
+Linux kernel header location (KERNEL_SOURCE) [/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo] /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo
+*
+* General Library Settings
+*
+Generate Position Independent Code (PIC) (DOPIC) [N/y/?] n
+Support global constructors and destructors (UCLIBC_CTOR_DTOR) [N/y/?] n
+POSIX Threading Support (UCLIBC_HAS_THREADS) [N/y/?] n
+Large File Support (UCLIBC_HAS_LFS) [N/y/?] n
+Malloc Implementation (malloc) [malloc] malloc
+Dynamic atexit() Support (UCLIBC_DYNAMIC_ATEXIT) [Y/n/?] y
+Shadow Password Support (HAS_SHADOW) [N/y/?] n
+Regular Expression Support (UCLIBC_HAS_REGEX) [Y/n/?] y
+Support only Unix 98 PTYs (UNIX98PTY_ONLY) [Y/n/?] y
+Assume that /dev/pts is a devpts or devfs file system (ASSUME_DEVPTS) [Y/n/?] y
+*
+* Networking Support
+*
+IP version 6 Support (UCLIBC_HAS_IPV6) [N/y/?] n
+Remote Procedure Call (RPC) support (UCLIBC_HAS_RPC) [Y/n/?] y
+  Full RPC support (UCLIBC_HAS_FULL_RPC) [Y/n/?] y
+*
+* String and Stdio Support
+*
+Wide Character Support (UCLIBC_HAS_WCHAR) [N/y/?] n
+Use the old vfprintf implementation (USE_OLD_VFPRINTF) [N/y/?] n
+*
+* Library Installation Options
+*
+uClibc development environment directory (DEVEL_PREFIX) [/usr/$(TARGET_ARCH)-linux-uclibc] /usr/$(TARGET_ARCH)-linux-uclibc
+uClibc development environment system directory (SYSTEM_DEVEL_PREFIX) [$(DEVEL_PREFIX)] $(DEVEL_PREFIX)
+uClibc development environment tool directory (DEVEL_TOOL_PREFIX) [$(DEVEL_PREFIX)/usr] $(DEVEL_PREFIX)/usr
+*
+* uClibc hacking options
+*
+Build uClibc with debugging symbols (DODEBUG) [N/y/?] n
+Build uClibc with run-time assertion testing (DOASSERTS) [N/y/?] n
+Build malloc with debugging support (UCLIBC_MALLOC_DEBUGGING) [N/y/?] n

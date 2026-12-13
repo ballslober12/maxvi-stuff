@@ -1,0 +1,10 @@
+rm -f include/asm;
+rm -f include/linux include/scsi
+ln -fs "/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo"/include/linux include/linux
+ln -fs "/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo"/include/scsi include/scsi
++ rm -f include/bits/sysnum.h
++ TOPDIR=. CC=mipsel-linux-gcc /bin/sh extra/scripts/gen_bits_syscall_h.sh
+make -C libc/sysdeps/linux/mipsel headers
+make[1]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/sysdeps/linux/mips'
+cd ../../../..//include && ln -fs ../libc/sysdeps/linux/mips/sgidefs.h .
+make[1]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/sysdeps/linux/mips'

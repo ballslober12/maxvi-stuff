@@ -11,13 +11,16 @@ kernel/blackroolinux/
     arch/mipsnommu/c27i/     timer, IRQ, console, PC-link handoff
     drivers/char/brcon.c     LCD + keypad console driver
     fs/binfmt_fixed.c        fixed-address ELF loader (one window, no MMU)
+    fs/proc/                 procfs, mounted by init before the shell
     include/asm-mipsnommu/   c27i.h, blackroo-user.h, processor.h
   userland/
-    brsh.c                   the shell: one freestanding binary, raw syscalls
+    brsh.c                   the original freestanding shell, raw syscalls
+    busybox/busybox          BusyBox 0.60.5 /bin/sh, applets run in-process
+    uclibc/                  uClibc 0.9.19 headers + static libc.a
     minic/                   small C runtime + the `run` overlay loader
-  scripts/make-userspace-initrd.sh   builds brsh + overlays + ext2 initrd
+  scripts/make-userspace-initrd.sh   builds BusyBox + overlays + ext2 initrd
   sdk/toolchain/             EGCS 2.91.66 mipsel cross compiler
-  output/initrd.img          generated: 80 KB ext2 root filesystem
+  output/initrd.img          generated: 256 KB ext2 root filesystem
 
 tools/
   pclink.py                  THE entry point: boot Linux and type at `pc>`
@@ -30,6 +33,7 @@ docs/
   HARDWARE.md                recovered register map and boot-ROM behaviour
   FEASIBILITY.md             what a full port still needs
   PROJECT-MAP.md             this file
+  TOOLCHAIN.md               compiler, libc and link flags for userspace
   SD-CARD.md                 why SD boot/rootfs is not wired up yet
 ```
 

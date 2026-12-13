@@ -1,0 +1,126 @@
+make CFLAGS="-I /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -D__KERNEL__ -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include  -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -Wall -Wstrict-prototypes -Os -fomit-frame-pointer -fno-strict-aliasing -DNO_MM -DNO_FPU -G 0 -mno-abicalls -fno-pic -mcpu=r3000 -mips1 -pipe " -C  arch/mipsnommu/tools
+make CFLAGS="-I /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -D__KERNEL__ -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include  -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -Wall -Wstrict-prototypes -Os -fomit-frame-pointer -fno-strict-aliasing -DNO_MM -DNO_FPU -G 0 -mno-abicalls -fno-pic -mcpu=r3000 -mips1 -pipe " -C  kernel
+make CFLAGS="-I /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -D__KERNEL__ -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include  -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -Wall -Wstrict-prototypes -Os -fomit-frame-pointer -fno-strict-aliasing -DNO_MM -DNO_FPU -G 0 -mno-abicalls -fno-pic -mcpu=r3000 -mips1 -pipe " -C  drivers
+make CFLAGS="-I /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -D__KERNEL__ -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include  -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -Wall -Wstrict-prototypes -Os -fomit-frame-pointer -fno-strict-aliasing -DNO_MM -DNO_FPU -G 0 -mno-abicalls -fno-pic -mcpu=r3000 -mips1 -pipe " -C  fs
+make[1]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/arch/mipsnommu/tools»
+cmp -s offset.h /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm-mipsnommu/offset.h || (cp offset.h /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm-mipsnommu/offset.h.new && mv /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm-mipsnommu/offset.h.new /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm-mipsnommu/offset.h)
+make[1]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers»
+make -C block
+make[1]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/arch/mipsnommu/tools»
+make CFLAGS="-I /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -D__KERNEL__ -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include  -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -Wall -Wstrict-prototypes -Os -fomit-frame-pointer -fno-strict-aliasing -DNO_MM -DNO_FPU -G 0 -mno-abicalls -fno-pic -mcpu=r3000 -mips1 -pipe " -C  ipc
+make[2]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers/block»
+make all_targets
+make[1]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/ipc»
+make all_targets
+make[1]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/kernel»
+make all_targets
+make[1]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/fs»
+make -C ext2
+make[3]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers/block»
+make[3]: Цель «all_targets» не требует выполнения команд.
+make[3]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers/block»
+make[2]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers/block»
+make -C char
+make[2]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/ipc»
+make[2]: Цель «all_targets» не требует выполнения команд.
+make[2]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/ipc»
+make[1]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/ipc»
+make CFLAGS="-I /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -D__KERNEL__ -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include  -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -Wall -Wstrict-prototypes -Os -fomit-frame-pointer -fno-strict-aliasing -DNO_MM -DNO_FPU -G 0 -mno-abicalls -fno-pic -mcpu=r3000 -mips1 -pipe " -C  lib
+make[2]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/fs/ext2»
+make all_targets
+make[2]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers/char»
+make all_targets
+make[1]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/lib»
+make all_targets
+make[2]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/kernel»
+make[2]: Цель «all_targets» не требует выполнения команд.
+make[2]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/kernel»
+make[1]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/kernel»
+make CFLAGS="-I /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -D__KERNEL__ -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include  -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -Wall -Wstrict-prototypes -Os -fomit-frame-pointer -fno-strict-aliasing -DNO_MM -DNO_FPU -G 0 -mno-abicalls -fno-pic -mcpu=r3000 -mips1 -pipe " -C  mmnommu
+make[3]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/fs/ext2»
+make[3]: Цель «all_targets» не требует выполнения команд.
+make[3]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/fs/ext2»
+make[2]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/fs/ext2»
+make -C partitions
+make[2]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/lib»
+make[2]: Цель «all_targets» не требует выполнения команд.
+make[2]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/lib»
+make[1]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/lib»
+make CFLAGS="-I /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -D__KERNEL__ -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include  -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -Wall -Wstrict-prototypes -Os -fomit-frame-pointer -fno-strict-aliasing -DNO_MM -DNO_FPU -G 0 -mno-abicalls -fno-pic -mcpu=r3000 -mips1 -pipe " -C  arch/mipsnommu/c27i
+make[3]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers/char»
+make[3]: Цель «all_targets» не требует выполнения команд.
+make[3]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers/char»
+make[2]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers/char»
+make[2]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/fs/partitions»
+make all_targets
+make -C misc
+make[1]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/mmnommu»
+make all_targets
+make[2]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers/misc»
+make all_targets
+make[1]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/arch/mipsnommu/c27i»
+make[1]: Цель «all» не требует выполнения команд.
+make[1]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/arch/mipsnommu/c27i»
+make[3]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/fs/partitions»
+make[3]: Цель «all_targets» не требует выполнения команд.
+make[3]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/fs/partitions»
+make CFLAGS="-I /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -D__KERNEL__ -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include  -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -Wall -Wstrict-prototypes -Os -fomit-frame-pointer -fno-strict-aliasing -DNO_MM -DNO_FPU -G 0 -mno-abicalls -fno-pic -mcpu=r3000 -mips1 -pipe " -C  arch/mipsnommu/c27i/prom
+make[2]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/fs/partitions»
+make all_targets
+make[3]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers/misc»
+make[3]: Цель «all_targets» не требует выполнения команд.
+make[3]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers/misc»
+make[2]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers/misc»
+make -C video
+make[1]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/arch/mipsnommu/c27i/prom»
+make[1]: Цель «all» не требует выполнения команд.
+make[1]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/arch/mipsnommu/c27i/prom»
+make[2]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers/video»
+make all_targets
+make CFLAGS="-I /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -D__KERNEL__ -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include  -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -Wall -Wstrict-prototypes -Os -fomit-frame-pointer -fno-strict-aliasing -DNO_MM -DNO_FPU -G 0 -mno-abicalls -fno-pic -mcpu=r3000 -mips1 -pipe " -C  arch/mipsnommu/kernel
+make[2]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/mmnommu»
+make[2]: Цель «all_targets» не требует выполнения команд.
+make[2]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/mmnommu»
+make[1]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/mmnommu»
+make CFLAGS="-I /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -D__KERNEL__ -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include  -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -Wall -Wstrict-prototypes -Os -fomit-frame-pointer -fno-strict-aliasing -DNO_MM -DNO_FPU -G 0 -mno-abicalls -fno-pic -mcpu=r3000 -mips1 -pipe " -C  arch/mipsnommu/mm
+make[3]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers/video»
+make[3]: Цель «all_targets» не требует выполнения команд.
+make[3]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers/video»
+make[2]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers/video»
+make all_targets
+make[2]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/fs»
+make[2]: Цель «all_targets» не требует выполнения команд.
+make[2]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/fs»
+make[1]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/fs»
+make[1]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/arch/mipsnommu/mm»
+make all_targets
+make[2]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers»
+make[2]: Цель «all_targets» не требует выполнения команд.
+make[2]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers»
+make CFLAGS="-I /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -D__KERNEL__ -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include  -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -Wall -Wstrict-prototypes -Os -fomit-frame-pointer -fno-strict-aliasing -DNO_MM -DNO_FPU -G 0 -mno-abicalls -fno-pic -mcpu=r3000 -mips1 -pipe " -C  arch/mipsnommu/lib
+make[1]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/drivers»
+make[1]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/arch/mipsnommu/kernel»
+mipsel-linux-gcc -I /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -D__KERNEL__ -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include  -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -Wall -Wstrict-prototypes -Os -fomit-frame-pointer -fno-strict-aliasing -DNO_MM -DNO_FPU -G 0 -mno-abicalls -fno-pic -mcpu=r3000 -mips1 -pipe    -c -o unaligned.o unaligned.c
+make[2]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/arch/mipsnommu/mm»
+make[2]: Цель «all_targets» не требует выполнения команд.
+make[2]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/arch/mipsnommu/mm»
+make[1]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/arch/mipsnommu/mm»
+make[1]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/arch/mipsnommu/lib»
+make all_targets
+make[2]: вход в каталог «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/arch/mipsnommu/lib»
+make[2]: Цель «all_targets» не требует выполнения команд.
+make[2]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/arch/mipsnommu/lib»
+make[1]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/arch/mipsnommu/lib»
+mipsel-linux-gcc -I /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -D__KERNEL__ -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include  -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm -I/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/include/asm/gcc -Wall -Wstrict-prototypes -Os -fomit-frame-pointer -fno-strict-aliasing -DNO_MM -DNO_FPU -G 0 -mno-abicalls -fno-pic -mcpu=r3000 -mips1 -pipe  -DUTS_MACHINE='"mipsnommu"' -c -o init/version.o init/version.c
+rm -f kernel.o
+mipsel-linux-ld  -r -o kernel.o branch.o process.o signal.o entry.o traps.o ptrace.o vm86.o ioport.o reset.o semaphore.o setup.o syscall.o sysmips.o ipc.o scall_o32.o unaligned.o r2300_misc.o r2300_fpu.o r2300_switch.o softfp.o
+make[1]: выход из каталога «/home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/arch/mipsnommu/kernel»
+mipsel-linux-ld -static -G 0 -T arch/mipsnommu/ld.script arch/mipsnommu/kernel/head.o arch/mipsnommu/kernel/init_task.o init/main.o init/version.o \
+	--start-group \
+	arch/mipsnommu/kernel/kernel.o arch/mipsnommu/mm/mm.o kernel/kernel.o fs/fs.o ipc/ipc.o mmnommu/mmnommu.o arch/mipsnommu/c27i/c27i.o \
+	drivers/block/block.o drivers/char/char.o drivers/misc/misc.o  \
+	 \
+	arch/mipsnommu/lib/lib.a /home/ballslover/f/maxvi/uclinux/kernel/blackroolinux/blackroo/lib/lib.a arch/mipsnommu/c27i/prom/prom.a \
+	--end-group \
+	-o linux
+mipsel-linux-nm linux | grep -v '\(compiled\)\|\(\.o$\)\|\( [aUw] \)\|\(\.\.ng$\)\|\(LASH[RL]DI\)' | sort > System.map

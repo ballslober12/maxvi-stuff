@@ -1,0 +1,227 @@
+make: вход в каталог «/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc»
+make -C  misc
+make[1]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc'
+make -C  assert
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/assert'
+mipsel-linux-ar r ../../../libc/libc.a __assert.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/assert'
+make -C  ctype
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/ctype'
+mipsel-linux-ar r ../../../libc/libc.a isalnum.o isalpha.o isascii.o iscntrl.o isdigit.o isgraph.o islower.o isprint.o ispunct.o isspace.o isupper.o isxdigit.o isxlower.o isxupper.o toascii.o tolower.o toupper.o isblank.o __isctype_loc.o junk.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/ctype'
+make -C  dirent
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/dirent'
+mipsel-linux-ar r ../../../libc/libc.a alphasort.o closedir.o dirfd.o opendir.o readdir.o rewinddir.o scandir.o seekdir.o telldir.o readdir64.o alphasort64.o scandir64.o readdir_r.o readdir64_r.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/dirent'
+make -C  file
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/file'
+mipsel-linux-ar r ../../../libc/libc.a lockf.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/file'
+make -C  fnmatch
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/fnmatch'
+mipsel-linux-ar r ../../../libc/libc.a fnmatch.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/fnmatch'
+make -C  glob
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/glob'
+mipsel-linux-ar r ../../../libc/libc.a glob.o glob64.o glob-hooks.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/glob'
+make -C  internals
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/internals'
+mipsel-linux-ar r ../../../libc/libc.a __uClibc_main.o tempname.o errno.o __errno_location.o __h_errno_location.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/internals'
+make -C  mntent
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/mntent'
+mipsel-linux-ar r ../../../libc/libc.a mntent.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/mntent'
+make -C  syslog
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/syslog'
+mipsel-linux-ar r ../../../libc/libc.a syslog.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/syslog'
+make -C  time
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/time'
+mipsel-linux-ar r ../../../libc/libc.a adjtime.o ftime.o asctime.o asctime_r.o clock.o ctime.o ctime_r.o gmtime.o gmtime_r.o localtime.o localtime_r.o mktime.o strftime.o strptime.o tzset.o _time_t2tm.o __time_tm.o _time_mktime.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/time'
+make -C  utmp
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/utmp'
+mipsel-linux-ar r ../../../libc/libc.a utent.o wtent.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/utmp'
+make -C  locale
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/locale'
+mipsel-linux-ar r ../../../libc/libc.a setlocale.o localeconv.o _locale_init.o nl_langinfo.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/locale'
+make -C  sysvipc
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/sysvipc'
+mipsel-linux-ar r ../../../libc/libc.a semget.o semctl.o semop.o shmat.o shmctl.o shmdt.o shmget.o msgctl.o msgget.o msgrcv.o msgsnd.o ftok.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/sysvipc'
+make -C  statfs
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/statfs'
+mipsel-linux-ar r ../../../libc/libc.a statvfs.o fstatvfs.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/statfs'
+make -C  error
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/error'
+mipsel-linux-ar r ../../../libc/libc.a error.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/error'
+make -C  ttyent
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/ttyent'
+mipsel-linux-ar r ../../../libc/libc.a getttyent.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/ttyent'
+make -C  gnu
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/gnu'
+mipsel-linux-ar r ../../../libc/libc.a obstack.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/gnu'
+make -C  search
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/search'
+mipsel-linux-ar r ../../../libc/libc.a hsearch.o tsearch.o tfind.o tdelete.o twalk.o lfind.o lsearch.o insque.o remque.o hcreate_r.o hdestroy_r.o hsearch_r.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/search'
+make[1]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc'
+make -C  pwd_grp
+make[1]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/pwd_grp'
+mipsel-linux-ar r ../../libc/libc.a pwent.o getpwnam.o getpwuid.o putpwent.o getpw.o fgetpwent.o __getgrent.o grent.o getgrnam.o getgrgid.o fgetgrent.o initgroups.o __getpwent_r.o
+make[1]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/pwd_grp'
+make -C  stdio
+make[1]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/stdio'
+mipsel-linux-ar r ../../libc/libc.a fclose.o fflush.o fopen.o freopen.o perror.o remove.o setbuf.o setvbuf.o fgetc.o fgets.o fputc.o fputs.o getc.o getchar.o gets.o putc.o putchar.o puts.o ungetc.o fread.o fwrite.o fgetpos.o fseek.o fsetpos.o ftell.o rewind.o clearerr.o feof.o ferror.o fileno.o fdopen.o getw.o putw.o setbuffer.o setlinebuf.o fcloseall.o fopen64.o freopen64.o ftello64.o fseeko64.o fsetpos64.o fgetpos64.o __fbufsize.o __freading.o __fwriting.o __freadable.o __fwritable.o __flbf.o __fpurge.o __fpending.o _flushlbf.o fopencookie.o fmemopen.o open_memstream.o __fsetlocking.o flockfile.o ftrylockfile.o funlockfile.o _stdio_fopen.o _stdio_fread.o _stdio_fwrite.o _stdio_adjpos.o _stdio_lseek.o _stdio_init.o _stdio_fsfopen.o _stdio_fdout.o _uintmaxtostr.o _stdio_strerror_r.o getdelim.o getline.o ctermid.o vsnprintf.o vdprintf.o vasprintf.o vprintf.o vsprintf.o fprintf.o  snprintf.o  dprintf.o  asprintf.o  printf.o  sprintf.o _ppfs_init.o _ppfs_prepargs.o _ppfs_setargs.o _ppfs_parsespec.o vfprintf.o _store_inttype.o _load_inttype.o register_printf_function.o parse_printf_format.o scanf.o sscanf.o fscanf.o vscanf.o vsscanf.o vfscanf.o popen.o tmpfile.o tmpnam.o tmpnam_r.o tempnam.o
+make[1]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/stdio'
+make -C  string
+make[1]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/string'
+mipsel-linux-ar r ../../libc/libc.a    basename.o bcopy.o bzero.o dirname.o ffs.o memccpy.o memchr.o memcmp.o memcpy.o memmove.o mempcpy.o memrchr.o 	memset.o rawmemchr.o stpcpy.o stpncpy.o strcasecmp.o strcasestr.o strcat.o strchrnul.o strchr.o strcmp.o strcpy.o strcspn.o strdup.o strlen.o strncasecmp.o strncat.o strncmp.o strncpy.o strndup.o strnlen.o strpbrk.o strrchr.o strsep.o strspn.o strstr.o strtok.o strtok_r.o strerror.o _susv3_strerror_r.o _string_syserrmsgs.o _glibc_strerror_r.o _string_syssigmsgs.o sys_siglist.o strsignal.o psignal.o __xpg_basename.o strlcat.o strlcpy.o sys_errlist.o
+make[1]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/string'
+make -C  termios
+make[1]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/termios'
+mipsel-linux-ar r ../../libc/libc.a tcdrain.o tcflow.o tcflush.o tcsendbreak.o tcsetpgrp.o tcgetpgrp.o isatty.o cfgetospeed.o cfgetispeed.o cfsetospeed.o cfsetispeed.o cfmakeraw.o cfsetspeed.o tcgetattr.o tcgetsid.o tcsetattr.o ttyname.o
+make[1]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/termios'
+make -C  inet
+make[1]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/inet'
+mipsel-linux-ar r ../../libc/libc.a inet_aton.o inet_addr.o inet_ntoa.o inet_makeaddr.o inet_lnaof.o inet_netof.o encodeh.o decodeh.o encoded.o decoded.o lengthd.o encodeq.o decodeq.o lengthq.o encodea.o decodea.o encodep.o decodep.o formquery.o dnslookup.o resolveaddress.o opennameservers.o closenameservers.o resolvename.o gethostbyname.o res_init.o res_query.o gethostbyaddr.o read_etc_hosts_r.o get_hosts_byname_r.o get_hosts_byaddr_r.o gethostbyname2.o getnameinfo.o gethostent.o gethostbyname_r.o gethostbyname2_r.o gethostbyaddr_r.o accept.o bind.o connect.o getpeername.o getsockname.o getsockopt.o listen.o recv.o recvfrom.o recvmsg.o send.o sendmsg.o sendto.o setsockopt.o shutdown.o socket.o socketpair.o  getservice.o getproto.o hostid.o getnetent.o getnetbynm.o getnetbyad.o inet_net.o ntop.o herror.o if_nametoindex.o gai_strerror.o getaddrinfo.o in6_addr.o ether_addr.o
+make -C  rpc
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/inet/rpc'
+mipsel-linux-ar r ../../../libc/libc.a auth_none.o auth_unix.o authunix_prot.o bindresvport.o clnt_generic.o clnt_perror.o clnt_raw.o clnt_simple.o clnt_tcp.o clnt_udp.o rpc_dtablesize.o get_myaddress.o getrpcent.o getrpcport.o pmap_clnt.o pmap_getmaps.o pmap_getport.o pmap_prot.o pmap_prot2.o pmap_rmt.o rpc_prot.o rpc_commondata.o rpc_callmsg.o svc.o svc_auth.o svc_auth_unix.o svc_raw.o svc_run.o svc_simple.o svc_tcp.o svc_udp.o xdr.o xdr_array.o xdr_float.o xdr_mem.o xdr_rec.o xdr_reference.o xdr_stdio.o rtime.o clnt_unix.o svc_unix.o create_xid.o xdr_intXX_t.o rcmd.o rexec.o sa_len.o ruserpass.o rpc_thread.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/inet/rpc'
+make[1]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/inet'
+make -C  signal
+make[1]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/signal'
+mipsel-linux-ar r ../../libc/libc.a allocrtsig.o killpg.o raise.o sigaction.o sigaddset.o sigandset.o sigblock.o sigdelset.o sigempty.o sigfillset.o siggetmask.o sighold.o sigignore.o sigintr.o sigisempty.o sigismem.o sigjmp.o signal.o sigorset.o sigpause.o sigrelse.o sigset.o sigsetmask.o sigsetops.o sysv_signal.o
+make[1]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/signal'
+make -C  stdlib
+make[1]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/stdlib'
+mipsel-linux-ar r ../../libc/libc.a abs.o labs.o atoi.o atol.o strtol.o strtoul.o _stdlib_strto_l.o qsort.o bsearch.o llabs.o atoll.o strtoll.o strtoull.o _stdlib_strto_ll.o atexit.o on_exit.o __exit_handler.o exit.o abort.o getenv.o mkdtemp.o mktemp.o realpath.o mkstemp.o mkstemp64.o rand.o random.o random_r.o setenv.o system.o div.o ldiv.o getpt.o ptsname.o grantpt.o unlockpt.o gcvt.o drand48.o drand48-iter.o drand48_r.o erand48.o erand48_r.o jrand48.o jrand48_r.o lrand48.o lrand48_r.o mrand48.o mrand48_r.o nrand48.o nrand48_r.o rand_r.o srand48.o srand48_r.o calloc.o valloc.o
+make -C  malloc
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/stdlib/malloc'
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c malloc.c -o malloc.o
+mipsel-linux-strip -x -R .note -R .comment malloc.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c free.c -o free.o
+mipsel-linux-strip -x -R .note -R .comment free.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c realloc.c -o realloc.o
+mipsel-linux-strip -x -R .note -R .comment realloc.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c memalign.c -o memalign.o
+mipsel-linux-strip -x -R .note -R .comment memalign.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c heap_alloc.c -o heap_alloc.o
+mipsel-linux-strip -x -R .note -R .comment heap_alloc.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c heap_alloc_at.c -o heap_alloc_at.o
+mipsel-linux-strip -x -R .note -R .comment heap_alloc_at.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c heap_free.c -o heap_free.o
+mipsel-linux-strip -x -R .note -R .comment heap_free.o
+mipsel-linux-ar r ../../../libc/libc.a malloc.o free.o realloc.o memalign.o heap_alloc.o heap_alloc_at.o heap_free.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/stdlib/malloc'
+make[1]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/stdlib'
+make -C  sysdeps
+make[1]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/sysdeps'
+make -C  linux
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/sysdeps/linux'
+make -C  common
+make[3]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/sysdeps/linux/common'
+mkdir -p ../../../../lib/
+mipsel-linux-ar r ../../../../lib/crtn.o
+mipsel-linux-ar r ../../../../libc/libc.a waitpid.o getdnnm.o gethstnm.o getcwd.o ptrace.o mkfifo.o setegid.o wait.o getpagesize.o seteuid.o wait3.o setpgrp.o getdtablesize.o create_module.o cmsg_nxthdr.o longjmp.o open64.o ftruncate64.o mmap64.o truncate64.o getrlimit64.o setrlimit64.o creat64.o llseek.o pread_write.o _exit.o sync.o getdirname.o sendfile64.o xstatconv.o getdents.o getdents64.o  __libc_fork.o  __libc_read.o  __libc_write.o  __syscall_open.o  __libc_close.o  __syscall_creat.o  link.o  unlink.o  execve.o  chdir.o  time.o  __syscall_mknod.o  __syscall_chmod.o  __syscall_lchown.o  __libc_lseek.o  __libc_getpid.o  mount.o  umount.o  __syscall_setuid.o  getuid.o  stime.o  __ptrace.o  alarm.o  __libc_pause.o  utime.o  utimes.o  access.o  nice.o  __syscall_kill.o  rename.o  __syscall_mkdir.o  rmdir.o  dup.o  pipe.o  times.o  __syscall_setgid.o  getgid.o  geteuid.o  getegid.o  acct.o  umount2.o  __syscall_ioctl.o  _fcntl.o  __syscall_setpgid.o  __syscall_umask.o  chroot.o  dup2.o  getppid.o  getpgrp.o  setsid.o  __syscall_sigaction.o  __syscall_setreuid.o  __syscall_setregid.o  __sigsuspend.o  sigpending.o  sethostname.o  __setrlimit.o  setrlimit.o  __getrlimit.o  getrusage.o  gettimeofday.o  settimeofday.o  __syscall_getgroups.o  __syscall_setgroups.o  select.o  symlink.o  readlink.o  uselib.o  swapon.o  _reboot.o  _mmap.o  munmap.o  truncate.o  ftruncate.o  __syscall_fchmod.o  __syscall_fchown.o  __syscall_getpriority.o  setpriority.o  statfs.o  fstatfs.o  ioperm.o  __socketcall.o  _syslog.o  setitimer.o  getitimer.o  __syscall_stat.o  __syscall_lstat.o  __syscall_fstat.o  iopl.o  vhangup.o  __syscall_wait4.o  swapoff.o  sysinfo.o  __ipc.o  __libc_fsync.o  setdomainname.o  uname.o  modify_ldt.o  adjtimex.o  mprotect.o  sigprocmask.o  init_module.o  delete_module.o  get_kernel_syms.o  quotactl.o  __syscall_getpgid.o  fchdir.o  bdflush.o  __syscall_setfsuid.o  __syscall_setfsgid.o  _newselect.o flock.o  __libc_msync.o  readv.o  writev.o  __syscall_getsid.o  fdatasync.o  _sysctl.o  mlock.o  munlock.o  mlockall.o  munlockall.o  __syscall_sched_setparam.o  __syscall_sched_getparam.o  __syscall_sched_setscheduler.o  __syscall_sched_getscheduler.o  sched_yield.o  sched_get_priority_max.o  sched_get_priority_min.o  __syscall_sched_rr_get_interval.o  __libc_nanosleep.o  mremap.o  __syscall_setresuid.o  __syscall_getresuid.o  query_module.o  poll.o  __syscall_setresgid.o  __syscall_getresgid.o  __syscall_rt_sigaction.o  __rt_sigprocmask.o  __rt_sigpending.o  __rt_sigtimedwait.o  __rt_sigsuspend.o  __syscall_chown.o  capget.o  capset.o  sigaltstack.o sendfile.o  __ugetrlimit.o  __syscall_stat64.o  __syscall_lstat64.o  __syscall_fstat64.o  pivot_root.o  _fcntl64.o
+make[3]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/sysdeps/linux/common'
+make -C  mipsel
+make[3]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/sysdeps/linux/mips'
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c bsd-_setjmp.S -o bsd-_setjmp.o
+mipsel-linux-strip -x -R .note -R .comment bsd-_setjmp.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c bsd-setjmp.S -o bsd-setjmp.o
+mipsel-linux-strip -x -R .note -R .comment bsd-setjmp.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c setjmp.S -o setjmp.o
+mipsel-linux-strip -x -R .note -R .comment setjmp.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c clone.S -o clone.o
+mipsel-linux-strip -x -R .note -R .comment clone.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c fork.S -o fork.o
+mipsel-linux-strip -x -R .note -R .comment fork.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c syscall.S -o syscall.o
+syscall.S: Assembler messages:
+syscall.S:55: Warning: Missing .end or .bend at end of file
+mipsel-linux-strip -x -R .note -R .comment syscall.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c pipe.S -o pipe.o
+mipsel-linux-strip -x -R .note -R .comment pipe.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c __longjmp.c -o __longjmp.o
+mipsel-linux-strip -x -R .note -R .comment __longjmp.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c brk.c -o brk.o
+mipsel-linux-strip -x -R .note -R .comment brk.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c vfork.c -o vfork.o
+mipsel-linux-strip -x -R .note -R .comment vfork.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c setjmp_aux.c -o setjmp_aux.o
+mipsel-linux-strip -x -R .note -R .comment setjmp_aux.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c _mmap.c -o _mmap.o
+mipsel-linux-strip -x -R .note -R .comment _mmap.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c __syscall_error.c -o __syscall_error.o
+mipsel-linux-strip -x -R .note -R .comment __syscall_error.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c cacheflush.c -o cacheflush.o
+mipsel-linux-strip -x -R .note -R .comment cacheflush.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_crt0 crt0.S -c -o crt0.o
+mipsel-linux-strip -x -R .note -R .comment crt0.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_crt1 crt0.S -c -o crt1.o
+mipsel-linux-strip -x -R .note -R .comment crt1.o
+mipsel-linux-ar r ../../../../libc/libc.a bsd-_setjmp.o bsd-setjmp.o setjmp.o clone.o fork.o syscall.o pipe.o  __longjmp.o brk.o vfork.o setjmp_aux.o _mmap.o __syscall_error.o cacheflush.o
+cp crt0.o crt1.o ../../../../lib/
+make[3]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/sysdeps/linux/mips'
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/sysdeps/linux'
+make[1]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/sysdeps'
+make -C  unistd
+make[1]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/unistd'
+warning: sysconf_x86_64.c is older then sysconf.c so using generic sysconf.c
+To build sysconf_x86_64.c run gen_sysconf > sysconf_x86_64.c on
+your target platform, place in the unistd directory, and rebuild
+cp -f sysconf.c sysconf_mipsel.c
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c execl.c -o execl.o
+mipsel-linux-strip -x -R .note -R .comment execl.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c execlp.c -o execlp.o
+mipsel-linux-strip -x -R .note -R .comment execlp.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c execv.c -o execv.o
+mipsel-linux-strip -x -R .note -R .comment execv.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c execvep.c -o execvep.o
+mipsel-linux-strip -x -R .note -R .comment execvep.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c execvp.c -o execvp.o
+mipsel-linux-strip -x -R .note -R .comment execvp.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c execle.c -o execle.o
+mipsel-linux-strip -x -R .note -R .comment execle.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c sleep.c -o sleep.o
+mipsel-linux-strip -x -R .note -R .comment sleep.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c usleep.c -o usleep.o
+mipsel-linux-strip -x -R .note -R .comment usleep.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c getpass.c -o getpass.o
+mipsel-linux-strip -x -R .note -R .comment getpass.o
+cp -f sysconf_mipsel.c sysconf_src.c
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c sysconf_src.c -o sysconf_src.o
+mipsel-linux-strip -x -R .note -R .comment sysconf_src.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c getlogin.c -o getlogin.o
+mipsel-linux-strip -x -R .note -R .comment getlogin.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c fpathconf.c -o fpathconf.o
+mipsel-linux-strip -x -R .note -R .comment fpathconf.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c confstr.c -o confstr.o
+mipsel-linux-strip -x -R .note -R .comment confstr.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c pathconf.c -o pathconf.o
+mipsel-linux-strip -x -R .note -R .comment pathconf.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c swab.c -o swab.o
+mipsel-linux-strip -x -R .note -R .comment swab.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c usershell.c -o usershell.o
+mipsel-linux-strip -x -R .note -R .comment usershell.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c getopt.c -o getopt.o
+mipsel-linux-strip -x -R .note -R .comment getopt.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c getsubopt.c -o getsubopt.o
+mipsel-linux-strip -x -R .note -R .comment getsubopt.o
+mipsel-linux-ar r ../../libc/libc.a execl.o execlp.o execv.o execvep.o execvp.o execle.o sleep.o usleep.o getpass.o sysconf_src.o getlogin.o fpathconf.o confstr.o pathconf.o swab.o usershell.o getopt.o getsubopt.o
+make[1]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/unistd'
+mipsel-linux-ranlib libc.a
+install -d ../lib
+rm -f ../lib/libc.a
+install -m 644 libc.a ../lib
+make: выход из каталога «/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc»

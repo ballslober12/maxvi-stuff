@@ -1,0 +1,155 @@
+make: вход в каталог «/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc»
+make -C  misc
+make[1]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc'
+make -C  assert
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/assert'
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c __assert.c -o __assert.o
+In file included from ../../../include/stdio.h:67,
+                 from __assert.c:31:
+../../../include/bits/uClibc_stdio.h:435: warning: integer constant out of range
+../../../include/bits/uClibc_stdio.h:435: warning: integer constant is so large that it is unsigned
+../../../include/bits/uClibc_stdio.h:437: warning: integer constant out of range
+../../../include/bits/uClibc_stdio.h:437: warning: integer constant is so large that it is unsigned
+../../../include/bits/uClibc_stdio.h:437: warning: integer constant out of range
+../../../include/bits/uClibc_stdio.h:437: warning: integer constant is so large that it is unsigned
+mipsel-linux-strip -x -R .note -R .comment __assert.o
+mipsel-linux-ar r ../../../libc/libc.a __assert.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/assert'
+make -C  ctype
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/ctype'
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_isalnum ctype.c -c -o isalnum.o
+mipsel-linux-strip -x -R .note -R .comment isalnum.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_isalpha ctype.c -c -o isalpha.o
+mipsel-linux-strip -x -R .note -R .comment isalpha.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_isascii ctype.c -c -o isascii.o
+mipsel-linux-strip -x -R .note -R .comment isascii.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_iscntrl ctype.c -c -o iscntrl.o
+mipsel-linux-strip -x -R .note -R .comment iscntrl.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_isdigit ctype.c -c -o isdigit.o
+mipsel-linux-strip -x -R .note -R .comment isdigit.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_isgraph ctype.c -c -o isgraph.o
+mipsel-linux-strip -x -R .note -R .comment isgraph.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_islower ctype.c -c -o islower.o
+mipsel-linux-strip -x -R .note -R .comment islower.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_isprint ctype.c -c -o isprint.o
+mipsel-linux-strip -x -R .note -R .comment isprint.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_ispunct ctype.c -c -o ispunct.o
+mipsel-linux-strip -x -R .note -R .comment ispunct.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_isspace ctype.c -c -o isspace.o
+mipsel-linux-strip -x -R .note -R .comment isspace.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_isupper ctype.c -c -o isupper.o
+mipsel-linux-strip -x -R .note -R .comment isupper.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_isxdigit ctype.c -c -o isxdigit.o
+mipsel-linux-strip -x -R .note -R .comment isxdigit.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_isxlower ctype.c -c -o isxlower.o
+mipsel-linux-strip -x -R .note -R .comment isxlower.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_isxupper ctype.c -c -o isxupper.o
+mipsel-linux-strip -x -R .note -R .comment isxupper.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_toascii ctype.c -c -o toascii.o
+mipsel-linux-strip -x -R .note -R .comment toascii.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_tolower ctype.c -c -o tolower.o
+mipsel-linux-strip -x -R .note -R .comment tolower.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_toupper ctype.c -c -o toupper.o
+mipsel-linux-strip -x -R .note -R .comment toupper.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL_isblank ctype.c -c -o isblank.o
+mipsel-linux-strip -x -R .note -R .comment isblank.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -DL___isctype_loc ctype.c -c -o __isctype_loc.o
+mipsel-linux-strip -x -R .note -R .comment __isctype_loc.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c junk.c -o junk.o
+mipsel-linux-strip -x -R .note -R .comment junk.o
+mipsel-linux-ar r ../../../libc/libc.a isalnum.o isalpha.o isascii.o iscntrl.o isdigit.o isgraph.o islower.o isprint.o ispunct.o isspace.o isupper.o isxdigit.o isxlower.o isxupper.o toascii.o tolower.o toupper.o isblank.o __isctype_loc.o junk.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/ctype'
+make -C  dirent
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/dirent'
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c alphasort.c -o alphasort.o
+mipsel-linux-strip -x -R .note -R .comment alphasort.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c closedir.c -o closedir.o
+mipsel-linux-strip -x -R .note -R .comment closedir.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c dirfd.c -o dirfd.o
+mipsel-linux-strip -x -R .note -R .comment dirfd.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c opendir.c -o opendir.o
+mipsel-linux-strip -x -R .note -R .comment opendir.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c readdir.c -o readdir.o
+mipsel-linux-strip -x -R .note -R .comment readdir.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c rewinddir.c -o rewinddir.o
+mipsel-linux-strip -x -R .note -R .comment rewinddir.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c scandir.c -o scandir.o
+mipsel-linux-strip -x -R .note -R .comment scandir.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c seekdir.c -o seekdir.o
+mipsel-linux-strip -x -R .note -R .comment seekdir.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c telldir.c -o telldir.o
+mipsel-linux-strip -x -R .note -R .comment telldir.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c readdir64.c -o readdir64.o
+mipsel-linux-strip -x -R .note -R .comment readdir64.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c alphasort64.c -o alphasort64.o
+mipsel-linux-strip -x -R .note -R .comment alphasort64.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c scandir64.c -o scandir64.o
+mipsel-linux-strip -x -R .note -R .comment scandir64.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c readdir_r.c -o readdir_r.o
+mipsel-linux-strip -x -R .note -R .comment readdir_r.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c readdir64_r.c -o readdir64_r.o
+mipsel-linux-strip -x -R .note -R .comment readdir64_r.o
+mipsel-linux-ar r ../../../libc/libc.a alphasort.o closedir.o dirfd.o opendir.o readdir.o rewinddir.o scandir.o seekdir.o telldir.o readdir64.o alphasort64.o scandir64.o readdir_r.o readdir64_r.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/dirent'
+make -C  file
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/file'
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c lockf.c -o lockf.o
+mipsel-linux-strip -x -R .note -R .comment lockf.o
+mipsel-linux-ar r ../../../libc/libc.a lockf.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/file'
+make -C  fnmatch
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/fnmatch'
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c fnmatch.c -o fnmatch.o
+mipsel-linux-strip -x -R .note -R .comment fnmatch.o
+mipsel-linux-ar r ../../../libc/libc.a fnmatch.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/fnmatch'
+make -C  glob
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/glob'
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c glob.c -o glob.o
+mipsel-linux-strip -x -R .note -R .comment glob.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c glob64.c -o glob64.o
+mipsel-linux-strip -x -R .note -R .comment glob64.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c glob-hooks.c -o glob-hooks.o
+mipsel-linux-strip -x -R .note -R .comment glob-hooks.o
+mipsel-linux-ar r ../../../libc/libc.a glob.o glob64.o glob-hooks.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/glob'
+make -C  internals
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/internals'
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c __uClibc_main.c -o __uClibc_main.o
+mipsel-linux-strip -x -R .note -R .comment __uClibc_main.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c tempname.c -o tempname.o
+mipsel-linux-strip -x -R .note -R .comment tempname.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c errno.c -o errno.o
+mipsel-linux-strip -x -R .note -R .comment errno.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c __errno_location.c -o __errno_location.o
+mipsel-linux-strip -x -R .note -R .comment __errno_location.o
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c __h_errno_location.c -o __h_errno_location.o
+mipsel-linux-strip -x -R .note -R .comment __h_errno_location.o
+echo "/* Force shared libraries to know about the correct library loader */" > interp.c
+echo "#include <features.h>" >> interp.c
+echo "#ifdef __HAVE_ELF__" >> interp.c
+echo "const char __dl_ldso__[] __attribute__ ((section " \
+	"(\".interp\"))) =\"""\";" >> interp.c
+echo "#endif" >> interp.c
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c interp.c -o interp.o
+mipsel-linux-strip -x -R .note -R .comment interp.o
+mipsel-linux-ar r ../../../libc/libc.a __uClibc_main.o tempname.o errno.o __errno_location.o __h_errno_location.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/internals'
+make -C  mntent
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/mntent'
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c mntent.c -o mntent.o
+mipsel-linux-strip -x -R .note -R .comment mntent.o
+mipsel-linux-ar r ../../../libc/libc.a mntent.o
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/mntent'
+make -C  syslog
+make[2]: Entering directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/syslog'
+mipsel-linux-gcc  -Wall -Wstrict-prototypes -Wno-trigraphs -fno-strict-aliasing -Os -mips1 -msoft-float -G0 -mno-abicalls -fno-pic   -fno-builtin -nostdinc -D_LIBC -I../../../include -I. -I/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include -DNDEBUG -c syslog.c -o syslog.o
+In file included from /usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include/stdarg.h:27,
+                 from syslog.c:77:
+/usr/local/lib/gcc-lib/mipsel-linux/egcs-2.91.66/include/va-mips.h:89: sgidefs.h: No such file or directory
+make[2]: *** [Makefile:39: syslog.o] Error 1
+make[2]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc/syslog'
+make[1]: *** [Makefile:55: _dir_syslog] Error 2
+make[1]: Leaving directory '/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc/misc'
+make: *** [Makefile:98: _dir_misc] Ошибка 2
+make: выход из каталога «/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/libc»

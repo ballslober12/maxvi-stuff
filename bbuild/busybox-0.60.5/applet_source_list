@@ -1,0 +1,1 @@
+APPLET_SOURCES := basename.c cat.c chmod.c chown.c clear.c cp.c date.c df.c dirname.c echo.c grep.c hush.c id.c kill.c ln.c ls.c mkdir.c mknod.c more.c mount.c mv.c pwd.c reset.c rm.c rmdir.c sleep.c sync.c test.c touch.c true_false.c tty.c umount.c uname.c whoami.c 

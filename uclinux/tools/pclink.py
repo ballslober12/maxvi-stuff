@@ -46,7 +46,7 @@ TOOLCHAIN = os.path.join(SDK, "bin")
 
 # The kernel publishes these; keep in step with include/asm-mipsnommu/c27i.h
 # and arch/mipsnommu/c27i/pcmail.c.
-MBOX = 0xA27E0000
+MBOX = 0xA27CC000
 MBOX_MAGIC = 0x50434C4B           # "PCLK"
 OFF_MAGIC = 0x00
 OFF_SEQ = 0x04

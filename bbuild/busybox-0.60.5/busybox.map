@@ -1,0 +1,2647 @@
+Archive member included       because of file (symbol)
+
+libbb.a(full_version.o)       busybox.o (full_version)
+libbb.a(memory_exhausted.o)   date.o (memory_exhausted)
+libbb.a(invalid_date.o)       date.o (invalid_date)
+libbb.a(too_few_args.o)       chmod.o (too_few_args)
+libbb.a(unknown.o)            hush.o (unknown)
+libbb.a(ask_confirmation.o)   mv.o (ask_confirmation)
+libbb.a(chomp.o)              grep.o (chomp)
+libbb.a(concat_path_file.o)   cp.o (concat_path_file)
+libbb.a(copy_file.o)          cp.o (copy_file)
+libbb.a(copy_file_chunk.o)    libbb.a(copy_file.o) (copy_file_chunk)
+libbb.a(error_msg.o)          df.o (error_msg)
+libbb.a(inode_hash.o)         libbb.a(copy_file.o) (is_in_ino_dev_hashtable)
+libbb.a(error_msg_and_die.o)  chmod.o (error_msg_and_die)
+libbb.a(find_mount_point.o)   df.o (find_mount_point)
+libbb.a(find_pid_by_name.o)   kill.o (find_pid_by_name)
+libbb.a(find_root_device.o)   df.o (find_real_root_device_name)
+libbb.a(get_last_path_component.o)
+                              basename.o (get_last_path_component)
+libbb.a(get_line_from_file.o)
+                              grep.o (get_line_from_file)
+libbb.a(human_readable.o)     df.o (make_human_readable_str)
+libbb.a(isdirectory.o)        ln.o (is_directory)
+libbb.a(mode_string.o)        ls.o (mode_string)
+libbb.a(mtab_file.o)          df.o (mtab_file)
+libbb.a(my_getgrnam.o)        chown.o (my_getgrnam)
+libbb.a(my_getgrgid.o)        id.o (my_getgrgid)
+libbb.a(my_getpwnam.o)        chown.o (my_getpwnam)
+libbb.a(my_getpwnamegid.o)    id.o (my_getpwnamegid)
+libbb.a(my_getpwuid.o)        id.o (my_getpwuid)
+libbb.a(parse_mode.o)         chmod.o (parse_mode)
+libbb.a(perror_msg.o)         date.o (perror_msg)
+libbb.a(perror_msg_and_die.o)
+                              cp.o (perror_msg_and_die)
+libbb.a(print_file.o)         cat.o (print_file)
+libbb.a(process_escape_sequence.o)
+                              echo.o (process_escape_sequence)
+libbb.a(recursive_action.o)   chmod.o (recursive_action)
+libbb.a(safe_strncpy.o)       mount.o (safe_strncpy)
+libbb.a(verror_msg.o)         libbb.a(error_msg.o) (verror_msg)
+libbb.a(vperror_msg.o)        libbb.a(perror_msg.o) (vperror_msg)
+libbb.a(wfopen.o)             more.o (wfopen)
+libbb.a(xfuncs.o)             date.o (xmalloc)
+libbb.a(xgetcwd.o)            hush.o (xgetcwd)
+libbb.a(xreadlink.o)          ls.o (xreadlink)
+libbb.a(xregcomp.o)           grep.o (xregcomp)
+libbb.a(remove_file.o)        mv.o (remove_file)
+libbb.a(last_char_is.o)       libbb.a(chomp.o) (last_char_is)
+libbb.a(copyfd.o)             libbb.a(print_file.o) (copyfd)
+libbb.a(dirname.o)            dirname.o (dirname)
+libbb.a(make_directory.o)     mkdir.o (make_directory)
+libbb.a(u_signal_names.o)     kill.o (u_signal_names)
+libbb.a(simplify_path.o)      mount.o (simplify_path)
+libbb.a(full_write.o)         libbb.a(copyfd.o) (full_write)
+libbb.a(safe_read.o)          libbb.a(copyfd.o) (safe_read)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isalnum.o)
+                              hush.o (isalnum)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isalpha.o)
+                              hush.o (isalpha)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isdigit.o)
+                              hush.o (isdigit)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isspace.o)
+                              test.o (isspace)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(closedir.o)
+                              ls.o (closedir)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(opendir.o)
+                              ls.o (opendir)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(readdir.o)
+                              ls.o (readdir)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(glob.o)
+                              hush.o (glob)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(glob-hooks.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(glob.o) (__glob_opendir_hook)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__uClibc_main.o)
+                              hush.o (environ)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(errno.o)
+                              cp.o (errno)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mntent.o)
+                              df.o (getmntent)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ctime.o)
+                              ls.o (ctime)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(localtime.o)
+                              date.o (localtime)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(localtime_r.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(localtime.o) (localtime_r)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mktime.o)
+                              date.o (mktime)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strftime.o)
+                              date.o (strftime)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tzset.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(localtime_r.o) (tzset)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_time_t2tm.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(localtime_r.o) (_time_t2tm)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__time_tm.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(localtime.o) (__time_tm)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_time_mktime.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mktime.o) (_time_mktime)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(nl_langinfo.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strftime.o) (nl_langinfo)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(regex.o)
+                              libbb.a(xregcomp.o) (regcomp)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getpwnam.o)
+                              libbb.a(my_getpwnam.o) (getpwnam)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getpwuid.o)
+                              libbb.a(my_getpwuid.o) (getpwuid)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getgrnam.o)
+                              libbb.a(my_getgrnam.o) (getgrnam)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getgrgid.o)
+                              libbb.a(my_getgrgid.o) (getgrgid)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__getpwent_r.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getpwnam.o) (__getpwent_r)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fclose.o)
+                              grep.o (fclose)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fflush.o)
+                              echo.o (fflush)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fopen.o)
+                              grep.o (fopen)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(perror.o)
+                              chmod.o (perror)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setvbuf.o)
+                              hush.o (setvbuf)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fgetc.o)
+                              more.o (fgetc_unlocked)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fgets.o)
+                              hush.o (fgets)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fputc.o)
+                              more.o (fputc_unlocked)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fputs.o)
+                              hush.o (fputs)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getchar.o)
+                              hush.o (getchar)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(putchar.o)
+                              echo.o (putchar)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(puts.o)
+                              basename.o (puts)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fread.o)
+                              libbb.a(copy_file_chunk.o) (fread)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fwrite.o)
+                              libbb.a(copy_file_chunk.o) (fwrite)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fseek.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mntent.o) (fseek)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ftell.o)
+                              more.o (ftell)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ferror.o)
+                              libbb.a(copy_file_chunk.o) (ferror)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fileno.o)
+                              hush.o (fileno)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fdopen.o)
+                              hush.o (fdopen)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_fopen.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fopen.o) (_stdio_fopen)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_fread.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fgetc.o) (_stdio_fread)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_fwrite.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fflush.o) (_stdio_fwrite)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_adjpos.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fseek.o) (_stdio_adjpos)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_lseek.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fseek.o) (_stdio_lseek)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_init.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fclose.o) (_cs_read)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_uintmaxtostr.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strftime.o) (_uintmaxtostr)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fprintf.o)
+                              hush.o (fprintf)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(snprintf.o)
+                              libbb.a(human_readable.o) (snprintf)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(printf.o)
+                              clear.o (printf)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sprintf.o)
+                              hush.o (sprintf)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfprintf.o)
+                              libbb.a(verror_msg.o) (vfprintf)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_store_inttype.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfprintf.o) (_store_inttype)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_load_inttype.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfprintf.o) (_load_inttype)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sscanf.o)
+                              date.o (sscanf)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vsscanf.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sscanf.o) (vsscanf)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfscanf.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vsscanf.o) (vfscanf)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(popen.o)
+                              hush.o (pclose)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(memcmp.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(regex.o) (memcmp)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(memcpy.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(glob.o) (memcpy)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(memmove.o)
+                              busybox.o (memmove)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(memset.o)
+                              df.o (memset)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strcasecmp.o)
+                              mount.o (strcasecmp)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strcat.o)
+                              hush.o (strcat)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strchr.o)
+                              chown.o (strchr)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strcmp.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(glob.o) (strcoll)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strcpy.o)
+                              hush.o (strcpy)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strdup.o)
+                              hush.o (strdup)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strlen.o)
+                              libbb.a(xfuncs.o) (strlen)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strncasecmp.o)
+                              libbb.a(u_signal_names.o) (strncasecmp)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strncat.o)
+                              hush.o (strncat)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strncmp.o)
+                              basename.o (strncmp)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strncpy.o)
+                              hush.o (strncpy)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strnlen.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfprintf.o) (strnlen)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strrchr.o)
+                              echo.o (strrchr)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strstr.o)
+                              mount.o (strstr)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strtok_r.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mntent.o) (strtok_r)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strerror.o)
+                              hush.o (strerror)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_susv3_strerror_r.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strerror.o) (_susv3_strerror_r)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_string_syserrmsgs.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_susv3_strerror_r.o) (_string_syserrmsgs)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_glibc_strerror_r.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfprintf.o) (_glibc_strerror_r)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tcsetpgrp.o)
+                              hush.o (tcsetpgrp)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tcgetpgrp.o)
+                              hush.o (tcgetpgrp)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isatty.o)
+                              hush.o (isatty)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tcgetattr.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isatty.o) (tcgetattr)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ttyname.o)
+                              tty.o (ttyname)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(signal.o)
+                              hush.o (signal)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sigsetops.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(signal.o) (__sigismember)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(atol.o)
+                              hush.o (atoi)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strtol.o)
+                              kill.o (strtol)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strtoul.o)
+                              chown.o (strtoul)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdlib_strto_l.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strtol.o) (_stdlib_strto_l)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(qsort.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(glob.o) (qsort)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(bsearch.o)
+                              applets.o (bsearch)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdlib_strto_ll.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfscanf.o) (_stdlib_strto_ll)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(abort.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(regex.o) (abort)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getenv.o)
+                              hush.o (getenv)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(realpath.o)
+                              umount.o (realpath)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setenv.o)
+                              hush.o (unsetenv)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(calloc.o)
+                              libbb.a(xfuncs.o) (calloc)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(malloc.o)
+                              hush.o (malloc)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(free.o)
+                              cp.o (free)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(realloc.o)
+                              hush.o (realloc)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(heap_alloc.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(malloc.o) (__heap_alloc)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(heap_alloc_at.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(realloc.o) (__heap_alloc_at)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(heap_free.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(malloc.o) (__heap_free)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(waitpid.o)
+                              hush.o (waitpid)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getcwd.o)
+                              libbb.a(xgetcwd.o) (getcwd)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mkfifo.o)
+                              libbb.a(copy_file.o) (mkfifo)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(wait.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(popen.o) (wait)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(longjmp.o)
+                              applets.o (longjmp)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_exit.o)
+                              hush.o (_exit)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sync.o)
+                              sync.o (sync)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getdents.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(readdir.o) (__getdents)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_read.o)
+                              ps.o (read)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_write.o)
+                              libbb.a(full_write.o) (write)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_open.o)
+                              hush.o (open)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_close.o)
+                              hush.o (close)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(link.o)
+                              ln.o (link)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(unlink.o)
+                              ln.o (unlink)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(chdir.o)
+                              hush.o (chdir)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(time.o)
+                              date.o (time)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_mknod.o)
+                              mknod.o (mknod)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_chmod.o)
+                              chmod.o (chmod)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_lchown.o)
+                              chown.o (lchown)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_lseek.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__getpwent_r.o) (lseek)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_getpid.o)
+                              hush.o (getpid)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mount.o)
+                              mount.o (mount)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(umount.o)
+                              umount.o (umount)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getuid.o)
+                              id.o (getuid)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(stime.o)
+                              date.o (stime)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(utime.o)
+                              touch.o (utime)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(access.o)
+                              mv.o (access)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_kill.o)
+                              hush.o (kill)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(rename.o)
+                              mv.o (rename)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_mkdir.o)
+                              libbb.a(copy_file.o) (mkdir)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(rmdir.o)
+                              rmdir.o (rmdir)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(dup.o)
+                              hush.o (dup)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(pipe.o)
+                              hush.o (pipe)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getgid.o)
+                              id.o (getgid)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(geteuid.o)
+                              hush.o (geteuid)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getegid.o)
+                              id.o (getegid)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(umount2.o)
+                              umount.o (umount2)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_ioctl.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tcsetpgrp.o) (ioctl)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_fcntl.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(opendir.o) (fcntl)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_setpgid.o)
+                              hush.o (setpgid)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_umask.o)
+                              hush.o (umask)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(dup2.o)
+                              hush.o (dup2)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getpgrp.o)
+                              hush.o (getpgrp)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setsid.o)
+                              hush.o (setsid)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(settimeofday.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(stime.o) (settimeofday)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_getgroups.o)
+                              test.o (getgroups)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(symlink.o)
+                              ln.o (symlink)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(readlink.o)
+                              libbb.a(xreadlink.o) (readlink)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_mmap.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(malloc.o) (mmap)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(munmap.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(free.o) (munmap)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(statfs.o)
+                              df.o (statfs)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_stat.o)
+                              cp.o (stat)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_lstat.o)
+                              cp.o (lstat)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_fstat.o)
+                              more.o (fstat)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_wait4.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(waitpid.o) (wait4)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sysinfo.o)
+                              free.o (sysinfo)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(uname.o)
+                              uname.o (uname)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_getpgid.o)
+                              hush.o (getpgid)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__rt_sigprocmask.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(abort.o) (sigprocmask)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_chown.o)
+                              chown.o (chown)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(bsd-_setjmp.o)
+                              applets.o (_setjmp)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setjmp.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(bsd-_setjmp.o) (__sigsetjmp)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__longjmp.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(longjmp.o) (__longjmp)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfork.o)
+                              hush.o (vfork)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setjmp_aux.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setjmp.o) (__sigsetjmp_aux)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(execl.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(popen.o) (execl)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(execvp.o)
+                              hush.o (execvp)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sleep.o)
+                              sleep.o (sleep)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sysconf_src.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_getgroups.o) (sysconf)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getopt.o)
+                              date.o (optarg)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isascii.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tzset.o) (isascii)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(iscntrl.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(regex.o) (iscntrl)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(islower.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(regex.o) (islower)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isprint.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(regex.o) (isprint)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ispunct.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(regex.o) (ispunct)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isupper.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(regex.o) (isupper)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isxdigit.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(regex.o) (isxdigit)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tolower.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strcasecmp.o) (tolower)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fnmatch.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(glob.o) (fnmatch)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(asctime.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ctime.o) (asctime)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(asctime_r.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(asctime.o) (asctime_r)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__getgrent.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getgrnam.o) (__getgrent)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ungetc.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfscanf.o) (ungetc)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vsnprintf.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(snprintf.o) (vsnprintf)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_init.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfprintf.o) (_ppfs_init)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_prepargs.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfprintf.o) (_ppfs_prepargs)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_setargs.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfprintf.o) (_ppfs_setargs)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_parsespec.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfprintf.o) (_custom_printf_spec)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mempcpy.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tcgetattr.o) (mempcpy)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strndup.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setenv.o) (strndup)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strpbrk.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strtok_r.o) (strpbrk)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strspn.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strtok_r.o) (strspn)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(raise.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(abort.o) (raise)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sigaction.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(signal.o) (sigaction)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sigjmp.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setjmp_aux.o) (__sigjmp_save)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getpagesize.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sysconf_src.o) (getpagesize)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getdtablesize.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sysconf_src.o) (getdtablesize)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(xstatconv.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_stat.o) (__xstat_conv)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_fork.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfork.o) (fork)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(execve.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(execl.o) (execve)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__getrlimit.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getdtablesize.o) (getrlimit)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_nanosleep.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sleep.o) (nanosleep)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_rt_sigaction.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sigaction.o) (__syscall_rt_sigaction)
+/home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(execvep.o)
+                              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(execvp.o) (execvep)
+
+Allocating common symbols
+Common symbol       size              file
+
+__glob_readdir_hook
+                    0x4               /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(glob-hooks.o)
+__glob_closedir_hook
+                    0x4               /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(glob-hooks.o)
+re_syntax_options   0x4               /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(regex.o)
+bb_applet_running   0x4               applets.o
+applet_name         0x4               busybox.o
+_time_tzinfo        0x30              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tzset.o)
+global_argc         0x4               hush.o
+_custom_printf_arginfo
+                    0x28              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_parsespec.o)
+__glob_opendir_hook
+                    0x4               /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(glob-hooks.o)
+last_return_code    0x4               hush.o
+applet_using        0x4               applets.o
+__time_tm           0x24              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__time_tm.o)
+bb_applet_ret       0x4               applets.o
+global_argv         0x4               hush.o
+_sigintr            0x80              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(signal.o)
+_custom_printf_handler
+                    0x28              /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_parsespec.o)
+bb_applet_env       0xf0              applets.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+                0x00000000a27cf000                .=0xa27cf000
+
+.text           0x00000000a27cf000    0x17ca0
+ *(.text.startup)
+ *(.text)
+ .text          0x00000000a27cf000       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/crt1.o
+                0x00000000a27cf000                __start
+ .text          0x00000000a27cf040       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isalnum.o)
+                0x00000000a27cf040                isalnum
+ .text          0x00000000a27cf070       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isalpha.o)
+                0x00000000a27cf070                isalpha
+ .text          0x00000000a27cf080       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isdigit.o)
+                0x00000000a27cf080                isdigit
+ .text          0x00000000a27cf090       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isspace.o)
+                0x00000000a27cf090                isspace
+ .text          0x00000000a27cf0c0       0x70 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(closedir.o)
+                0x00000000a27cf0c0                closedir
+ .text          0x00000000a27cf130      0x110 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(opendir.o)
+                0x00000000a27cf130                opendir
+ .text          0x00000000a27cf240       0xc0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(readdir.o)
+                0x00000000a27cf240                readdir
+ .text          0x00000000a27cf300      0xba0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(glob.o)
+                0x00000000a27cf300                glob
+                0x00000000a27cf7c0                globfree
+ .text          0x00000000a27cfea0       0xf0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__uClibc_main.o)
+                0x00000000a27cfea0                __uClibc_init
+                0x00000000a27cff74                __uClibc_main
+                0x00000000a27cfee8                __uClibc_start_main
+ .text          0x00000000a27cff90      0x2a0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mntent.o)
+                0x00000000a27d01c8                hasmntopt
+                0x00000000a27cff90                getmntent_r
+                0x00000000a27d0148                addmntent
+                0x00000000a27d01ec                setmntent
+                0x00000000a27d020c                endmntent
+                0x00000000a27d0118                getmntent
+ .text          0x00000000a27d0230       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ctime.o)
+                0x00000000a27d0230                ctime
+ .text          0x00000000a27d0260       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(localtime.o)
+                0x00000000a27d0260                localtime
+ .text          0x00000000a27d0290      0x3e0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(localtime_r.o)
+                0x00000000a27d05a4                localtime_r
+ .text          0x00000000a27d0670       0x20 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mktime.o)
+                0x00000000a27d0670                mktime
+ .text          0x00000000a27d0690      0x7e0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strftime.o)
+                0x00000000a27d06f4                strftime
+ .text          0x00000000a27d0e70      0x680 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tzset.o)
+                0x00000000a27d10b0                tzset
+ .text          0x00000000a27d14f0      0x280 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_time_t2tm.o)
+                0x00000000a27d14f0                _time_t2tm
+ .text          0x00000000a27d1770      0x420 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_time_mktime.o)
+                0x00000000a27d1770                _time_mktime
+ .text          0x00000000a27d1b90       0x70 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(nl_langinfo.o)
+                0x00000000a27d1b90                nl_langinfo
+ .text          0x00000000a27d1c00     0x6a40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(regex.o)
+                0x00000000a27d7f3c                re_search_2
+                0x00000000a27d7f80                re_match
+                0x00000000a27d7ea8                re_set_registers
+                0x00000000a27d7ff8                re_compile_pattern
+                0x00000000a27d7fbc                re_match_2
+                0x00000000a27d8068                re_comp
+                0x00000000a27d81b8                regcomp
+                0x00000000a27d8354                regexec
+                0x00000000a27d8514                regerror
+                0x00000000a27d7e88                re_compile_fastmap
+                0x00000000a27d7e1c                re_set_syntax
+                0x00000000a27d7ef8                re_search
+                0x00000000a27d85c0                regfree
+                0x00000000a27d816c                re_exec
+ .text          0x00000000a27d8640      0x130 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getpwnam.o)
+                0x00000000a27d8714                getpwnam
+                0x00000000a27d8640                getpwnam_r
+ .text          0x00000000a27d8770      0x110 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getpwuid.o)
+                0x00000000a27d8770                getpwuid_r
+                0x00000000a27d8828                getpwuid
+ .text          0x00000000a27d8880       0xc0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getgrnam.o)
+                0x00000000a27d8880                getgrnam
+ .text          0x00000000a27d8940       0xb0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getgrgid.o)
+                0x00000000a27d8940                getgrgid
+ .text          0x00000000a27d89f0      0x220 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__getpwent_r.o)
+                0x00000000a27d89f0                __getpwent_r
+ .text          0x00000000a27d8c10      0x150 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fclose.o)
+                0x00000000a27d8c10                fclose
+ .text          0x00000000a27d8d60      0x110 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fflush.o)
+                0x00000000a27d8d60                fflush
+                0x00000000a27d8d60                fflush_unlocked
+ .text          0x00000000a27d8e70       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fopen.o)
+                0x00000000a27d8e70                fopen
+ .text          0x00000000a27d8ea0       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(perror.o)
+                0x00000000a27d8ea0                perror
+ .text          0x00000000a27d8f00      0x160 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setvbuf.o)
+                0x00000000a27d8f00                setvbuf
+ .text          0x00000000a27d9060       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fgetc.o)
+                0x00000000a27d9060                fgetc
+                0x00000000a27d9060                fgetc_unlocked
+ .text          0x00000000a27d90a0       0xc0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fgets.o)
+                0x00000000a27d90a0                fgets
+                0x00000000a27d90a0                fgets_unlocked
+ .text          0x00000000a27d9160       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fputc.o)
+                0x00000000a27d9160                fputc
+                0x00000000a27d9160                fputc_unlocked
+ .text          0x00000000a27d91a0       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fputs.o)
+                0x00000000a27d91a0                fputs_unlocked
+                0x00000000a27d91a0                fputs
+ .text          0x00000000a27d9200       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getchar.o)
+                0x00000000a27d9200                getchar
+                0x00000000a27d9200                getchar_unlocked
+ .text          0x00000000a27d9260       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(putchar.o)
+                0x00000000a27d9260                putchar
+                0x00000000a27d9260                putchar_unlocked
+ .text          0x00000000a27d92c0       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(puts.o)
+                0x00000000a27d92c0                puts
+ .text          0x00000000a27d9320       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fread.o)
+                0x00000000a27d9320                fread
+                0x00000000a27d9320                fread_unlocked
+ .text          0x00000000a27d9380       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fwrite.o)
+                0x00000000a27d9380                fwrite_unlocked
+                0x00000000a27d9380                fwrite
+ .text          0x00000000a27d93e0       0xd0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fseek.o)
+                0x00000000a27d93e0                fseeko
+                0x00000000a27d93e0                fseek
+ .text          0x00000000a27d94b0       0x70 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ftell.o)
+                0x00000000a27d94b0                ftello
+                0x00000000a27d94b0                ftell
+ .text          0x00000000a27d9520       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ferror.o)
+                0x00000000a27d9520                ferror
+                0x00000000a27d9520                ferror_unlocked
+ .text          0x00000000a27d9530       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fileno.o)
+                0x00000000a27d9530                fileno_unlocked
+                0x00000000a27d9530                fileno
+ .text          0x00000000a27d9570       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fdopen.o)
+                0x00000000a27d9570                fdopen
+ .text          0x00000000a27d95d0      0x270 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_fopen.o)
+                0x00000000a27d95d0                _stdio_fopen
+ .text          0x00000000a27d9840      0x290 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_fread.o)
+                0x00000000a27d98e8                _stdio_fread
+ .text          0x00000000a27d9ad0      0x3e0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_fwrite.o)
+                0x00000000a27d9b98                _stdio_fwrite
+ .text          0x00000000a27d9eb0       0x70 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_adjpos.o)
+                0x00000000a27d9eb0                _stdio_adjpos
+ .text          0x00000000a27d9f20       0x80 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_lseek.o)
+                0x00000000a27d9f20                _stdio_lseek
+ .text          0x00000000a27d9fa0      0x150 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_init.o)
+                0x00000000a27d9fe8                _cs_close
+                0x00000000a27da00c                _stdio_term
+                0x00000000a27d9fa0                _cs_read
+                0x00000000a27d9fc4                _cs_write
+                0x00000000a27da080                _stdio_init
+ .text          0x00000000a27da0f0      0x110 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_uintmaxtostr.o)
+                0x00000000a27da0f0                _uintmaxtostr
+ .text          0x00000000a27da200       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fprintf.o)
+                0x00000000a27da200                fprintf
+ .text          0x00000000a27da230       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(snprintf.o)
+                0x00000000a27da230                snprintf
+ .text          0x00000000a27da260       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(printf.o)
+                0x00000000a27da260                printf
+ .text          0x00000000a27da2a0       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sprintf.o)
+                0x00000000a27da2a0                sprintf
+ .text          0x00000000a27da2e0      0x6a0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfprintf.o)
+                0x00000000a27da840                vfprintf
+ .text          0x00000000a27da980       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_store_inttype.o)
+                0x00000000a27da980                _store_inttype
+ .text          0x00000000a27da9c0       0x90 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_load_inttype.o)
+                0x00000000a27da9c0                _load_inttype
+ .text          0x00000000a27daa50       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sscanf.o)
+                0x00000000a27daa50                sscanf
+ .text          0x00000000a27daa80       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vsscanf.o)
+                0x00000000a27daa80                vsscanf
+ .text          0x00000000a27daac0      0xb50 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfscanf.o)
+                0x00000000a27dad54                vfscanf
+ .text          0x00000000a27db610      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(popen.o)
+                0x00000000a27db610                popen
+                0x00000000a27db7a0                pclose
+ .text          0x00000000a27db7e0       0x80 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(memcmp.o)
+                0x00000000a27db7e0                bcmp
+                0x00000000a27db7e0                memcmp
+ .text          0x00000000a27db860       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(memcpy.o)
+                0x00000000a27db860                memcpy
+ .text          0x00000000a27db890       0x70 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(memmove.o)
+                0x00000000a27db890                memmove
+ .text          0x00000000a27db900       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(memset.o)
+                0x00000000a27db900                memset
+ .text          0x00000000a27db930       0x80 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strcasecmp.o)
+                0x00000000a27db930                strcasecmp
+ .text          0x00000000a27db9b0       0x50 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strcat.o)
+                0x00000000a27db9b0                strcat
+ .text          0x00000000a27dba00       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strchr.o)
+                0x00000000a27dba00                index
+                0x00000000a27dba00                strchr
+ .text          0x00000000a27dba30       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strcmp.o)
+                0x00000000a27dba30                strcoll
+                0x00000000a27dba30                strcmp
+ .text          0x00000000a27dba70       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strcpy.o)
+                0x00000000a27dba70                strcpy
+ .text          0x00000000a27dbab0       0x50 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strdup.o)
+                0x00000000a27dbab0                strdup
+ .text          0x00000000a27dbb00       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strlen.o)
+                0x00000000a27dbb00                strlen
+ .text          0x00000000a27dbb30       0xa0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strncasecmp.o)
+                0x00000000a27dbb30                strncasecmp
+ .text          0x00000000a27dbbd0       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strncat.o)
+                0x00000000a27dbbd0                strncat
+ .text          0x00000000a27dbc30       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strncmp.o)
+                0x00000000a27dbc30                strncmp
+ .text          0x00000000a27dbc90       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strncpy.o)
+                0x00000000a27dbc90                strncpy
+ .text          0x00000000a27dbcd0       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strnlen.o)
+                0x00000000a27dbcd0                strnlen
+ .text          0x00000000a27dbd00       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strrchr.o)
+                0x00000000a27dbd00                strrchr
+                0x00000000a27dbd00                rindex
+ .text          0x00000000a27dbd30       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strstr.o)
+                0x00000000a27dbd30                strstr
+ .text          0x00000000a27dbd90       0xa0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strtok_r.o)
+                0x00000000a27dbd90                strtok_r
+ .text          0x00000000a27dbe30       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strerror.o)
+                0x00000000a27dbe30                strerror
+ .text          0x00000000a27dbe70      0x160 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_susv3_strerror_r.o)
+                0x00000000a27dbe70                _susv3_strerror_r
+ .text          0x00000000a27dbfd0       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_glibc_strerror_r.o)
+                0x00000000a27dbfd0                __strerror_r
+                0x00000000a27dbfd0                _glibc_strerror_r
+ .text          0x00000000a27dc000       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tcsetpgrp.o)
+                0x00000000a27dc000                tcsetpgrp
+ .text          0x00000000a27dc030       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tcgetpgrp.o)
+                0x00000000a27dc030                tcgetpgrp
+ .text          0x00000000a27dc070       0x20 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isatty.o)
+                0x00000000a27dc070                isatty
+ .text          0x00000000a27dc090       0x80 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tcgetattr.o)
+                0x00000000a27dc090                tcgetattr
+ .text          0x00000000a27dc110      0x250 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ttyname.o)
+                0x00000000a27dc25c                ttyname_r
+                0x00000000a27dc228                ttyname
+ .text          0x00000000a27dc360       0xb0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(signal.o)
+                0x00000000a27dc360                bsd_signal
+                0x00000000a27dc360                signal
+ .text          0x00000000a27dc410       0x90 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sigsetops.o)
+                0x00000000a27dc46c                __sigdelset
+                0x00000000a27dc43c                __sigaddset
+                0x00000000a27dc410                __sigismember
+ .text          0x00000000a27dc4a0       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(atol.o)
+                0x00000000a27dc4a0                atol
+                0x00000000a27dc4a0                atoi
+                0x00000000a27dc4a0                atoll
+ .text          0x00000000a27dc4d0       0x20 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strtol.o)
+                0x00000000a27dc4d0                strtoll
+                0x00000000a27dc4d0                strtol
+ .text          0x00000000a27dc4f0       0x20 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strtoul.o)
+                0x00000000a27dc4f0                strtoul
+                0x00000000a27dc4f0                strtoull
+ .text          0x00000000a27dc510      0x1f0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdlib_strto_l.o)
+                0x00000000a27dc510                _stdlib_strto_l
+ .text          0x00000000a27dc700      0x150 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(qsort.o)
+                0x00000000a27dc700                qsort
+ .text          0x00000000a27dc850       0xd0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(bsearch.o)
+                0x00000000a27dc850                bsearch
+ .text          0x00000000a27dc920      0x320 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdlib_strto_ll.o)
+                0x00000000a27dc920                _stdlib_strto_ll
+ .text          0x00000000a27dcc40      0x130 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(abort.o)
+                0x00000000a27dcc40                abort
+ .text          0x00000000a27dcd70       0xb0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getenv.o)
+                0x00000000a27dcd70                getenv
+ .text          0x00000000a27dce20      0x2e0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(realpath.o)
+                0x00000000a27dce20                realpath
+ .text          0x00000000a27dd100      0x420 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setenv.o)
+                0x00000000a27dd368                unsetenv
+                0x00000000a27dd100                __add_to_environ
+                0x00000000a27dd4a8                putenv
+                0x00000000a27dd45c                clearenv
+                0x00000000a27dd344                setenv
+ .text          0x00000000a27dd520       0x80 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(calloc.o)
+                0x00000000a27dd520                calloc
+ .text          0x00000000a27dd5a0      0x190 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(malloc.o)
+                0x00000000a27dd6f0                malloc
+ .text          0x00000000a27dd730      0x200 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(free.o)
+                0x00000000a27dd900                free
+ .text          0x00000000a27dd930      0x100 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(realloc.o)
+                0x00000000a27dd930                realloc
+ .text          0x00000000a27dda30       0xd0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(heap_alloc.o)
+                0x00000000a27dda30                __heap_alloc
+ .text          0x00000000a27ddb00       0xc0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(heap_alloc_at.o)
+                0x00000000a27ddb00                __heap_alloc_at
+ .text          0x00000000a27ddbc0      0x150 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(heap_free.o)
+                0x00000000a27ddbc0                __heap_free
+ .text          0x00000000a27ddd10       0x20 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(waitpid.o)
+                0x00000000a27ddd10                waitpid
+                0x00000000a27ddd10                __libc_waitpid
+ .text          0x00000000a27ddd30       0xe0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getcwd.o)
+                0x00000000a27ddd30                getcwd
+ .text          0x00000000a27dde10       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mkfifo.o)
+                0x00000000a27dde10                mkfifo
+ .text          0x00000000a27dde40       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(wait.o)
+                0x00000000a27dde40                wait
+                0x00000000a27dde40                __libc_wait
+ .text          0x00000000a27dde70       0x50 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(longjmp.o)
+                0x00000000a27dde70                longjmp
+                0x00000000a27dde70                _longjmp
+                0x00000000a27dde70                siglongjmp
+                0x00000000a27dde70                __libc_longjmp
+                0x00000000a27dde70                __libc_siglongjmp
+ .text          0x00000000a27ddec0       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_exit.o)
+                0x00000000a27ddec0                _exit
+ .text          0x00000000a27ddef0       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sync.o)
+                0x00000000a27ddef0                sync
+ .text          0x00000000a27ddf20      0x1a0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getdents.o)
+                0x00000000a27ddf20                __getdents
+ .text          0x00000000a27de0c0       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_read.o)
+                0x00000000a27de0c0                __libc_read
+                0x00000000a27de0c0                read
+ .text          0x00000000a27de120       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_write.o)
+                0x00000000a27de120                __write
+                0x00000000a27de120                write
+                0x00000000a27de120                __libc_write
+ .text          0x00000000a27de180       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_open.o)
+                0x00000000a27de180                __libc_open
+                0x00000000a27de180                open
+ .text          0x00000000a27de1e0       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_close.o)
+                0x00000000a27de1e0                __libc_close
+                0x00000000a27de1e0                close
+ .text          0x00000000a27de220       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(link.o)
+                0x00000000a27de220                link
+ .text          0x00000000a27de260       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(unlink.o)
+                0x00000000a27de260                unlink
+ .text          0x00000000a27de2a0       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(chdir.o)
+                0x00000000a27de2a0                chdir
+ .text          0x00000000a27de2e0       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(time.o)
+                0x00000000a27de2e0                time
+ .text          0x00000000a27de320       0xa0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_mknod.o)
+                0x00000000a27de380                mknod
+                0x00000000a27de320                __syscall_mknod
+ .text          0x00000000a27de3c0       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_chmod.o)
+                0x00000000a27de3c0                chmod
+ .text          0x00000000a27de400       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_lchown.o)
+                0x00000000a27de400                lchown
+ .text          0x00000000a27de460       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_lseek.o)
+                0x00000000a27de460                lseek
+                0x00000000a27de460                __libc_lseek
+ .text          0x00000000a27de4c0       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_getpid.o)
+                0x00000000a27de4c0                __getpid
+                0x00000000a27de4c0                getpid
+                0x00000000a27de4c0                __libc_getpid
+ .text          0x00000000a27de4f0       0x90 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mount.o)
+                0x00000000a27de4f0                mount
+ .text          0x00000000a27de580       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(umount.o)
+                0x00000000a27de580                umount
+ .text          0x00000000a27de5c0       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getuid.o)
+                0x00000000a27de5c0                getuid
+ .text          0x00000000a27de5f0       0x50 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(stime.o)
+                0x00000000a27de5f0                stime
+ .text          0x00000000a27de640       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(utime.o)
+                0x00000000a27de640                utime
+ .text          0x00000000a27de680       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(access.o)
+                0x00000000a27de680                access
+ .text          0x00000000a27de6c0       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_kill.o)
+                0x00000000a27de6c0                kill
+ .text          0x00000000a27de700       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(rename.o)
+                0x00000000a27de700                rename
+ .text          0x00000000a27de740       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_mkdir.o)
+                0x00000000a27de740                mkdir
+ .text          0x00000000a27de780       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(rmdir.o)
+                0x00000000a27de780                rmdir
+ .text          0x00000000a27de7c0       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(dup.o)
+                0x00000000a27de7c0                dup
+ .text          0x00000000a27de800       0x50 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(pipe.o)
+                0x00000000a27de800                pipe
+ .text          0x00000000a27de850       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getgid.o)
+                0x00000000a27de850                getgid
+ .text          0x00000000a27de880       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(geteuid.o)
+                0x00000000a27de880                geteuid
+ .text          0x00000000a27de8b0       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getegid.o)
+                0x00000000a27de8b0                getegid
+ .text          0x00000000a27de8e0       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(umount2.o)
+                0x00000000a27de8e0                umount2
+ .text          0x00000000a27de920       0xa0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_ioctl.o)
+                0x00000000a27de980                ioctl
+                0x00000000a27de920                __syscall_ioctl
+ .text          0x00000000a27de9c0       0xa0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_fcntl.o)
+                0x00000000a27dea20                __libc_fcntl
+                0x00000000a27dea20                fcntl
+                0x00000000a27de9c0                _fcntl
+ .text          0x00000000a27dea60       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_setpgid.o)
+                0x00000000a27dea60                setpgid
+ .text          0x00000000a27deaa0       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_umask.o)
+                0x00000000a27deaa0                umask
+ .text          0x00000000a27deae0       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(dup2.o)
+                0x00000000a27deae0                dup2
+ .text          0x00000000a27deb20       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getpgrp.o)
+                0x00000000a27deb20                getpgrp
+ .text          0x00000000a27deb50       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setsid.o)
+                0x00000000a27deb50                setsid
+ .text          0x00000000a27deb80       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(settimeofday.o)
+                0x00000000a27deb80                settimeofday
+ .text          0x00000000a27debc0      0x100 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_getgroups.o)
+                0x00000000a27debc0                getgroups
+ .text          0x00000000a27decc0       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(symlink.o)
+                0x00000000a27decc0                symlink
+ .text          0x00000000a27ded00       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(readlink.o)
+                0x00000000a27ded00                readlink
+ .text          0x00000000a27ded60       0xa0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_mmap.o)
+                0x00000000a27ded60                mmap
+ .text          0x00000000a27dee00       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(munmap.o)
+                0x00000000a27dee00                munmap
+ .text          0x00000000a27dee40       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(statfs.o)
+                0x00000000a27dee40                statfs
+ .text          0x00000000a27dee80       0x90 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_stat.o)
+                0x00000000a27deec0                stat
+                0x00000000a27dee80                __syscall_stat
+ .text          0x00000000a27def10       0x90 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_lstat.o)
+                0x00000000a27def50                lstat
+                0x00000000a27def10                __syscall_lstat
+ .text          0x00000000a27defa0       0x90 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_fstat.o)
+                0x00000000a27defa0                __syscall_fstat
+                0x00000000a27defe0                fstat
+ .text          0x00000000a27df030       0x70 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_wait4.o)
+                0x00000000a27df030                wait4
+ .text          0x00000000a27df0a0       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sysinfo.o)
+                0x00000000a27df0a0                sysinfo
+ .text          0x00000000a27df0e0       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(uname.o)
+                0x00000000a27df0e0                uname
+ .text          0x00000000a27df120       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_getpgid.o)
+                0x00000000a27df120                getpgid
+ .text          0x00000000a27df160       0x90 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__rt_sigprocmask.o)
+                0x00000000a27df160                __rt_sigprocmask
+                0x00000000a27df1d0                sigprocmask
+ .text          0x00000000a27df1f0       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_chown.o)
+                0x00000000a27df1f0                chown
+ .text          0x00000000a27df250       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(bsd-_setjmp.o)
+                0x00000000a27df250                _setjmp
+ .text          0x00000000a27df260       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setjmp.o)
+                0x00000000a27df260                __sigsetjmp
+ .text          0x00000000a27df270       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__longjmp.o)
+                0x00000000a27df270                __longjmp
+ .text          0x00000000a27df2d0       0x20 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfork.o)
+                0x00000000a27df2d0                __vfork
+                0x00000000a27df2d0                vfork
+ .text          0x00000000a27df2f0       0x50 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setjmp_aux.o)
+                0x00000000a27df2f0                __sigsetjmp_aux
+ .text          0x00000000a27df340       0xd0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(execl.o)
+                0x00000000a27df340                execl
+ .text          0x00000000a27df410       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(execvp.o)
+                0x00000000a27df410                execvp
+ .text          0x00000000a27df440       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sleep.o)
+                0x00000000a27df440                sleep
+ .text          0x00000000a27df480      0x160 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sysconf_src.o)
+                0x00000000a27df480                sysconf
+                0x00000000a27df480                __sysconf
+ .text          0x00000000a27df5e0      0xcf0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getopt.o)
+                0x00000000a27e027c                getopt_long
+                0x00000000a27df79c                _getopt_internal
+                0x00000000a27e0254                getopt
+                0x00000000a27e02a4                getopt_long_only
+ .text          0x00000000a27e02d0       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isascii.o)
+                0x00000000a27e02d0                isascii
+ .text          0x00000000a27e02e0       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(iscntrl.o)
+                0x00000000a27e02e0                iscntrl
+ .text          0x00000000a27e0310       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(islower.o)
+                0x00000000a27e0310                islower
+ .text          0x00000000a27e0320       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isprint.o)
+                0x00000000a27e0320                isprint
+ .text          0x00000000a27e0330       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ispunct.o)
+                0x00000000a27e0330                ispunct
+ .text          0x00000000a27e0360       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isupper.o)
+                0x00000000a27e0360                isupper
+ .text          0x00000000a27e0370       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isxdigit.o)
+                0x00000000a27e0370                isxdigit
+ .text          0x00000000a27e03a0       0x20 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tolower.o)
+                0x00000000a27e03a0                tolower
+ .text          0x00000000a27e03c0      0x650 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fnmatch.o)
+                0x00000000a27e03c0                fnmatch
+ .text          0x00000000a27e0a10       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(asctime.o)
+                0x00000000a27e0a10                asctime
+ .text          0x00000000a27e0a40      0x1c0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(asctime_r.o)
+                0x00000000a27e0a40                asctime_r
+ .text          0x00000000a27e0c00      0x240 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__getgrent.o)
+                0x00000000a27e0c00                __getgrent
+ .text          0x00000000a27e0e40       0xc0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ungetc.o)
+                0x00000000a27e0e40                ungetc
+ .text          0x00000000a27e0f00       0xa0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vsnprintf.o)
+                0x00000000a27e0f00                vsnprintf
+ .text          0x00000000a27e0fa0      0x110 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_init.o)
+                0x00000000a27e0fa0                _ppfs_init
+ .text          0x00000000a27e10b0       0x50 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_prepargs.o)
+                0x00000000a27e10b0                _ppfs_prepargs
+ .text          0x00000000a27e1100      0x210 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_setargs.o)
+                0x00000000a27e1100                _ppfs_setargs
+ .text          0x00000000a27e1310      0x620 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_parsespec.o)
+                0x00000000a27e13d0                _ppfs_parsespec
+ .text          0x00000000a27e1930       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mempcpy.o)
+                0x00000000a27e1930                mempcpy
+                0x00000000a27e1930                __mempcpy
+ .text          0x00000000a27e1960       0x70 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strndup.o)
+                0x00000000a27e1960                strndup
+ .text          0x00000000a27e19d0       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strpbrk.o)
+                0x00000000a27e19d0                strpbrk
+ .text          0x00000000a27e1a30       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strspn.o)
+                0x00000000a27e1a30                strspn
+ .text          0x00000000a27e1a70       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(raise.o)
+                0x00000000a27e1a70                raise
+ .text          0x00000000a27e1aa0       0xc0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sigaction.o)
+                0x00000000a27e1aa0                __libc_sigaction
+                0x00000000a27e1aa0                sigaction
+ .text          0x00000000a27e1b60       0x50 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sigjmp.o)
+                0x00000000a27e1b60                __sigjmp_save
+ .text          0x00000000a27e1bb0       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getpagesize.o)
+                0x00000000a27e1bb0                getpagesize
+                0x00000000a27e1bb0                __getpagesize
+ .text          0x00000000a27e1bc0       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getdtablesize.o)
+                0x00000000a27e1bc0                getdtablesize
+ .text          0x00000000a27e1bf0       0xa0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(xstatconv.o)
+                0x00000000a27e1bf0                __xstat_conv
+ .text          0x00000000a27e1c90       0x20 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_fork.o)
+                0x00000000a27e1c90                fork
+ .text          0x00000000a27e1cb0       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(execve.o)
+                0x00000000a27e1cb0                execve
+ .text          0x00000000a27e1d10       0xb0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__getrlimit.o)
+                0x00000000a27e1d50                getrlimit
+                0x00000000a27e1d10                __getrlimit
+ .text          0x00000000a27e1dc0       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_nanosleep.o)
+                0x00000000a27e1dc0                __libc_nanosleep
+                0x00000000a27e1dc0                nanosleep
+ .text          0x00000000a27e1e00       0x70 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_rt_sigaction.o)
+                0x00000000a27e1e00                __syscall_rt_sigaction
+ .text          0x00000000a27e1e70      0x150 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(execvep.o)
+                0x00000000a27e1e70                execvep
+ *(.text.*)
+ *(.rodata)
+ .rodata        0x00000000a27e1fc0       0x10 cat.o
+ .rodata        0x00000000a27e1fd0       0xd0 chmod.o
+ .rodata        0x00000000a27e20a0       0x10 chown.o
+ .rodata        0x00000000a27e20b0       0x10 clear.o
+ .rodata        0x00000000a27e20c0       0xb0 cp.o
+ .rodata        0x00000000a27e2170       0xf0 date.o
+ .rodata        0x00000000a27e2260       0xd0 df.o
+ .rodata        0x00000000a27e2330       0x10 echo.o
+ .rodata        0x00000000a27e2340      0x100 grep.o
+ .rodata        0x00000000a27e2440      0x960 hush.o
+ .rodata        0x00000000a27e2da0       0x30 id.o
+ .rodata        0x00000000a27e2dd0       0x70 kill.o
+ .rodata        0x00000000a27e2e40       0x20 ln.o
+ .rodata        0x00000000a27e2e60      0x220 ls.o
+ .rodata        0x00000000a27e3080       0x20 mkdir.o
+ .rodata        0x00000000a27e30a0       0x10 mknod.o
+ .rodata        0x00000000a27e30b0       0x50 more.o
+ .rodata        0x00000000a27e3100      0x2f0 mount.o
+ .rodata        0x00000000a27e33f0       0xc0 mv.o
+ .rodata        0x00000000a27e34b0       0x10 reset.o
+ .rodata        0x00000000a27e34c0       0x30 rm.o
+ .rodata        0x00000000a27e34f0       0x20 rmdir.o
+ .rodata        0x00000000a27e3510       0x10 sleep.o
+ .rodata        0x00000000a27e3520      0x310 test.o
+ .rodata        0x00000000a27e3830       0x10 touch.o
+ .rodata        0x00000000a27e3840       0x10 tty.o
+ .rodata        0x00000000a27e3850       0xc0 umount.o
+ .rodata        0x00000000a27e3910       0xa0 uname.o
+ .rodata        0x00000000a27e39b0       0x20 whoami.o
+ .rodata        0x00000000a27e39d0      0x190 busybox.o
+ .rodata        0x00000000a27e3b60      0x350 usage.o
+                0x00000000a27e3b60                usage_messages
+ .rodata        0x00000000a27e3eb0      0x380 applets.o
+                0x00000000a27e41ec                NUM_APPLETS
+                0x00000000a27e3eb0                applets
+ .rodata        0x00000000a27e4230       0x70 free.o
+ .rodata        0x00000000a27e42a0      0x160 ps.o
+ .rodata        0x00000000a27e4400       0x80 uptime.o
+ .rodata        0x00000000a27e4480      0x310 fastfetch.o
+ .rodata        0x00000000a27e4790       0x40 libbb.a(full_version.o)
+                0x00000000a27e47cc                full_version
+ .rodata        0x00000000a27e47d0       0x20 libbb.a(memory_exhausted.o)
+                0x00000000a27e47e4                memory_exhausted
+ .rodata        0x00000000a27e47f0       0x20 libbb.a(invalid_date.o)
+                0x00000000a27e4804                invalid_date
+ .rodata        0x00000000a27e4810       0x20 libbb.a(too_few_args.o)
+                0x00000000a27e4824                too_few_args
+ .rodata        0x00000000a27e4830       0x10 libbb.a(unknown.o)
+                0x00000000a27e483c                unknown
+ .rodata        0x00000000a27e4840       0x10 libbb.a(concat_path_file.o)
+ .rodata        0x00000000a27e4850      0x240 libbb.a(copy_file.o)
+ .rodata        0x00000000a27e4a90       0x50 libbb.a(copy_file_chunk.o)
+ .rodata        0x00000000a27e4ae0       0x10 libbb.a(find_mount_point.o)
+ .rodata        0x00000000a27e4af0       0x40 libbb.a(find_pid_by_name.o)
+ .rodata        0x00000000a27e4b30       0x50 libbb.a(find_root_device.o)
+ .rodata        0x00000000a27e4b80       0x20 libbb.a(human_readable.o)
+ .rodata        0x00000000a27e4ba0       0x90 libbb.a(mode_string.o)
+ .rodata        0x00000000a27e4c30       0x10 libbb.a(mtab_file.o)
+                0x00000000a27e4c30                mtab_file
+ .rodata        0x00000000a27e4c40       0x20 libbb.a(my_getgrnam.o)
+ .rodata        0x00000000a27e4c60       0x10 libbb.a(my_getgrgid.o)
+ .rodata        0x00000000a27e4c70       0x20 libbb.a(my_getpwnam.o)
+ .rodata        0x00000000a27e4c90       0x30 libbb.a(my_getpwnamegid.o)
+ .rodata        0x00000000a27e4cc0       0x10 libbb.a(my_getpwuid.o)
+ .rodata        0x00000000a27e4cd0       0x40 libbb.a(parse_mode.o)
+ .rodata        0x00000000a27e4d10       0x20 libbb.a(print_file.o)
+ .rodata        0x00000000a27e4d30       0x20 libbb.a(process_escape_sequence.o)
+ .rodata        0x00000000a27e4d50       0x10 libbb.a(recursive_action.o)
+ .rodata        0x00000000a27e4d60       0x10 libbb.a(verror_msg.o)
+ .rodata        0x00000000a27e4d70       0x10 libbb.a(vperror_msg.o)
+ .rodata        0x00000000a27e4d80       0x10 libbb.a(wfopen.o)
+ .rodata        0x00000000a27e4d90       0x20 libbb.a(xfuncs.o)
+ .rodata        0x00000000a27e4db0       0x10 libbb.a(xgetcwd.o)
+ .rodata        0x00000000a27e4dc0       0x10 libbb.a(xreadlink.o)
+ .rodata        0x00000000a27e4dd0       0x10 libbb.a(xregcomp.o)
+ .rodata        0x00000000a27e4de0       0xe0 libbb.a(remove_file.o)
+ .rodata        0x00000000a27e4ec0       0x10 libbb.a(copyfd.o)
+ .rodata        0x00000000a27e4ed0       0x10 libbb.a(dirname.o)
+ .rodata        0x00000000a27e4ee0       0x50 libbb.a(make_directory.o)
+ .rodata        0x00000000a27e4f30      0x210 libbb.a(u_signal_names.o)
+ .rodata        0x00000000a27e5140       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(glob.o)
+ .rodata        0x00000000a27e5150       0x20 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mntent.o)
+ .rodata        0x00000000a27e5170       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(localtime_r.o)
+ .rodata        0x00000000a27e5180       0xb0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strftime.o)
+ .rodata        0x00000000a27e5230       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tzset.o)
+ .rodata        0x00000000a27e5260       0x20 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_time_t2tm.o)
+ .rodata        0x00000000a27e5280       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_time_mktime.o)
+ .rodata        0x00000000a27e5290      0x1b0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(nl_langinfo.o)
+ .rodata        0x00000000a27e5440      0x6d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(regex.o)
+ .rodata        0x00000000a27e5b10       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getpwnam.o)
+ .rodata        0x00000000a27e5b20       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getpwuid.o)
+ .rodata        0x00000000a27e5b30       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getgrnam.o)
+ .rodata        0x00000000a27e5b40       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getgrgid.o)
+ .rodata        0x00000000a27e5b50       0x20 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__getpwent_r.o)
+ .rodata        0x00000000a27e5b70       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(perror.o)
+ .rodata        0x00000000a27e5b80       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfprintf.o)
+ .rodata        0x00000000a27e5bb0       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfscanf.o)
+ .rodata        0x00000000a27e5bf0       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(popen.o)
+ .rodata        0x00000000a27e5c00       0x90 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_susv3_strerror_r.o)
+ .rodata        0x00000000a27e5c90      0xb80 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_string_syserrmsgs.o)
+                0x00000000a27e5c90                _string_syserrmsgs
+ .rodata        0x00000000a27e6810       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ttyname.o)
+ .rodata        0x00000000a27e6840      0x210 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sysconf_src.o)
+ .rodata        0x00000000a27e6a50      0x150 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getopt.o)
+ .rodata        0x00000000a27e6ba0       0x60 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(asctime_r.o)
+ .rodata        0x00000000a27e6c00       0x80 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_parsespec.o)
+ .rodata        0x00000000a27e6c80       0x20 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(execvep.o)
+ *(.rodata.*)
+
+.__umoddi3      0x00000000a27e6ca0       0xc8
+ .__umoddi3     0x00000000a27e6ca0       0xc8 /home/ballslover/f/maxvi/bbuild/libgcc_nopic.o
+                0x00000000a27e6ca0                __umoddi3
+
+.__udivdi3      0x00000000a27e6d68      0x108
+ .__udivdi3     0x00000000a27e6d68      0x108 /home/ballslover/f/maxvi/bbuild/libgcc_nopic.o
+                0x00000000a27e6d68                __udivdi3
+
+.fini           0x00000000a27e6e70        0x8
+ .fini          0x00000000a27e6e70        0x8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/crti.o
+                0x00000000a27e6e70                _fini
+
+.init           0x00000000a27e6e78        0x8
+ .init          0x00000000a27e6e78        0x8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/crti.o
+                0x00000000a27e6e78                _init
+
+.safe_read      0x00000000a27e6e80       0x70
+ .safe_read     0x00000000a27e6e80       0x70 libbb.a(safe_read.o)
+                0x00000000a27e6e80                safe_read
+
+.full_write     0x00000000a27e6ef0       0x78
+ .full_write    0x00000000a27e6ef0       0x78 libbb.a(full_write.o)
+                0x00000000a27e6ef0                full_write
+
+.simplify_path  0x00000000a27e6f68      0x158
+ .simplify_path
+                0x00000000a27e6f68      0x158 libbb.a(simplify_path.o)
+                0x00000000a27e6f68                simplify_path
+
+.u_signal_names
+                0x00000000a27e70c0      0x20c
+ .u_signal_names
+                0x00000000a27e70c0      0x20c libbb.a(u_signal_names.o)
+                0x00000000a27e70c0                u_signal_names
+
+.make_directory
+                0x00000000a27e72cc      0x124
+ .make_directory
+                0x00000000a27e72cc      0x124 libbb.a(make_directory.o)
+                0x00000000a27e72cc                make_directory
+
+.dirname        0x00000000a27e73f0       0xc4
+ .dirname       0x00000000a27e73f0       0xc4 libbb.a(dirname.o)
+                0x00000000a27e73f0                dirname
+
+.copyfd         0x00000000a27e74b4       0x8c
+ .copyfd        0x00000000a27e74b4       0x8c libbb.a(copyfd.o)
+                0x00000000a27e74b4                copyfd
+
+.last_char_is   0x00000000a27e7540       0x60
+ .last_char_is  0x00000000a27e7540       0x60 libbb.a(last_char_is.o)
+                0x00000000a27e7540                last_char_is
+
+.remove_file    0x00000000a27e75a0      0x2d0
+ .remove_file   0x00000000a27e75a0      0x2d0 libbb.a(remove_file.o)
+                0x00000000a27e75a0                remove_file
+
+.xregcomp       0x00000000a27e7870       0x84
+ .xregcomp      0x00000000a27e7870       0x84 libbb.a(xregcomp.o)
+                0x00000000a27e7870                xregcomp
+
+.xreadlink      0x00000000a27e78f4       0xa4
+ .xreadlink     0x00000000a27e78f4       0xa4 libbb.a(xreadlink.o)
+                0x00000000a27e78f4                xreadlink
+
+.xgetcwd        0x00000000a27e7998       0xc4
+ .xgetcwd       0x00000000a27e7998       0xc4 libbb.a(xgetcwd.o)
+                0x00000000a27e7998                xgetcwd
+
+.xstrlen        0x00000000a27e7a5c       0x20
+ .xstrlen       0x00000000a27e7a5c       0x20 libbb.a(xfuncs.o)
+                0x00000000a27e7a5c                xstrlen
+
+.xfopen         0x00000000a27e7a7c       0x3c
+ .xfopen        0x00000000a27e7a7c       0x3c libbb.a(xfuncs.o)
+                0x00000000a27e7a7c                xfopen
+
+.xstrdup        0x00000000a27e7ab8       0x44
+ .xstrdup       0x00000000a27e7ab8       0x44 libbb.a(xfuncs.o)
+                0x00000000a27e7ab8                xstrdup
+
+.xcalloc        0x00000000a27e7afc       0x58
+ .xcalloc       0x00000000a27e7afc       0x58 libbb.a(xfuncs.o)
+                0x00000000a27e7afc                xcalloc
+
+.xrealloc       0x00000000a27e7b54       0x44
+ .xrealloc      0x00000000a27e7b54       0x44 libbb.a(xfuncs.o)
+                0x00000000a27e7b54                xrealloc
+
+.xmalloc        0x00000000a27e7b98       0x44
+ .xmalloc       0x00000000a27e7b98       0x44 libbb.a(xfuncs.o)
+                0x00000000a27e7b98                xmalloc
+
+.wfopen         0x00000000a27e7bdc       0x54
+ .wfopen        0x00000000a27e7bdc       0x54 libbb.a(wfopen.o)
+                0x00000000a27e7bdc                wfopen
+
+.vperror_msg    0x00000000a27e7c30       0x80
+ .vperror_msg   0x00000000a27e7c30       0x80 libbb.a(vperror_msg.o)
+                0x00000000a27e7c30                vperror_msg
+
+.verror_msg     0x00000000a27e7cb0       0x68
+ .verror_msg    0x00000000a27e7cb0       0x68 libbb.a(verror_msg.o)
+                0x00000000a27e7cb0                verror_msg
+
+.safe_strncpy   0x00000000a27e7d18       0x28
+ .safe_strncpy  0x00000000a27e7d18       0x28 libbb.a(safe_strncpy.o)
+                0x00000000a27e7d18                safe_strncpy
+
+.recursive_action
+                0x00000000a27e7d40      0x254
+ .recursive_action
+                0x00000000a27e7d40      0x254 libbb.a(recursive_action.o)
+                0x00000000a27e7d40                recursive_action
+
+.process_escape_sequence
+                0x00000000a27e7f94       0xb0
+ .process_escape_sequence
+                0x00000000a27e7f94       0xb0 libbb.a(process_escape_sequence.o)
+                0x00000000a27e7f94                process_escape_sequence
+
+.print_file_by_name
+                0x00000000a27e8044       0x88
+ .print_file_by_name
+                0x00000000a27e8044       0x88 libbb.a(print_file.o)
+                0x00000000a27e8044                print_file_by_name
+
+.print_file     0x00000000a27e80cc       0x60
+ .print_file    0x00000000a27e80cc       0x60 libbb.a(print_file.o)
+                0x00000000a27e80cc                print_file
+
+.perror_msg_and_die
+                0x00000000a27e812c       0x28
+ .perror_msg_and_die
+                0x00000000a27e812c       0x28 libbb.a(perror_msg_and_die.o)
+                0x00000000a27e812c                perror_msg_and_die
+
+.perror_msg     0x00000000a27e8154       0x30
+ .perror_msg    0x00000000a27e8154       0x30 libbb.a(perror_msg.o)
+                0x00000000a27e8154                perror_msg
+
+.parse_mode     0x00000000a27e8184      0x1e0
+ .parse_mode    0x00000000a27e8184      0x1e0 libbb.a(parse_mode.o)
+                0x00000000a27e8184                parse_mode
+
+.my_getpwuid    0x00000000a27e8364       0x60
+ .my_getpwuid   0x00000000a27e8364       0x60 libbb.a(my_getpwuid.o)
+                0x00000000a27e8364                my_getpwuid
+
+.my_getpwnamegid
+                0x00000000a27e83c4       0x70
+ .my_getpwnamegid
+                0x00000000a27e83c4       0x70 libbb.a(my_getpwnamegid.o)
+                0x00000000a27e83c4                my_getpwnamegid
+
+.my_getpwnam    0x00000000a27e8434       0x40
+ .my_getpwnam   0x00000000a27e8434       0x40 libbb.a(my_getpwnam.o)
+                0x00000000a27e8434                my_getpwnam
+
+.my_getgrgid    0x00000000a27e8474       0x60
+ .my_getgrgid   0x00000000a27e8474       0x60 libbb.a(my_getgrgid.o)
+                0x00000000a27e8474                my_getgrgid
+
+.my_getgrnam    0x00000000a27e84d4       0x40
+ .my_getgrnam   0x00000000a27e84d4       0x40 libbb.a(my_getgrnam.o)
+                0x00000000a27e84d4                my_getgrnam
+
+.mode_string    0x00000000a27e8514       0xf8
+ .mode_string   0x00000000a27e8514       0xf8 libbb.a(mode_string.o)
+                0x00000000a27e8514                mode_string
+
+.is_directory   0x00000000a27e860c       0xb4
+ .is_directory  0x00000000a27e860c       0xb4 libbb.a(isdirectory.o)
+                0x00000000a27e860c                is_directory
+
+.make_human_readable_str
+                0x00000000a27e86c0      0x170
+ .make_human_readable_str
+                0x00000000a27e86c0      0x170 libbb.a(human_readable.o)
+                0x00000000a27e86c0                make_human_readable_str
+
+.get_line_from_file
+                0x00000000a27e8830       0xd4
+ .get_line_from_file
+                0x00000000a27e8830       0xd4 libbb.a(get_line_from_file.o)
+                0x00000000a27e8830                get_line_from_file
+
+.get_last_path_component
+                0x00000000a27e8904       0x70
+ .get_last_path_component
+                0x00000000a27e8904       0x70 libbb.a(get_last_path_component.o)
+                0x00000000a27e8904                get_last_path_component
+
+.find_real_root_device_name
+                0x00000000a27e8974      0x164
+ .find_real_root_device_name
+                0x00000000a27e8974      0x164 libbb.a(find_root_device.o)
+                0x00000000a27e8974                find_real_root_device_name
+
+.find_pid_by_name
+                0x00000000a27e8ad8      0x1ac
+ .find_pid_by_name
+                0x00000000a27e8ad8      0x1ac libbb.a(find_pid_by_name.o)
+                0x00000000a27e8ad8                find_pid_by_name
+
+.find_mount_point
+                0x00000000a27e8c84      0x13c
+ .find_mount_point
+                0x00000000a27e8c84      0x13c libbb.a(find_mount_point.o)
+                0x00000000a27e8c84                find_mount_point
+
+.error_msg_and_die
+                0x00000000a27e8dc0       0x64
+ .error_msg_and_die
+                0x00000000a27e8dc0       0x64 libbb.a(error_msg_and_die.o)
+                0x00000000a27e8dc0                error_msg_and_die
+
+.add_to_ino_dev_hashtable
+                0x00000000a27e8e24       0xe4
+ .add_to_ino_dev_hashtable
+                0x00000000a27e8e24       0xe4 libbb.a(inode_hash.o)
+                0x00000000a27e8e24                add_to_ino_dev_hashtable
+
+.is_in_ino_dev_hashtable
+                0x00000000a27e8f08       0xb0
+ .is_in_ino_dev_hashtable
+                0x00000000a27e8f08       0xb0 libbb.a(inode_hash.o)
+                0x00000000a27e8f08                is_in_ino_dev_hashtable
+
+.error_msg      0x00000000a27e8fb8       0x6c
+ .error_msg     0x00000000a27e8fb8       0x6c libbb.a(error_msg.o)
+                0x00000000a27e8fb8                error_msg
+
+.copy_file_chunk
+                0x00000000a27e9024      0x170
+ .copy_file_chunk
+                0x00000000a27e9024      0x170 libbb.a(copy_file_chunk.o)
+                0x00000000a27e9024                copy_file_chunk
+
+.copy_file      0x00000000a27e9194      0x6ac
+ .copy_file     0x00000000a27e9194      0x6ac libbb.a(copy_file.o)
+                0x00000000a27e9194                copy_file
+
+.concat_path_file
+                0x00000000a27e9840       0xc8
+ .concat_path_file
+                0x00000000a27e9840       0xc8 libbb.a(concat_path_file.o)
+                0x00000000a27e9840                concat_path_file
+
+.chomp          0x00000000a27e9908       0x2c
+ .chomp         0x00000000a27e9908       0x2c libbb.a(chomp.o)
+                0x00000000a27e9908                chomp
+
+.ask_confirmation
+                0x00000000a27e9934       0x60
+ .ask_confirmation
+                0x00000000a27e9934       0x60 libbb.a(ask_confirmation.o)
+                0x00000000a27e9934                ask_confirmation
+
+.fastfetch_main
+                0x00000000a27e9994      0x39c
+ .fastfetch_main
+                0x00000000a27e9994      0x39c fastfetch.o
+                0x00000000a27e9994                fastfetch_main
+
+.show_size      0x00000000a27e9d30       0x5c
+ .show_size     0x00000000a27e9d30       0x5c fastfetch.o
+
+.kb             0x00000000a27e9d8c       0x58
+ .kb            0x00000000a27e9d8c       0x58 fastfetch.o
+
+.uptime_main    0x00000000a27e9de4      0x220
+ .uptime_main   0x00000000a27e9de4      0x220 uptime.o
+                0x00000000a27e9de4                uptime_main
+
+.ps_main        0x00000000a27ea004      0x2a4
+ .ps_main       0x00000000a27ea004      0x2a4 ps.o
+                0x00000000a27ea004                ps_main
+
+.parse_proc_stat
+                0x00000000a27ea2a8       0x7c
+ .parse_proc_stat
+                0x00000000a27ea2a8       0x7c ps.o
+
+.parse_proc_status
+                0x00000000a27ea324      0x160
+ .parse_proc_status
+                0x00000000a27ea324      0x160 ps.o
+
+.dev_to_name    0x00000000a27ea484      0x118
+ .dev_to_name   0x00000000a27ea484      0x118 ps.o
+
+.file2str       0x00000000a27ea59c       0x80
+ .file2str      0x00000000a27ea59c       0x80 ps.o
+
+.free_main      0x00000000a27ea61c      0x160
+ .free_main     0x00000000a27ea61c      0x160 free.o
+                0x00000000a27ea61c                free_main
+
+.run_applet_by_name
+                0x00000000a27ea77c      0x168
+ .run_applet_by_name
+                0x00000000a27ea77c      0x168 applets.o
+                0x00000000a27ea77c                run_applet_by_name
+
+.find_applet_by_name
+                0x00000000a27ea8e4       0x38
+ .find_applet_by_name
+                0x00000000a27ea8e4       0x38 applets.o
+                0x00000000a27ea8e4                find_applet_by_name
+
+.applet_name_compare
+                0x00000000a27ea91c       0x24
+ .applet_name_compare
+                0x00000000a27ea91c       0x24 applets.o
+
+.show_usage     0x00000000a27ea940       0xac
+ .show_usage    0x00000000a27ea940       0xac applets.o
+                0x00000000a27ea940                show_usage
+
+.exit           0x00000000a27ea9ec       0x54
+ .exit          0x00000000a27ea9ec       0x54 applets.o
+                0x00000000a27ea9ec                exit
+
+.bb_run_applet_inprocess
+                0x00000000a27eaa40      0x140
+ .bb_run_applet_inprocess
+                0x00000000a27eaa40      0x140 applets.o
+                0x00000000a27eaa40                bb_run_applet_inprocess
+
+.busybox_main   0x00000000a27eab80      0x1b8
+ .busybox_main  0x00000000a27eab80      0x1b8 busybox.o
+                0x00000000a27eab80                busybox_main
+
+.main           0x00000000a27ead38       0x8c
+ .main          0x00000000a27ead38       0x8c busybox.o
+                0x00000000a27ead38                main
+
+.whoami_main    0x00000000a27eadc4       0x7c
+ .whoami_main   0x00000000a27eadc4       0x7c whoami.o
+                0x00000000a27eadc4                whoami_main
+
+.print_element  0x00000000a27eae40       0x50
+ .print_element
+                0x00000000a27eae40       0x50 uname.o
+
+.uname_main     0x00000000a27eae90      0x248
+ .uname_main    0x00000000a27eae90      0x248 uname.o
+                0x00000000a27eae90                uname_main
+
+.umount_main    0x00000000a27eb0d8      0x188
+ .umount_main   0x00000000a27eb0d8      0x188 umount.o
+                0x00000000a27eb0d8                umount_main
+
+.umount_all     0x00000000a27eb260       0xf0
+ .umount_all    0x00000000a27eb260       0xf0 umount.o
+
+.do_umount      0x00000000a27eb350      0x114
+ .do_umount     0x00000000a27eb350      0x114 umount.o
+
+.mtab_first     0x00000000a27eb464       0x38
+ .mtab_first    0x00000000a27eb464       0x38 umount.o
+
+.mtab_next      0x00000000a27eb49c       0x30
+ .mtab_next     0x00000000a27eb49c       0x30 umount.o
+
+.mtab_getinfo   0x00000000a27eb4cc       0xc8
+ .mtab_getinfo  0x00000000a27eb4cc       0xc8 umount.o
+
+.mtab_read      0x00000000a27eb594       0xcc
+ .mtab_read     0x00000000a27eb594       0xcc umount.o
+
+.tty_main       0x00000000a27eb660       0x78
+ .tty_main      0x00000000a27eb660       0x78 tty.o
+                0x00000000a27eb660                tty_main
+
+.false_main     0x00000000a27eb6d8        0x8
+ .false_main    0x00000000a27eb6d8        0x8 true_false.o
+                0x00000000a27eb6d8                false_main
+
+.true_main      0x00000000a27eb6e0        0x8
+ .true_main     0x00000000a27eb6e0        0x8 true_false.o
+                0x00000000a27eb6e0                true_main
+
+.touch_main     0x00000000a27eb6e8      0x140
+ .touch_main    0x00000000a27eb6e8      0x140 touch.o
+                0x00000000a27eb6e8                touch_main
+
+.is_a_group_member
+                0x00000000a27eb828       0xa4
+ .is_a_group_member
+                0x00000000a27eb828       0xa4 test.o
+
+.initialize_group_array
+                0x00000000a27eb8cc       0x54
+ .initialize_group_array
+                0x00000000a27eb8cc       0x54 test.o
+
+.test_eaccess   0x00000000a27eb920       0xb4
+ .test_eaccess  0x00000000a27eb920       0xb4 test.o
+
+.equalf         0x00000000a27eb9d4       0x7c
+ .equalf        0x00000000a27eb9d4       0x7c test.o
+
+.olderf         0x00000000a27eba50       0x64
+ .olderf        0x00000000a27eba50       0x64 test.o
+
+.newerf         0x00000000a27ebab4       0x64
+ .newerf        0x00000000a27ebab4       0x64 test.o
+
+.getn           0x00000000a27ebb18       0xb4
+ .getn          0x00000000a27ebb18       0xb4 test.o
+
+.t_lex          0x00000000a27ebbcc       0x88
+ .t_lex         0x00000000a27ebbcc       0x88 test.o
+
+.filstat        0x00000000a27ebc54      0x170
+ .filstat       0x00000000a27ebc54      0x170 test.o
+
+.binop          0x00000000a27ebdc4      0x20c
+ .binop         0x00000000a27ebdc4      0x20c test.o
+
+.primary        0x00000000a27ebfd0      0x21c
+ .primary       0x00000000a27ebfd0      0x21c test.o
+
+.nexpr          0x00000000a27ec1ec       0x60
+ .nexpr         0x00000000a27ec1ec       0x60 test.o
+
+.aexpr          0x00000000a27ec24c       0xb0
+ .aexpr         0x00000000a27ec24c       0xb0 test.o
+
+.oexpr          0x00000000a27ec2fc       0xb8
+ .oexpr         0x00000000a27ec2fc       0xb8 test.o
+
+.syntax         0x00000000a27ec3b4       0x44
+ .syntax        0x00000000a27ec3b4       0x44 test.o
+
+.test_main      0x00000000a27ec3f8      0x24c
+ .test_main     0x00000000a27ec3f8      0x24c test.o
+                0x00000000a27ec3f8                test_main
+
+.sync_main      0x00000000a27ec644       0x48
+ .sync_main     0x00000000a27ec644       0x48 sync.o
+                0x00000000a27ec644                sync_main
+
+.sleep_main     0x00000000a27ec68c       0x68
+ .sleep_main    0x00000000a27ec68c       0x68 sleep.o
+                0x00000000a27ec68c                sleep_main
+
+.rmdir_main     0x00000000a27ec6f4       0xdc
+ .rmdir_main    0x00000000a27ec6f4       0xdc rmdir.o
+                0x00000000a27ec6f4                rmdir_main
+
+.remove_directory
+                0x00000000a27ec7d0       0xa4
+ .remove_directory
+                0x00000000a27ec7d0       0xa4 rmdir.o
+
+.multiple_components_p
+                0x00000000a27ec874       0x58
+ .multiple_components_p
+                0x00000000a27ec874       0x58 rmdir.o
+
+.rm_main        0x00000000a27ec8cc      0x1a8
+ .rm_main       0x00000000a27ec8cc      0x1a8 rm.o
+                0x00000000a27ec8cc                rm_main
+
+.reset_main     0x00000000a27eca74       0x28
+ .reset_main    0x00000000a27eca74       0x28 reset.o
+                0x00000000a27eca74                reset_main
+
+.pwd_main       0x00000000a27eca9c       0x48
+ .pwd_main      0x00000000a27eca9c       0x48 pwd.o
+                0x00000000a27eca9c                pwd_main
+
+.mv_main        0x00000000a27ecae4      0x22c
+ .mv_main       0x00000000a27ecae4      0x22c mv.o
+                0x00000000a27ecae4                mv_main
+
+.move_file      0x00000000a27ecd10      0x148
+ .move_file     0x00000000a27ecd10      0x148 mv.o
+
+.manual_rename  0x00000000a27ece58      0x184
+ .manual_rename
+                0x00000000a27ece58      0x184 mv.o
+
+.mount_main     0x00000000a27ecfdc      0x418
+ .mount_main    0x00000000a27ecfdc      0x418 mount.o
+                0x00000000a27ecfdc                mount_main
+
+.show_mounts    0x00000000a27ed3f4       0xe8
+ .show_mounts   0x00000000a27ed3f4       0xe8 mount.o
+
+.mount_one      0x00000000a27ed4dc      0x1a8
+ .mount_one     0x00000000a27ed4dc      0x1a8 mount.o
+
+.parse_mount_options
+                0x00000000a27ed684      0x138
+ .parse_mount_options
+                0x00000000a27ed684      0x138 mount.o
+
+.paste_str      0x00000000a27ed7bc       0x68
+ .paste_str     0x00000000a27ed7bc       0x68 mount.o
+
+.do_mount       0x00000000a27ed824      0x124
+ .do_mount      0x00000000a27ed824      0x124 mount.o
+
+.more_main      0x00000000a27ed948      0x440
+ .more_main     0x00000000a27ed948      0x440 more.o
+                0x00000000a27ed948                more_main
+
+.mknod_main     0x00000000a27edd88      0x1a8
+ .mknod_main    0x00000000a27edd88      0x1a8 mknod.o
+                0x00000000a27edd88                mknod_main
+
+.mkdir_main     0x00000000a27edf30      0x12c
+ .mkdir_main    0x00000000a27edf30      0x12c mkdir.o
+                0x00000000a27edf30                mkdir_main
+
+.ls_main        0x00000000a27ee05c      0x5f8
+ .ls_main       0x00000000a27ee05c      0x5f8 ls.o
+                0x00000000a27ee05c                ls_main
+
+.list_single    0x00000000a27ee654      0x4d8
+ .list_single   0x00000000a27ee654      0x4d8 ls.o
+
+.list_dir       0x00000000a27eeb2c      0x1d4
+ .list_dir      0x00000000a27eeb2c      0x1d4 ls.o
+
+.showdirs       0x00000000a27eed00      0x148
+ .showdirs      0x00000000a27eed00      0x148 ls.o
+
+.showfiles      0x00000000a27eee48      0x184
+ .showfiles     0x00000000a27eee48      0x184 ls.o
+
+.shellsort      0x00000000a27eefcc       0xf0
+ .shellsort     0x00000000a27eefcc       0xf0 ls.o
+
+.sortcmp        0x00000000a27ef0bc      0x130
+ .sortcmp       0x00000000a27ef0bc      0x130 ls.o
+
+.splitdnarray   0x00000000a27ef1ec      0x13c
+ .splitdnarray  0x00000000a27ef1ec      0x13c ls.o
+
+.dfree          0x00000000a27ef328       0x74
+ .dfree         0x00000000a27ef328       0x74 ls.o
+
+.dnalloc        0x00000000a27ef39c       0x30
+ .dnalloc       0x00000000a27ef39c       0x30 ls.o
+
+.countfiles     0x00000000a27ef3cc       0x48
+ .countfiles    0x00000000a27ef3cc       0x48 ls.o
+
+.countsubdirs   0x00000000a27ef414       0x84
+ .countsubdirs  0x00000000a27ef414       0x84 ls.o
+
+.countdirs      0x00000000a27ef498       0x58
+ .countdirs     0x00000000a27ef498       0x58 ls.o
+
+.is_subdir      0x00000000a27ef4f0       0x6c
+ .is_subdir     0x00000000a27ef4f0       0x6c ls.o
+
+.nexttabstop    0x00000000a27ef55c       0xa0
+ .nexttabstop   0x00000000a27ef55c       0xa0 ls.o
+
+.append_char    0x00000000a27ef5fc       0x64
+ .append_char   0x00000000a27ef5fc       0x64 ls.o
+
+.newline        0x00000000a27ef660       0x34
+ .newline       0x00000000a27ef660       0x34 ls.o
+
+.my_stat        0x00000000a27ef694       0x90
+ .my_stat       0x00000000a27ef694       0x90 ls.o
+
+.ln_main        0x00000000a27ef724      0x16c
+ .ln_main       0x00000000a27ef724      0x16c ln.o
+                0x00000000a27ef724                ln_main
+
+.fs_link        0x00000000a27ef890      0x148
+ .fs_link       0x00000000a27ef890      0x148 ln.o
+
+.kill_main      0x00000000a27ef9d8      0x390
+ .kill_main     0x00000000a27ef9d8      0x390 kill.o
+                0x00000000a27ef9d8                kill_main
+
+.id_main        0x00000000a27efd68      0x228
+ .id_main       0x00000000a27efd68      0x228 id.o
+                0x00000000a27efd68                id_main
+
+.make_string    0x00000000a27eff90       0xfc
+ .make_string   0x00000000a27eff90       0xfc hush.o
+
+.make_list_in   0x00000000a27f008c      0x1c4
+ .make_list_in  0x00000000a27f008c      0x1c4 hush.o
+
+.insert_var_value
+                0x00000000a27f0250      0x170
+ .insert_var_value
+                0x00000000a27f0250      0x170 hush.o
+
+.hush_main      0x00000000a27f03c0      0x3a0
+ .hush_main     0x00000000a27f03c0      0x3a0 hush.o
+                0x00000000a27f03c0                hush_main
+
+.setup_job_control
+                0x00000000a27f0760       0xe0
+ .setup_job_control
+                0x00000000a27f0760       0xe0 hush.o
+
+.parse_file_outer
+                0x00000000a27f0840       0x30
+ .parse_file_outer
+                0x00000000a27f0840       0x30 hush.o
+
+.parse_string_outer
+                0x00000000a27f0870       0x3c
+ .parse_string_outer
+                0x00000000a27f0870       0x3c hush.o
+
+.parse_stream_outer
+                0x00000000a27f08ac      0x174
+ .parse_stream_outer
+                0x00000000a27f08ac      0x174 hush.o
+
+.update_ifs_map
+                0x00000000a27f0a20       0x8c
+ .update_ifs_map
+                0x00000000a27f0a20       0x8c hush.o
+                0x00000000a27f0a20                update_ifs_map
+
+.mapset         0x00000000a27f0aac       0x34
+ .mapset        0x00000000a27f0aac       0x34 hush.o
+                0x00000000a27f0aac                mapset
+
+.parse_stream   0x00000000a27f0ae0      0x4a4
+ .parse_stream  0x00000000a27f0ae0      0x4a4 hush.o
+
+.parse_string   0x00000000a27f0f84       0x4c
+ .parse_string  0x00000000a27f0f84       0x4c hush.o
+
+.handle_dollar  0x00000000a27f0fd0      0x374
+ .handle_dollar
+                0x00000000a27f0fd0      0x374 hush.o
+
+.lookup_param   0x00000000a27f1344       0x40
+ .lookup_param  0x00000000a27f1344       0x40 hush.o
+
+.parse_group    0x00000000a27f1384       0xfc
+ .parse_group   0x00000000a27f1384       0xfc hush.o
+
+.process_command_subs
+                0x00000000a27f1480      0x144
+ .process_command_subs
+                0x00000000a27f1480      0x144 hush.o
+
+.generate_stream_from_list
+                0x00000000a27f15c4       0xbc
+ .generate_stream_from_list
+                0x00000000a27f15c4       0xbc hush.o
+                0x00000000a27f15c4                generate_stream_from_list
+
+.redirect_opt_num
+                0x00000000a27f1680       0x98
+ .redirect_opt_num
+                0x00000000a27f1680       0x98 hush.o
+
+.redirect_dup_num
+                0x00000000a27f1718      0x100
+ .redirect_dup_num
+                0x00000000a27f1718      0x100 hush.o
+
+.done_pipe      0x00000000a27f1818       0x68
+ .done_pipe     0x00000000a27f1818       0x68 hush.o
+
+.done_command   0x00000000a27f1880       0xe8
+ .done_command  0x00000000a27f1880       0xe8 hush.o
+
+.done_word      0x00000000a27f1968      0x188
+ .done_word     0x00000000a27f1968      0x188 hush.o
+
+.reserved_word  0x00000000a27f1af0      0x224
+ .reserved_word
+                0x00000000a27f1af0      0x224 hush.o
+                0x00000000a27f1af0                reserved_word
+
+.initialize_context
+                0x00000000a27f1d14       0x4c
+ .initialize_context
+                0x00000000a27f1d14       0x4c hush.o
+
+.new_pipe       0x00000000a27f1d60       0x30
+ .new_pipe      0x00000000a27f1d60       0x30 hush.o
+                0x00000000a27f1d60                new_pipe
+
+.setup_redirect
+                0x00000000a27f1d90      0x10c
+ .setup_redirect
+                0x00000000a27f1d90      0x10c hush.o
+
+.is_assignment  0x00000000a27f1e9c       0x70
+ .is_assignment
+                0x00000000a27f1e9c       0x70 hush.o
+
+.unset_local_var
+                0x00000000a27f1f0c      0x10c
+ .unset_local_var
+                0x00000000a27f1f0c      0x10c hush.o
+
+.set_local_var  0x00000000a27f2018      0x220
+ .set_local_var
+                0x00000000a27f2018      0x220 hush.o
+
+.get_local_var  0x00000000a27f2238       0x78
+ .get_local_var
+                0x00000000a27f2238       0x78 hush.o
+
+.xglob          0x00000000a27f22b0       0xe8
+ .xglob         0x00000000a27f22b0       0xe8 hush.o
+
+.glob_needed    0x00000000a27f2398       0x6c
+ .glob_needed   0x00000000a27f2398       0x6c hush.o
+
+.globhack       0x00000000a27f2404      0x124
+ .globhack      0x00000000a27f2404      0x124 hush.o
+
+.run_list       0x00000000a27f2528       0x54
+ .run_list      0x00000000a27f2528       0x54 hush.o
+
+.free_pipe_list
+                0x00000000a27f257c       0x84
+ .free_pipe_list
+                0x00000000a27f257c       0x84 hush.o
+
+.free_pipe      0x00000000a27f2600      0x16c
+ .free_pipe     0x00000000a27f2600      0x16c hush.o
+
+.indenter       0x00000000a27f276c       0x10
+ .indenter      0x00000000a27f276c       0x10 hush.o
+
+.run_list_real  0x00000000a27f277c      0x53c
+ .run_list_real
+                0x00000000a27f277c      0x53c hush.o
+
+.run_pipe_real  0x00000000a27f2cb8      0x794
+ .run_pipe_real
+                0x00000000a27f2cb8      0x794 hush.o
+
+.checkjobs      0x00000000a27f344c      0x21c
+ .checkjobs     0x00000000a27f344c      0x21c hush.o
+
+.remove_bg_job  0x00000000a27f3668       0xc8
+ .remove_bg_job
+                0x00000000a27f3668       0xc8 hush.o
+
+.insert_bg_job  0x00000000a27f3730      0x1a8
+ .insert_bg_job
+                0x00000000a27f3730      0x1a8 hush.o
+
+.pseudo_exec    0x00000000a27f38d8      0x1f8
+ .pseudo_exec   0x00000000a27f38d8      0x1f8 hush.o
+
+.restore_redirects
+                0x00000000a27f3ad0       0x68
+ .restore_redirects
+                0x00000000a27f3ad0       0x68 hush.o
+
+.setup_redirects
+                0x00000000a27f3b38      0x130
+ .setup_redirects
+                0x00000000a27f3b38      0x130 hush.o
+
+.close_all      0x00000000a27f3c68       0x50
+ .close_all     0x00000000a27f3c68       0x50 hush.o
+
+.mark_closed    0x00000000a27f3cb8       0x58
+ .mark_closed   0x00000000a27f3cb8       0x58 hush.o
+
+.mark_open      0x00000000a27f3d10       0x40
+ .mark_open     0x00000000a27f3d10       0x40 hush.o
+
+.setup_string_in_str
+                0x00000000a27f3d50       0x2c
+ .setup_string_in_str
+                0x00000000a27f3d50       0x2c hush.o
+
+.setup_file_in_str
+                0x00000000a27f3d7c       0x30
+ .setup_file_in_str
+                0x00000000a27f3d7c       0x30 hush.o
+
+.file_peek      0x00000000a27f3dac       0x68
+ .file_peek     0x00000000a27f3dac       0x68 hush.o
+
+.file_get       0x00000000a27f3e14      0x130
+ .file_get      0x00000000a27f3e14      0x130 hush.o
+
+.get_user_input
+                0x00000000a27f3f44      0x110
+ .get_user_input
+                0x00000000a27f3f44      0x110 hush.o
+
+.static_peek    0x00000000a27f4054       0x14
+ .static_peek   0x00000000a27f4054       0x14 hush.o
+
+.static_get     0x00000000a27f4068       0x24
+ .static_get    0x00000000a27f4068       0x24 hush.o
+
+.b_adduint      0x00000000a27f408c       0x68
+ .b_adduint     0x00000000a27f408c       0x68 hush.o
+
+.simple_itoa    0x00000000a27f40f4       0x50
+ .simple_itoa   0x00000000a27f40f4       0x50 hush.o
+                0x00000000a27f40f4                simple_itoa
+
+.b_addqchr      0x00000000a27f4144       0x60
+ .b_addqchr     0x00000000a27f4144       0x60 hush.o
+
+.b_free         0x00000000a27f41a4       0x44
+ .b_free        0x00000000a27f41a4       0x44 hush.o
+
+.b_reset        0x00000000a27f41e8       0x1c
+ .b_reset       0x00000000a27f41e8       0x1c hush.o
+
+.b_addchr       0x00000000a27f4204       0x68
+ .b_addchr      0x00000000a27f4204       0x68 hush.o
+
+.b_check_space  0x00000000a27f426c       0x80
+ .b_check_space
+                0x00000000a27f426c       0x80 hush.o
+
+.builtin_not_written
+                0x00000000a27f42ec       0x30
+ .builtin_not_written
+                0x00000000a27f42ec       0x30 hush.o
+
+.builtin_unset  0x00000000a27f431c       0x2c
+ .builtin_unset
+                0x00000000a27f431c       0x2c hush.o
+
+.builtin_umask  0x00000000a27f4348       0x98
+ .builtin_umask
+                0x00000000a27f4348       0x98 hush.o
+
+.builtin_source
+                0x00000000a27f43e0       0xb0
+ .builtin_source
+                0x00000000a27f43e0       0xb0 hush.o
+
+.builtin_shift  0x00000000a27f4490       0x88
+ .builtin_shift
+                0x00000000a27f4490       0x88 hush.o
+
+.builtin_set    0x00000000a27f4518       0x80
+ .builtin_set   0x00000000a27f4518       0x80 hush.o
+
+.builtin_read   0x00000000a27f4598      0x11c
+ .builtin_read  0x00000000a27f4598      0x11c hush.o
+
+.builtin_pwd    0x00000000a27f46b4       0x28
+ .builtin_pwd   0x00000000a27f46b4       0x28 hush.o
+
+.builtin_jobs   0x00000000a27f46dc       0x70
+ .builtin_jobs  0x00000000a27f46dc       0x70 hush.o
+
+.builtin_help   0x00000000a27f474c       0x90
+ .builtin_help  0x00000000a27f474c       0x90 hush.o
+
+.builtin_fg_bg  0x00000000a27f47dc      0x200
+ .builtin_fg_bg
+                0x00000000a27f47dc      0x200 hush.o
+
+.builtin_export
+                0x00000000a27f49dc      0x130
+ .builtin_export
+                0x00000000a27f49dc      0x130 hush.o
+
+.builtin_exit   0x00000000a27f4b0c       0x40
+ .builtin_exit  0x00000000a27f4b0c       0x40 hush.o
+
+.builtin_exec   0x00000000a27f4b4c       0x3c
+ .builtin_exec  0x00000000a27f4b4c       0x3c hush.o
+
+.builtin_env    0x00000000a27f4b88       0x58
+ .builtin_env   0x00000000a27f4b88       0x58 hush.o
+
+.builtin_cd     0x00000000a27f4be0       0x8c
+ .builtin_cd    0x00000000a27f4be0       0x8c hush.o
+
+.builtin_eval   0x00000000a27f4c6c       0x60
+ .builtin_eval  0x00000000a27f4c6c       0x60 hush.o
+
+.set_cwd        0x00000000a27f4ccc       0x6c
+ .set_cwd       0x00000000a27f4ccc       0x6c hush.o
+
+.__syntax       0x00000000a27f4d38       0x30
+ .__syntax      0x00000000a27f4d38       0x30 hush.o
+
+.grep_main      0x00000000a27f4d68      0x39c
+ .grep_main     0x00000000a27f4d68      0x39c grep.o
+                0x00000000a27f4d68                grep_main
+
+.load_regexes_from_file
+                0x00000000a27f5104       0x64
+ .load_regexes_from_file
+                0x00000000a27f5104       0x64 grep.o
+
+.add_regex      0x00000000a27f5168       0x70
+ .add_regex     0x00000000a27f5168       0x70 grep.o
+
+.grep_file      0x00000000a27f51d8      0x208
+ .grep_file     0x00000000a27f51d8      0x208 grep.o
+
+.print_line     0x00000000a27f53e0       0x8c
+ .print_line    0x00000000a27f53e0       0x8c grep.o
+
+.echo_main      0x00000000a27f546c      0x1d4
+ .echo_main     0x00000000a27f546c      0x1d4 echo.o
+                0x00000000a27f546c                echo_main
+
+.dirname_main   0x00000000a27f5640       0x54
+ .dirname_main  0x00000000a27f5640       0x54 dirname.o
+                0x00000000a27f5640                dirname_main
+
+.df_main        0x00000000a27f5694      0x298
+ .df_main       0x00000000a27f5694      0x298 df.o
+                0x00000000a27f5694                df_main
+
+.do_df          0x00000000a27f592c      0x1a0
+ .do_df         0x00000000a27f592c      0x1a0 df.o
+
+.date_main      0x00000000a27f5acc      0x354
+ .date_main     0x00000000a27f5acc      0x354 date.o
+                0x00000000a27f5acc                date_main
+
+.date_conv_ftime
+                0x00000000a27f5e20      0x388
+ .date_conv_ftime
+                0x00000000a27f5e20      0x388 date.o
+
+.date_conv_time
+                0x00000000a27f61a8       0xa8
+ .date_conv_time
+                0x00000000a27f61a8       0xa8 date.o
+
+.cp_main        0x00000000a27f6250      0x304
+ .cp_main       0x00000000a27f6250      0x304 cp.o
+                0x00000000a27f6250                cp_main
+
+.clear_main     0x00000000a27f6554       0x28
+ .clear_main    0x00000000a27f6554       0x28 clear.o
+                0x00000000a27f6554                clear_main
+
+.rel.dyn        0x00000000a27f6580        0x0
+
+.chown_main     0x00000000a27f6580      0x234
+ .chown_main    0x00000000a27f6580      0x234 chown.o
+                0x00000000a27f6580                chown_main
+
+.chmod_main     0x00000000a27f67b4      0x1c0
+ .chmod_main    0x00000000a27f67b4      0x1c0 chmod.o
+                0x00000000a27f67b4                chmod_main
+
+.fileAction     0x00000000a27f6974       0xd4
+ .fileAction    0x00000000a27f6974       0x6c chmod.o
+ .fileAction    0x00000000a27f69e0       0x68 chown.o
+
+.cat_main       0x00000000a27f6a48       0xb0
+ .cat_main      0x00000000a27f6a48       0xb0 cat.o
+                0x00000000a27f6a48                cat_main
+
+.basename_main  0x00000000a27f6af8       0xd8
+ .basename_main
+                0x00000000a27f6af8       0xd8 basename.o
+                0x00000000a27f6af8                basename_main
+
+.data           0x00000000a27f6bd0      0x5d0
+ *(.data)
+ .data          0x00000000a27f6bd0       0x10 chown.o
+ .data          0x00000000a27f6be0       0x10 df.o
+ .data          0x00000000a27f6bf0       0x30 grep.o
+ .data          0x00000000a27f6c20      0x220 hush.o
+                0x00000000a27f6c7c                top_vars
+                0x00000000a27f6c20                redir_table
+                0x00000000a27f6c68                shell_ver
+ .data          0x00000000a27f6e40       0x20 ls.o
+ .data          0x00000000a27f6e60       0x10 more.o
+ .data          0x00000000a27f6e70       0x10 test.o
+ .data          0x00000000a27f6e80       0x10 umount.o
+ .data          0x00000000a27f6e90       0x10 busybox.o
+                0x00000000a27f6e90                been_there_done_that
+ .data          0x00000000a27f6ea0       0x10 applets.o
+ .data          0x00000000a27f6eb0       0x20 ps.o
+ .data          0x00000000a27f6ed0       0x40 fastfetch.o
+ .data          0x00000000a27f6f10       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__uClibc_main.o)
+                0x00000000a27f6f10                __environ
+                0x00000000a27f6f10                environ
+ .data          0x00000000a27f6f20       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(errno.o)
+                0x00000000a27f6f24                _h_errno
+                0x00000000a27f6f20                errno
+                0x00000000a27f6f24                h_errno
+                0x00000000a27f6f20                _errno
+ .data          0x00000000a27f6f30       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tzset.o)
+                0x00000000a27f6f30                daylight
+                0x00000000a27f6f38                tzname
+                0x00000000a27f6f34                timezone
+ .data          0x00000000a27f6f40       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(regex.o)
+                0x00000000a27f6f44                re_max_failures
+ .data          0x00000000a27f6f50       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getgrnam.o)
+ .data          0x00000000a27f6f60       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getgrgid.o)
+ .data          0x00000000a27f6f70       0xc0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_init.o)
+                0x00000000a27f701c                stdout
+                0x00000000a27f7024                _stdio_openlist
+                0x00000000a27f7018                stdin
+                0x00000000a27f7020                stderr
+ .data          0x00000000a27f7030       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(abort.o)
+ .data          0x00000000a27f7040      0x140 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(malloc.o)
+                0x00000000a27f7140                __malloc_heap
+                0x00000000a27f7144                __malloc_mmapped_blocks
+                0x00000000a27f7178                __malloc_mmb_heap
+ .data          0x00000000a27f7180       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getopt.o)
+                0x00000000a27f7180                optarg
+                0x00000000a27f7188                opterr
+                0x00000000a27f7184                optind
+                0x00000000a27f718c                optopt
+ .data          0x00000000a27f7190       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_parsespec.o)
+                0x00000000a27f7190                _custom_printf_spec
+ *(.data.*)
+ *(.sdata)
+ *(.sdata.*)
+                0x00000000a27f71a0                __bss_start=.
+
+.bss            0x00000000a27f71a0     0x12a4
+ *(.bss)
+ .bss           0x00000000a27f71a0       0x10 chown.o
+ .bss           0x00000000a27f71b0       0x10 grep.o
+ .bss           0x00000000a27f71c0      0x250 hush.o
+ .bss           0x00000000a27f7410       0x20 ls.o
+ .bss           0x00000000a27f7430       0x10 more.o
+ .bss           0x00000000a27f7440       0x10 mv.o
+ .bss           0x00000000a27f7450       0x10 pwd.o
+ .bss           0x00000000a27f7460       0x10 test.o
+ .bss           0x00000000a27f7470       0x10 uname.o
+ .bss           0x00000000a27f7480      0x4e0 libbb.a(inode_hash.o)
+ .bss           0x00000000a27f7960       0x20 libbb.a(human_readable.o)
+ .bss           0x00000000a27f7980       0x10 libbb.a(mode_string.o)
+ .bss           0x00000000a27f7990       0x10 libbb.a(u_signal_names.o)
+ .bss           0x00000000a27f79a0      0x120 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mntent.o)
+ .bss           0x00000000a27f7ac0       0x50 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tzset.o)
+ .bss           0x00000000a27f7b10      0x130 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(regex.o)
+ .bss           0x00000000a27f7c40      0x120 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getpwnam.o)
+ .bss           0x00000000a27f7d60      0x120 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getpwuid.o)
+ .bss           0x00000000a27f7e80      0x200 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_init.o)
+ .bss           0x00000000a27f8080       0x40 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strerror.o)
+ .bss           0x00000000a27f80c0      0x100 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ttyname.o)
+ .bss           0x00000000a27f81c0       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setenv.o)
+ .bss           0x00000000a27f81d0       0x20 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getopt.o)
+ .bss           0x00000000a27f81f0       0x20 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(asctime.o)
+ .bss           0x00000000a27f8210       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__getgrent.o)
+ .bss           0x00000000a27f8220       0x10 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_parsespec.o)
+ *(.bss.*)
+ *(.sbss)
+ *(.sbss.*)
+ *(COMMON)
+ COMMON         0x00000000a27f8230       0xf0 applets.o
+                                          0x0 (size before relaxing)
+                0x00000000a27f8230                bb_applet_env
+ COMMON         0x00000000a27f8320       0x30 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tzset.o)
+                                          0x0 (size before relaxing)
+                0x00000000a27f8320                _time_tzinfo
+ COMMON         0x00000000a27f8350       0x24 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__time_tm.o)
+                                          0x0 (size before relaxing)
+                0x00000000a27f8350                __time_tm
+ COMMON         0x00000000a27f8374       0x80 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(signal.o)
+                                          0x0 (size before relaxing)
+                0x00000000a27f8374                _sigintr
+ COMMON         0x00000000a27f83f4       0x50 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_parsespec.o)
+                                          0x0 (size before relaxing)
+                0x00000000a27f83f4                _custom_printf_arginfo
+                0x00000000a27f841c                _custom_printf_handler
+
+.scommon        0x00000000a27f8444       0x2c
+ .scommon       0x00000000a27f8444        0xc hush.o
+                                          0x0 (size before relaxing)
+                0x00000000a27f8444                global_argc
+                0x00000000a27f8448                last_return_code
+                0x00000000a27f844c                global_argv
+ .scommon       0x00000000a27f8450        0x4 busybox.o
+                                          0x0 (size before relaxing)
+                0x00000000a27f8450                applet_name
+ .scommon       0x00000000a27f8454        0xc applets.o
+                                          0x0 (size before relaxing)
+                0x00000000a27f8454                bb_applet_running
+                0x00000000a27f8458                applet_using
+                0x00000000a27f845c                bb_applet_ret
+ .scommon       0x00000000a27f8460        0xc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(glob-hooks.o)
+                                          0x0 (size before relaxing)
+                0x00000000a27f8460                __glob_readdir_hook
+                0x00000000a27f8464                __glob_closedir_hook
+                0x00000000a27f8468                __glob_opendir_hook
+ .scommon       0x00000000a27f846c        0x4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(regex.o)
+                                          0x0 (size before relaxing)
+                0x00000000a27f846c                re_syntax_options
+                0x00000000a27f8470                __bss_end=.
+                0x00000000a27f8470                _end=.
+
+/DISCARD/
+ *(.MIPS.abiflags)
+ *(.reginfo)
+ *(.comment)
+ *(.pdr)
+ *(.gnu.attributes)
+ *(.note*)
+LOAD basename.o
+LOAD cat.o
+LOAD chmod.o
+LOAD chown.o
+LOAD clear.o
+LOAD cp.o
+LOAD date.o
+LOAD df.o
+LOAD dirname.o
+LOAD echo.o
+LOAD grep.o
+LOAD hush.o
+LOAD id.o
+LOAD kill.o
+LOAD ln.o
+LOAD ls.o
+LOAD mkdir.o
+LOAD mknod.o
+LOAD more.o
+LOAD mount.o
+LOAD mv.o
+LOAD pwd.o
+LOAD reset.o
+LOAD rm.o
+LOAD rmdir.o
+LOAD sleep.o
+LOAD sync.o
+LOAD test.o
+LOAD touch.o
+LOAD true_false.o
+LOAD tty.o
+LOAD umount.o
+LOAD uname.o
+LOAD whoami.o
+LOAD busybox.o
+LOAD usage.o
+LOAD applets.o
+LOAD free.o
+LOAD ps.o
+LOAD uptime.o
+LOAD fastfetch.o
+LOAD libbb.a
+LOAD /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/crt1.o
+LOAD /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/crti.o
+LOAD /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a
+LOAD /home/ballslover/f/maxvi/bbuild/libgcc_nopic.o
+LOAD /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/crtn.o
+OUTPUT(busybox.dbg elf32-littlemips)
+
+.mdebug         0x00000000a27f8470    0x1ce90
+ .mdebug        0x00000000a27f8470      0x254 basename.o
+ .mdebug        0x00000000a27f86c4      0x224 cat.o
+ .mdebug        0x00000000a27f88e8      0x32c chmod.o
+ .mdebug        0x00000000a27f8c14      0x40c chown.o
+ .mdebug        0x00000000a27f9020      0x1d8 clear.o
+ .mdebug        0x00000000a27f91f8      0x2e0 cp.o
+ .mdebug        0x00000000a27f94d8      0x4b8 date.o
+ .mdebug        0x00000000a27f9990      0x42c df.o
+ .mdebug        0x00000000a27f9dbc      0x210 dirname.o
+ .mdebug        0x00000000a27f9fcc      0x244 echo.o
+ .mdebug        0x00000000a27fa210      0x80c grep.o
+ .mdebug        0x00000000a27faa1c     0x3604 hush.o
+ .mdebug        0x00000000a27fe020      0x334 id.o
+ .mdebug        0x00000000a27fe354      0x38c kill.o
+ .mdebug        0x00000000a27fe6e0      0x458 ln.o
+ .mdebug        0x00000000a27feb38     0x11b0 ls.o
+ .mdebug        0x00000000a27ffce8      0x27c mkdir.o
+ .mdebug        0x00000000a27fff64      0x25c mknod.o
+ .mdebug        0x00000000a28001c0      0x3a8 more.o
+ .mdebug        0x00000000a2800568      0x7c4 mount.o
+ .mdebug        0x00000000a2800d2c      0x4e4 mv.o
+ .mdebug        0x00000000a2801210      0x210 pwd.o
+ .mdebug        0x00000000a2801420      0x1d8 reset.o
+ .mdebug        0x00000000a28015f8      0x278 rm.o
+ .mdebug        0x00000000a2801870      0x368 rmdir.o
+ .mdebug        0x00000000a2801bd8      0x228 sleep.o
+ .mdebug        0x00000000a2801e00      0x1f0 sync.o
+ .mdebug        0x00000000a2801ff0      0xafc test.o
+ .mdebug        0x00000000a2802aec      0x254 touch.o
+ .mdebug        0x00000000a2802d40      0x240 true_false.o
+ .mdebug        0x00000000a2802f80      0x218 tty.o
+ .mdebug        0x00000000a2803198      0x848 umount.o
+ .mdebug        0x00000000a28039e0      0x428 uname.o
+ .mdebug        0x00000000a2803e08      0x24c whoami.o
+ .mdebug        0x00000000a2804054      0x37c busybox.o
+ .mdebug        0x00000000a28043d0      0x168 usage.o
+ .mdebug        0x00000000a2804538      0xb04 applets.o
+ .mdebug        0x00000000a280503c      0x208 free.o
+ .mdebug        0x00000000a2805244      0x664 ps.o
+ .mdebug        0x00000000a28058a8      0x250 uptime.o
+ .mdebug        0x00000000a2805af8      0x354 fastfetch.o
+ .mdebug        0x00000000a2805e4c      0x168 libbb.a(full_version.o)
+ .mdebug        0x00000000a2805fb4      0x16c libbb.a(memory_exhausted.o)
+ .mdebug        0x00000000a2806120      0x168 libbb.a(invalid_date.o)
+ .mdebug        0x00000000a2806288      0x168 libbb.a(too_few_args.o)
+ .mdebug        0x00000000a28063f0      0x160 libbb.a(unknown.o)
+ .mdebug        0x00000000a2806550      0x270 libbb.a(ask_confirmation.o)
+ .mdebug        0x00000000a28067c0      0x248 libbb.a(chomp.o)
+ .mdebug        0x00000000a2806a08      0x2bc libbb.a(concat_path_file.o)
+ .mdebug        0x00000000a2806cc4      0x5bc libbb.a(copy_file.o)
+ .mdebug        0x00000000a2807280      0x2cc libbb.a(copy_file_chunk.o)
+ .mdebug        0x00000000a280754c      0x28c libbb.a(error_msg.o)
+ .mdebug        0x00000000a28077d8      0x420 libbb.a(inode_hash.o)
+ .mdebug        0x00000000a2807bf8      0x2c0 libbb.a(error_msg_and_die.o)
+ .mdebug        0x00000000a2807eb8      0x2d0 libbb.a(find_mount_point.o)
+ .mdebug        0x00000000a2808188      0x37c libbb.a(find_pid_by_name.o)
+ .mdebug        0x00000000a2808504      0x34c libbb.a(find_root_device.o)
+ .mdebug        0x00000000a2808850      0x270 libbb.a(get_last_path_component.o)
+ .mdebug        0x00000000a2808ac0      0x2bc libbb.a(get_line_from_file.o)
+ .mdebug        0x00000000a2808d7c      0x358 libbb.a(human_readable.o)
+ .mdebug        0x00000000a28090d4      0x2a0 libbb.a(isdirectory.o)
+ .mdebug        0x00000000a2809374      0x35c libbb.a(mode_string.o)
+ .mdebug        0x00000000a28096d0      0x168 libbb.a(mtab_file.o)
+ .mdebug        0x00000000a2809838      0x27c libbb.a(my_getgrnam.o)
+ .mdebug        0x00000000a2809ab4      0x288 libbb.a(my_getgrgid.o)
+ .mdebug        0x00000000a2809d3c      0x27c libbb.a(my_getpwnam.o)
+ .mdebug        0x00000000a2809fb8      0x2a4 libbb.a(my_getpwnamegid.o)
+ .mdebug        0x00000000a280a25c      0x288 libbb.a(my_getpwuid.o)
+ .mdebug        0x00000000a280a4e4      0x328 libbb.a(parse_mode.o)
+ .mdebug        0x00000000a280a80c      0x25c libbb.a(perror_msg.o)
+ .mdebug        0x00000000a280aa68      0x290 libbb.a(perror_msg_and_die.o)
+ .mdebug        0x00000000a280acf8      0x388 libbb.a(print_file.o)
+ .mdebug        0x00000000a280b080      0x2a4 libbb.a(process_escape_sequence.o)
+ .mdebug        0x00000000a280b324      0x334 libbb.a(recursive_action.o)
+ .mdebug        0x00000000a280b658      0x260 libbb.a(safe_strncpy.o)
+ .mdebug        0x00000000a280b8b8      0x2d4 libbb.a(verror_msg.o)
+ .mdebug        0x00000000a280bb8c      0x2bc libbb.a(vperror_msg.o)
+ .mdebug        0x00000000a280be48      0x278 libbb.a(wfopen.o)
+ .mdebug        0x00000000a280c0c0      0x5f8 libbb.a(xfuncs.o)
+ .mdebug        0x00000000a280c6b8      0x2c0 libbb.a(xgetcwd.o)
+ .mdebug        0x00000000a280c978      0x2d0 libbb.a(xreadlink.o)
+ .mdebug        0x00000000a280cc48      0x2a0 libbb.a(xregcomp.o)
+ .mdebug        0x00000000a280cee8      0x400 libbb.a(remove_file.o)
+ .mdebug        0x00000000a280d2e8      0x260 libbb.a(last_char_is.o)
+ .mdebug        0x00000000a280d548      0x280 libbb.a(copyfd.o)
+ .mdebug        0x00000000a280d7c8      0x248 libbb.a(dirname.o)
+ .mdebug        0x00000000a280da10      0x31c libbb.a(make_directory.o)
+ .mdebug        0x00000000a280dd2c      0x384 libbb.a(u_signal_names.o)
+ .mdebug        0x00000000a280e0b0      0x2b0 libbb.a(simplify_path.o)
+ .mdebug        0x00000000a280e360      0x258 libbb.a(full_write.o)
+ .mdebug        0x00000000a280e5b8      0x268 libbb.a(safe_read.o)
+ .mdebug        0x00000000a280e820      0x380 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/crt1.o
+ .mdebug        0x00000000a280eba0      0x2a8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/crti.o
+ .mdebug        0x00000000a280ee48      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isalnum.o)
+ .mdebug        0x00000000a280f004      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isalpha.o)
+ .mdebug        0x00000000a280f1c0      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isdigit.o)
+ .mdebug        0x00000000a280f37c      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isspace.o)
+ .mdebug        0x00000000a280f538      0x204 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(closedir.o)
+ .mdebug        0x00000000a280f73c      0x26c /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(opendir.o)
+ .mdebug        0x00000000a280f9a8      0x1f0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(readdir.o)
+ .mdebug        0x00000000a280fb98      0x60c /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(glob.o)
+ .mdebug        0x00000000a28101a4      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(glob-hooks.o)
+ .mdebug        0x00000000a2810360      0x3e0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__uClibc_main.o)
+ .mdebug        0x00000000a2810740      0x1a8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(errno.o)
+ .mdebug        0x00000000a28108e8      0x528 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mntent.o)
+ .mdebug        0x00000000a2810e10      0x1e8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ctime.o)
+ .mdebug        0x00000000a2810ff8      0x1f4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(localtime.o)
+ .mdebug        0x00000000a28111ec      0x2b4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(localtime_r.o)
+ .mdebug        0x00000000a28114a0      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mktime.o)
+ .mdebug        0x00000000a2811674      0x2e8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strftime.o)
+ .mdebug        0x00000000a281195c      0x4dc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tzset.o)
+ .mdebug        0x00000000a2811e38      0x210 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_time_t2tm.o)
+ .mdebug        0x00000000a2812048      0x160 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__time_tm.o)
+ .mdebug        0x00000000a28121a8      0x250 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_time_mktime.o)
+ .mdebug        0x00000000a28123f8      0x1f0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(nl_langinfo.o)
+ .mdebug        0x00000000a28125e8     0x14d8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(regex.o)
+ .mdebug        0x00000000a2813ac0      0x30c /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getpwnam.o)
+ .mdebug        0x00000000a2813dcc      0x2e0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getpwuid.o)
+ .mdebug        0x00000000a28140ac      0x290 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getgrnam.o)
+ .mdebug        0x00000000a281433c      0x264 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getgrgid.o)
+ .mdebug        0x00000000a28145a0      0x228 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__getpwent_r.o)
+ .mdebug        0x00000000a28147c8      0x25c /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fclose.o)
+ .mdebug        0x00000000a2814a24      0x238 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fflush.o)
+ .mdebug        0x00000000a2814c5c      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fopen.o)
+ .mdebug        0x00000000a2814e30      0x1e8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(perror.o)
+ .mdebug        0x00000000a2815018      0x1e8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setvbuf.o)
+ .mdebug        0x00000000a2815200      0x1f4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fgetc.o)
+ .mdebug        0x00000000a28153f4      0x1f4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fgets.o)
+ .mdebug        0x00000000a28155e8      0x1f4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fputc.o)
+ .mdebug        0x00000000a28157dc      0x20c /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fputs.o)
+ .mdebug        0x00000000a28159e8      0x214 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getchar.o)
+ .mdebug        0x00000000a2815bfc      0x214 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(putchar.o)
+ .mdebug        0x00000000a2815e10      0x20c /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(puts.o)
+ .mdebug        0x00000000a281601c      0x1f4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fread.o)
+ .mdebug        0x00000000a2816210      0x1f8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fwrite.o)
+ .mdebug        0x00000000a2816408      0x240 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fseek.o)
+ .mdebug        0x00000000a2816648      0x208 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ftell.o)
+ .mdebug        0x00000000a2816850      0x1d8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ferror.o)
+ .mdebug        0x00000000a2816a28      0x1f0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fileno.o)
+ .mdebug        0x00000000a2816c18      0x1ec /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fdopen.o)
+ .mdebug        0x00000000a2816e04      0x2b8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_fopen.o)
+ .mdebug        0x00000000a28170bc      0x298 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_fread.o)
+ .mdebug        0x00000000a2817354      0x28c /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_fwrite.o)
+ .mdebug        0x00000000a28175e0      0x1c8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_adjpos.o)
+ .mdebug        0x00000000a28177a8      0x1dc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_lseek.o)
+ .mdebug        0x00000000a2817984      0x4f4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdio_init.o)
+ .mdebug        0x00000000a2817e78      0x1fc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_uintmaxtostr.o)
+ .mdebug        0x00000000a2818074      0x1d8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fprintf.o)
+ .mdebug        0x00000000a281824c      0x1d8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(snprintf.o)
+ .mdebug        0x00000000a2818424      0x1ec /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(printf.o)
+ .mdebug        0x00000000a2818610      0x1d8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sprintf.o)
+ .mdebug        0x00000000a28187e8      0x4d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfprintf.o)
+ .mdebug        0x00000000a2818cb8      0x1cc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_store_inttype.o)
+ .mdebug        0x00000000a2818e84      0x1c8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_load_inttype.o)
+ .mdebug        0x00000000a281904c      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sscanf.o)
+ .mdebug        0x00000000a281921c      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vsscanf.o)
+ .mdebug        0x00000000a28193f0      0x5c0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfscanf.o)
+ .mdebug        0x00000000a28199b0      0x304 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(popen.o)
+ .mdebug        0x00000000a2819cb4      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(memcmp.o)
+ .mdebug        0x00000000a2819e84      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(memcpy.o)
+ .mdebug        0x00000000a281a040      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(memmove.o)
+ .mdebug        0x00000000a281a1fc      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(memset.o)
+ .mdebug        0x00000000a281a3b8      0x1dc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strcasecmp.o)
+ .mdebug        0x00000000a281a594      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strcat.o)
+ .mdebug        0x00000000a281a750      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strchr.o)
+ .mdebug        0x00000000a281a924      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strcmp.o)
+ .mdebug        0x00000000a281aaf8      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strcpy.o)
+ .mdebug        0x00000000a281acb4      0x200 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strdup.o)
+ .mdebug        0x00000000a281aeb4      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strlen.o)
+ .mdebug        0x00000000a281b070      0x1dc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strncasecmp.o)
+ .mdebug        0x00000000a281b24c      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strncat.o)
+ .mdebug        0x00000000a281b408      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strncmp.o)
+ .mdebug        0x00000000a281b5c4      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strncpy.o)
+ .mdebug        0x00000000a281b780      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strnlen.o)
+ .mdebug        0x00000000a281b93c      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strrchr.o)
+ .mdebug        0x00000000a281bb10      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strstr.o)
+ .mdebug        0x00000000a281bccc      0x1ec /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strtok_r.o)
+ .mdebug        0x00000000a281beb8      0x20c /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strerror.o)
+ .mdebug        0x00000000a281c0c4      0x2b4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_susv3_strerror_r.o)
+ .mdebug        0x00000000a281c378      0x16c /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_string_syserrmsgs.o)
+ .mdebug        0x00000000a281c4e4      0x214 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_glibc_strerror_r.o)
+ .mdebug        0x00000000a281c6f8      0x1d8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tcsetpgrp.o)
+ .mdebug        0x00000000a281c8d0      0x1d8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tcgetpgrp.o)
+ .mdebug        0x00000000a281caa8      0x1d8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isatty.o)
+ .mdebug        0x00000000a281cc80      0x208 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tcgetattr.o)
+ .mdebug        0x00000000a281ce88      0x3e0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ttyname.o)
+ .mdebug        0x00000000a281d268      0x260 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(signal.o)
+ .mdebug        0x00000000a281d4c8      0x344 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sigsetops.o)
+ .mdebug        0x00000000a281d80c      0x1f8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(atol.o)
+ .mdebug        0x00000000a281da04      0x1f4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strtol.o)
+ .mdebug        0x00000000a281dbf8      0x1f8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strtoul.o)
+ .mdebug        0x00000000a281ddf0      0x1fc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdlib_strto_l.o)
+ .mdebug        0x00000000a281dfec      0x1b8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(qsort.o)
+ .mdebug        0x00000000a281e1a4      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(bsearch.o)
+ .mdebug        0x00000000a281e360      0x1fc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_stdlib_strto_ll.o)
+ .mdebug        0x00000000a281e55c      0x2ac /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(abort.o)
+ .mdebug        0x00000000a281e808      0x204 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getenv.o)
+ .mdebug        0x00000000a281ea0c      0x24c /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(realpath.o)
+ .mdebug        0x00000000a281ec58      0x4bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setenv.o)
+ .mdebug        0x00000000a281f114      0x200 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(calloc.o)
+ .mdebug        0x00000000a281f314      0x360 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(malloc.o)
+ .mdebug        0x00000000a281f674      0x2d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(free.o)
+ .mdebug        0x00000000a281f944      0x25c /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(realloc.o)
+ .mdebug        0x00000000a281fba0      0x1cc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(heap_alloc.o)
+ .mdebug        0x00000000a281fd6c      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(heap_alloc_at.o)
+ .mdebug        0x00000000a281ff40      0x1c8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(heap_free.o)
+ .mdebug        0x00000000a2820108      0x1fc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(waitpid.o)
+ .mdebug        0x00000000a2820304      0x200 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getcwd.o)
+ .mdebug        0x00000000a2820504      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mkfifo.o)
+ .mdebug        0x00000000a28206d8      0x1ec /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(wait.o)
+ .mdebug        0x00000000a28208c4      0x270 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(longjmp.o)
+ .mdebug        0x00000000a2820b34      0x1cc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_exit.o)
+ .mdebug        0x00000000a2820d00      0x1cc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sync.o)
+ .mdebug        0x00000000a2820ecc      0x208 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getdents.o)
+ .mdebug        0x00000000a28210d4      0x1f0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_read.o)
+ .mdebug        0x00000000a28212c4      0x210 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_write.o)
+ .mdebug        0x00000000a28214d4      0x1f0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_open.o)
+ .mdebug        0x00000000a28216c4      0x1f8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_close.o)
+ .mdebug        0x00000000a28218bc      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(link.o)
+ .mdebug        0x00000000a2821a8c      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(unlink.o)
+ .mdebug        0x00000000a2821c60      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(chdir.o)
+ .mdebug        0x00000000a2821e30      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(time.o)
+ .mdebug        0x00000000a2822000      0x254 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_mknod.o)
+ .mdebug        0x00000000a2822254      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_chmod.o)
+ .mdebug        0x00000000a2822424      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_lchown.o)
+ .mdebug        0x00000000a28225f8      0x1f8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_lseek.o)
+ .mdebug        0x00000000a28227f0      0x210 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_getpid.o)
+ .mdebug        0x00000000a2822a00      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mount.o)
+ .mdebug        0x00000000a2822bd0      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(umount.o)
+ .mdebug        0x00000000a2822da4      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getuid.o)
+ .mdebug        0x00000000a2822f78      0x1f0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(stime.o)
+ .mdebug        0x00000000a2823168      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(utime.o)
+ .mdebug        0x00000000a2823338      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(access.o)
+ .mdebug        0x00000000a282350c      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_kill.o)
+ .mdebug        0x00000000a28236dc      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(rename.o)
+ .mdebug        0x00000000a28238b0      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_mkdir.o)
+ .mdebug        0x00000000a2823a80      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(rmdir.o)
+ .mdebug        0x00000000a2823c50      0x1cc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(dup.o)
+ .mdebug        0x00000000a2823e1c      0x558 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(pipe.o)
+ .mdebug        0x00000000a2824374      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getgid.o)
+ .mdebug        0x00000000a2824548      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(geteuid.o)
+ .mdebug        0x00000000a282471c      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getegid.o)
+ .mdebug        0x00000000a28248f0      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(umount2.o)
+ .mdebug        0x00000000a2824ac4      0x2c0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_ioctl.o)
+ .mdebug        0x00000000a2824d84      0x264 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_fcntl.o)
+ .mdebug        0x00000000a2824fe8      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_setpgid.o)
+ .mdebug        0x00000000a28251bc      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_umask.o)
+ .mdebug        0x00000000a282538c      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(dup2.o)
+ .mdebug        0x00000000a282555c      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getpgrp.o)
+ .mdebug        0x00000000a2825730      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setsid.o)
+ .mdebug        0x00000000a2825904      0x1e0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(settimeofday.o)
+ .mdebug        0x00000000a2825ae4      0x1f0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_getgroups.o)
+ .mdebug        0x00000000a2825cd4      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(symlink.o)
+ .mdebug        0x00000000a2825ea8      0x1d8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(readlink.o)
+ .mdebug        0x00000000a2826080      0x1cc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_mmap.o)
+ .mdebug        0x00000000a282624c      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(munmap.o)
+ .mdebug        0x00000000a2826420      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(statfs.o)
+ .mdebug        0x00000000a28265f4      0x26c /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_stat.o)
+ .mdebug        0x00000000a2826860      0x274 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_lstat.o)
+ .mdebug        0x00000000a2826ad4      0x274 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_fstat.o)
+ .mdebug        0x00000000a2826d48      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_wait4.o)
+ .mdebug        0x00000000a2826f18      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sysinfo.o)
+ .mdebug        0x00000000a28270ec      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(uname.o)
+ .mdebug        0x00000000a28272bc      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_getpgid.o)
+ .mdebug        0x00000000a2827490      0x264 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__rt_sigprocmask.o)
+ .mdebug        0x00000000a28276f4      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_chown.o)
+ .mdebug        0x00000000a28278c4      0x250 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(bsd-_setjmp.o)
+ .mdebug        0x00000000a2827b14      0x250 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setjmp.o)
+ .mdebug        0x00000000a2827d64      0x1c4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__longjmp.o)
+ .mdebug        0x00000000a2827f28      0x1e8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vfork.o)
+ .mdebug        0x00000000a2828110      0x1f0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(setjmp_aux.o)
+ .mdebug        0x00000000a2828300      0x1e8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(execl.o)
+ .mdebug        0x00000000a28284e8      0x1f0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(execvp.o)
+ .mdebug        0x00000000a28286d8      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sleep.o)
+ .mdebug        0x00000000a28288a8      0x230 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sysconf_src.o)
+ .mdebug        0x00000000a2828ad8      0x64c /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getopt.o)
+ .mdebug        0x00000000a2829124      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isascii.o)
+ .mdebug        0x00000000a28292e0      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(iscntrl.o)
+ .mdebug        0x00000000a282949c      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(islower.o)
+ .mdebug        0x00000000a2829658      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isprint.o)
+ .mdebug        0x00000000a2829814      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ispunct.o)
+ .mdebug        0x00000000a28299d0      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isupper.o)
+ .mdebug        0x00000000a2829b8c      0x1c0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(isxdigit.o)
+ .mdebug        0x00000000a2829d4c      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(tolower.o)
+ .mdebug        0x00000000a2829f08      0x1ec /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(fnmatch.o)
+ .mdebug        0x00000000a282a0f4      0x208 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(asctime.o)
+ .mdebug        0x00000000a282a2fc      0x204 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(asctime_r.o)
+ .mdebug        0x00000000a282a500      0x294 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__getgrent.o)
+ .mdebug        0x00000000a282a794      0x1d8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(ungetc.o)
+ .mdebug        0x00000000a282a96c      0x1d8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(vsnprintf.o)
+ .mdebug        0x00000000a282ab44      0x1fc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_init.o)
+ .mdebug        0x00000000a282ad40      0x1ec /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_prepargs.o)
+ .mdebug        0x00000000a282af2c      0x1c8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_setargs.o)
+ .mdebug        0x00000000a282b0f4      0x570 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(_ppfs_parsespec.o)
+ .mdebug        0x00000000a282b664      0x1d8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(mempcpy.o)
+ .mdebug        0x00000000a282b83c      0x204 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strndup.o)
+ .mdebug        0x00000000a282ba40      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strpbrk.o)
+ .mdebug        0x00000000a282bbfc      0x1bc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(strspn.o)
+ .mdebug        0x00000000a282bdb8      0x1e4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(raise.o)
+ .mdebug        0x00000000a282bf9c      0x22c /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sigaction.o)
+ .mdebug        0x00000000a282c1c8      0x1e4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(sigjmp.o)
+ .mdebug        0x00000000a282c3ac      0x1ec /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getpagesize.o)
+ .mdebug        0x00000000a282c598      0x1e8 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(getdtablesize.o)
+ .mdebug        0x00000000a282c780      0x1cc /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(xstatconv.o)
+ .mdebug        0x00000000a282c94c      0x1d0 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_fork.o)
+ .mdebug        0x00000000a282cb1c      0x1d4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(execve.o)
+ .mdebug        0x00000000a282ccf0      0x254 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__getrlimit.o)
+ .mdebug        0x00000000a282cf44      0x204 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__libc_nanosleep.o)
+ .mdebug        0x00000000a282d148      0x1f4 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(__syscall_rt_sigaction.o)
+ .mdebug        0x00000000a282d33c      0x274 /home/ballslover/f/maxvi/bbuild/uclibc-out/uClibc-0.9.19/lib/libc.a(execvep.o)
+ .mdebug        0x00000000a282d5b0      0x508 /home/ballslover/f/maxvi/bbuild/libgcc_nopic.o
+
+.controlling_tty
+
+.reset_ino_dev_hashtable
+
+.xstrndup
+
+.__divdi3
+
+.__moddi3
+
+.__ashldi3
+
+.__lshrdi3
+
+.__ashrdi3
